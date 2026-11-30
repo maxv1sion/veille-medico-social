@@ -1,5 +1,6 @@
-Passage du 2026-11-29
-40 archives quotidiennes disponibles, dernière : JORF_20261129-002258.tar.gz
-JORF_20261128-212330.tar.gz : 180 textes lus, articles rattachés à 173 textes | racines XML {'JO': 91, 'SECTION_TA': 674, 'TEXTELR': 180, 'TEXTE_VERSION': 180, 'ARTICLE': 3663} | exemples ['20261128-212330/jorf/global/conteneur/JORF/CONT/00/00/55/15/87/JORFCONT000055158798.xml', '20261128-212330/jorf/global/conteneur/JORF/CONT/00/00/54/76/11/JORFCONT000054761158.xml', '20261128-212330/jorf/global/conteneur/JORF/CONT/00/00/54/73/42/JORFCONT000054734227.xml']
-JORF_20261129-002258.tar.gz : 43 textes lus, articles rattachés à 43 textes | racines XML {'JO': 1, 'SECTION_TA': 2, 'TEXTELR': 43, 'TEXTE_VERSION': 43, 'ARTICLE': 119} | exemples ['20261129-002258/jorf/global/conteneur/JORF/CONT/00/00/55/16/00/JORFCONT000055160035.xml', '20261129-002258/jorf/global/section_ta/JORF/SCTA/00/00/55/16/03/JORFSCTA000055160392.xml', '20261129-002258/jorf/global/section_ta/JORF/SCTA/00/00/55/16/03/JORFSCTA000055160393.xml']
+Passage du 2026-11-30
+42 archives quotidiennes disponibles, dernière : JORF_20261130-101410.tar.gz
+JORF_20261129-205037.tar.gz : 89 textes lus, articles rattachés à 85 textes | racines XML {'JO': 51, 'SECTION_TA': 198, 'TEXTELR': 89, 'TEXTE_VERSION': 89, 'ARTICLE': 1679} | exemples ['20261129-205037/jorf/global/conteneur/JORF/CONT/00/00/55/16/00/JORFCONT000055160035.xml', '20261129-205037/jorf/global/conteneur/JORF/CONT/00/00/55/00/23/JORFCONT000055002398.xml', '20261129-205037/jorf/global/conteneur/JORF/CONT/00/00/54/81/64/JORFCONT000054816462.xml']
+JORF_20261130-101410.tar.gz : 1 textes lus, articles rattachés à 1 textes | racines XML {'JO': 1, 'TEXTELR': 1, 'TEXTE_VERSION': 1, 'ARTICLE': 3} | exemples ['20261130-101410/jorf/global/conteneur/JORF/CONT/00/00/55/15/87/JORFCONT000055158798.xml', '20261130-101410/jorf/global/texte/struct/JORF/TEXT/00/00/55/15/88/JORFTEXT000055158821.xml', '20261130-101410/jorf/global/texte/version/JORF/TEXT/00/00/55/15/88/JORFTEXT000055158821.xml']
+2 candidat(s) déjà examiné(s) retiré(s) de la liste
 2 archive(s) traitée(s), 0 nouveau(x) texte(s) pertinent(s)
