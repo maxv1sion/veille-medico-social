@@ -1,5 +1,5 @@
 {
-  "maj": "2026-11-30",
+  "maj": "2026-12-01",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -356,8 +356,24 @@
     "JORF_20261128-212330.tar.gz",
     "JORF_20261129-002258.tar.gz",
     "JORF_20261129-205037.tar.gz",
-    "JORF_20261130-101410.tar.gz"
+    "JORF_20261130-101410.tar.gz",
+    "JORF_20261130-213442.tar.gz",
+    "JORF_20261201-005939.tar.gz",
+    "JORF_20261201-220211.tar.gz"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "JORFTEXT000055168257",
+      "nature": "DECRET",
+      "titre": "Décret n° 2026-1106 du 30 novembre 2026 relatif à la mise à disposition et au détachement d'agents hospitaliers auprès d'un groupement territorial social et médico-social",
+      "nor": "SFHH2623636D",
+      "datePubli": "2026-12-01",
+      "dateTexte": "2026-11-30",
+      "type": "Décret",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168257",
+      "ajoute": "2026-12-01",
+      "fichier": "telechargements/JO/2026-12-01/JORFTEXT000055168257.txt"
+    }
+  ],
   "regles": "129b46a65094"
 }

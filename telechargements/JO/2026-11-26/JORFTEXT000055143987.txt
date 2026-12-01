@@ -5,7 +5,7 @@ Date de signature : 2026-11-25
 Publication au Journal officiel : 2026-11-26
 NOR : TRSX2630843D
 Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987
-Source : données ouvertes DILA, archive JORF_20261126-003020.tar.gz
+Source : données ouvertes DILA, archive JORF_20261130-213442.tar.gz
 
 NOTICE
 Publics concernés : employeurs et salariés de droit privé.
