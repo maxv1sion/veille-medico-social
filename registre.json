@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniereMaj": "2026-11-30"
+    "derniereMaj": "2026-12-01"
   },
   "items": [
     {
@@ -46,6 +46,28 @@
       "source": "Journal officiel (données DILA)",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055143987",
       "ajoute": "2026-11-27"
+    },
+    {
+      "id": "cass-soc-2026-11-25-25-19479",
+      "date": "2026-11-25",
+      "dateTexte": "2026-11-25",
+      "type": "Jurisprudence",
+      "theme": "Dialogue social et salariés protégés",
+      "sujet": "Représentants du personnel - salaire",
+      "accroche": "Garantie d'évolution de rémunération : calcul au taux moyen, salariés non augmentés inclus",
+      "titre": "Cour de cassation, civile, Chambre sociale, 25 novembre 2026, 25-19.479",
+      "resume": "Pour la **garantie d'évolution de rémunération** des représentants du personnel, la moyenne des augmentations se calcule à partir du **taux moyen des augmentations individuelles** des salariés de référence, et les salariés qui n'ont eu **aucune augmentation** entrent dans ce calcul.",
+      "points": [
+        "Arrêt **publié**, rejet des pourvois",
+        "La moyenne retenue est un **taux moyen**, pas un montant moyen d'augmentation",
+        "Les salariés du panel de comparaison **sans augmentation** sont **inclus** dans la moyenne, ce qui peut la faire baisser"
+      ],
+      "application": "Arrêt de la chambre sociale, applicable à tout employeur de droit privé tenu à la garantie d'évolution de rémunération des représentants du personnel, dont les associations du secteur.",
+      "impact": "Lors du calcul annuel de la garantie due aux élus et délégués syndicaux concernés, il faut raisonner en taux moyen d'augmentation sur l'ensemble du panel de référence, en y intégrant les salariés non augmentés, et documenter ce calcul.",
+      "reference": "Cass. soc. 25 novembre 2026, n° 25-19.479",
+      "source": "Cour de cassation",
+      "url": "https://www.courdecassation.fr/decision/6b06af1a6c2e1778121e537c",
+      "ajoute": "2026-12-01"
     },
     {
       "id": "instruction-dgcs-ditnd-cnsa-2026-153",
