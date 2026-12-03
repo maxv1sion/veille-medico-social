@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-01",
+  "maj": "2026-12-03",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -359,9 +359,24 @@
     "JORF_20261130-101410.tar.gz",
     "JORF_20261130-213442.tar.gz",
     "JORF_20261201-005939.tar.gz",
-    "JORF_20261201-220211.tar.gz"
+    "JORF_20261201-220211.tar.gz",
+    "JORF_20261202-002620.tar.gz",
+    "JORF_20261202-212925.tar.gz",
+    "JORF_20261203-020313.tar.gz"
   ],
   "items": [
+    {
+      "id": "JORFTEXT000055177993",
+      "nature": "AVIS",
+      "titre": "Avis relatif à l'extension d'un avenant à un accord conclu dans le cadre de la convention collective nationale de l'hospitalisation privée",
+      "nor": "TRST2632105V",
+      "datePubli": "2026-12-03",
+      "dateTexte": "2999-01-01",
+      "type": "Décision / avis",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177993",
+      "ajoute": "2026-12-03",
+      "fichier": "telechargements/JO/2026-12-03/JORFTEXT000055177993.txt"
+    },
     {
       "id": "JORFTEXT000055168257",
       "nature": "DECRET",
