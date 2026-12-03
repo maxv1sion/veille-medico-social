@@ -1,8 +1,31 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-01"
+    "derniereMaj": "2026-12-03"
   },
   "items": [
+    {
+      "id": "decret-2026-1106",
+      "date": "2026-12-01",
+      "dateTexte": "2026-11-30",
+      "type": "Décret",
+      "theme": "RH et fonction publique",
+      "sujet": "GTSMS - agents hospitaliers",
+      "accroche": "Détachement et mise à disposition auprès d'un GTSMS",
+      "titre": "Décret n° 2026-1106 du 30 novembre 2026 relatif à la mise à disposition et au détachement d'agents hospitaliers auprès d'un groupement territorial social et médico-social",
+      "resume": "Le décret permet le **détachement de fonctionnaires hospitaliers** et la **mise à disposition d'agents contractuels** de la fonction publique hospitalière auprès d'un **groupement territorial social et médico-social (GTSMS)**, et fixe des règles transitoires pour les **élections professionnelles de décembre 2026**.",
+      "points": [
+        "Nouveau cas de **détachement** auprès d'un GTSMS (décret n° 88-976 du 13 octobre 1988) et de **mise à disposition** des contractuels (décret n° 91-155 du 6 février 1991)",
+        "Détachement possible auprès d'une **entreprise liée à l'établissement par un contrat de la commande publique** portant sur une activité transférée",
+        "Élections 2026 : les agents détachés ou mis à disposition auprès d'un GTSMS restent comptés dans l'**effectif de leur établissement d'origine** et y votent au **comité social**",
+        "Les fonctionnaires détachés votent uniquement aux **commissions administratives paritaires** de leur établissement d'origine",
+        "Texte pris pour l'application de l'**article L. 312-7-5 du CASF** (loi bien vieillir du 8 avril 2024)"
+      ],
+      "application": "Entrée en vigueur le 2 décembre 2026, pour les établissements publics de la fonction publique hospitalière et leurs agents.",
+      "impact": "Les établissements publics membres d'un GTSMS disposent d'un cadre statutaire pour affecter du personnel au groupement, et doivent vérifier le rattachement électoral de ces agents pour le scrutin de décembre 2026.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168257",
+      "ajoute": "2026-12-03"
+    },
     {
       "id": "decret-2026-1095",
       "date": "2026-11-27",
