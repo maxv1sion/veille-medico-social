@@ -1,8 +1,75 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-04"
+    "derniereMaj": "2026-12-07"
   },
   "items": [
+    {
+      "id": "decret-2026-1125",
+      "date": "2026-12-05",
+      "dateTexte": "2026-12-03",
+      "type": "Décret",
+      "theme": "Enfance et famille",
+      "sujet": "Pouponnières - normes des locaux",
+      "accroche": "Nouvelles normes de locaux au 1er septembre 2027",
+      "titre": "Décret n° 2026-1125 du 3 décembre 2026 relatif aux locaux accueillant des enfants de moins de trois ans confiés au titre de la protection de l'enfance en pouponnière à caractère social autonome ou au sein d'un autre établissement social et médico-social",
+      "resume": "Le décret fixe dans le CASF les **règles applicables aux locaux des pouponnières à caractère social** accueillant des enfants de moins de trois ans confiés à l'**aide sociale à l'enfance** (articles **D. 341-24 à D. 341-39**), et exclut de ces règles les unités spécialisées dans l'**accueil de fratries**.",
+      "points": [
+        "**Espaces de sommeil de six lits au plus**, chambres d'au moins **7 m²** dont **3,5 m² par enfant**",
+        "**Espace extérieur privatif d'au moins 20 m²**, augmenté de **2 m² par enfant** au-delà du dixième, et **espace dédié aux rencontres** avec la famille ou les tiers autorisés",
+        "Température des espaces d'accueil entre **18 et 22 °C**, eau chaude sanitaire au-dessus de **50 °C** dans le réseau et **45 °C maximum** au robinet accessible aux enfants",
+        "**Interdiction du wifi** dans les espaces d'accueil, de repos et d'activités des enfants, **entrée sécurisée** avec contrôle d'accès, prises et rambardes à **130 cm**",
+        "Infirmerie, cuisine et biberonnerie distinctes, éclairage naturel direct et seuil sonore **inférieur à 40 décibels**"
+      ],
+      "application": "Entrée en vigueur le 1er septembre 2027, sauf l'exclusion des unités d'accueil de fratries applicable dès le 6 décembre 2026, pour les pouponnières à caractère social et les ESMS qui en comportent.",
+      "impact": "Les gestionnaires de pouponnières doivent réaliser un diagnostic de leurs locaux au regard des nouvelles normes et programmer les travaux nécessaires avant septembre 2027.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055194647",
+      "ajoute": "2026-12-07"
+    },
+    {
+      "id": "circulaire-dgcs-cnsa-2026-146",
+      "date": "2026-12-03",
+      "dateTexte": "2026-11-26",
+      "type": "Instruction / circulaire",
+      "theme": "Handicap",
+      "sujet": "ESMS enfants - dispositif intégré",
+      "accroche": "Zones d'intervention, offre graduée et fonctionnement en dispositif d'ici fin 2027",
+      "titre": "Circulaire n° DGCS/SD3B/CNSA/2026/146 du 26 novembre 2026 relative à la déclinaison territoriale des orientations nationales en matière de transformation de l'offre médico-sociale dédiée aux enfants et jeunes en situation de handicap",
+      "resume": "La circulaire demande aux ARS d'organiser l'offre médico-sociale pour enfants et jeunes handicapés par **zones d'intervention infra-départementales**, avec une **offre graduée** et une évolution des ESMS enfants vers le **fonctionnement en dispositif intégré**.",
+      "points": [
+        "Zones définies pour les **IME, ITEP, IEM, IDA, IDV, EEAP et SESSAD**, couvrant tout le département **sans zone blanche**",
+        "ESMS en dispositif intégré : **accueil de jour, accueil de nuit et prestations en milieu ordinaire**, directement ou par convention, avec une **fonction de coordination des parcours**",
+        "**Convention partenariale par zone** et **convention-cadre départementale**, trame de **CPOM simplifiée** facultative",
+        "Enregistrement dans **FINESS** des dispositifs intégrés existants **fin du 1er trimestre 2027**, organisation complète et conventions **au 31 décembre 2027**"
+      ],
+      "application": "Application dès la publication, pour les ARS, les conseils départementaux et les gestionnaires d'ESMS accompagnant des enfants et jeunes handicapés.",
+      "impact": "Les gestionnaires d'ESMS enfants doivent préparer leur trajectoire vers le dispositif intégré, les conventions avec les autres acteurs de leur zone et l'avenant de CPOM correspondant.",
+      "source": "Bulletin officiel Santé - Protection sociale - Solidarité",
+      "url": "https://bulletins-officiels.social.gouv.fr/circulaire-ndeg-dgcssd3bcnsa2026146-du-26-novembre-2026-relative-la-declinaison-territoriale-des-orientations-nationales-en-matiere-de-transformation-de-loffre-medico-sociale-dediee-aux-enfants-et-jeunes-en-situation-de-handicap",
+      "ajoute": "2026-12-07"
+    },
+    {
+      "id": "circulaire-dgcs-dgesco-2026-158",
+      "date": "2026-12-03",
+      "dateTexte": "2026-11-26",
+      "type": "Instruction / circulaire",
+      "theme": "Handicap",
+      "sujet": "École inclusive - ESMS à l'école",
+      "accroche": "Services médico-sociaux implantés dans les établissements scolaires",
+      "titre": "Circulaire interministérielle n° DGCS/SD3B/DGESCO/2026/158 du 26 novembre 2026 relative au renforcement de la mise en œuvre des décisions d'orientation des élèves en situation de handicap et au développement des services médico-sociaux dans les établissements scolaires",
+      "resume": "La circulaire vise à garantir l'**effectivité des décisions d'orientation de la CDAPH** et à développer les **interventions des services médico-sociaux dans les écoles, collèges et lycées**.",
+      "points": [
+        "Deux leviers : **création d'une offre en services** et **redéploiement des unités d'enseignement** médico-sociales en milieu scolaire",
+        "Interventions éducatives, thérapeutiques et rééducatives **directement dans l'établissement**, si besoin aux côtés des **ULIS**, et appui aux **pôles d'appui à la scolarité**",
+        "**Convention obligatoire** entre l'autorité académique, l'ARS, le gestionnaire de l'ESMS et la collectivité propriétaire des locaux",
+        "Une **commission de régulation de l'orientation** dans chaque département, où les ESMS sont représentés, suit la mise en œuvre des décisions de la CDAPH"
+      ],
+      "application": "Application dès la publication, pour les recteurs, les ARS et les gestionnaires d'ESMS accompagnant des élèves en situation de handicap.",
+      "impact": "Les gestionnaires d'ESMS enfants peuvent être sollicités pour implanter des équipes en milieu scolaire et devront formaliser ces interventions par convention.",
+      "source": "Bulletin officiel Santé - Protection sociale - Solidarité",
+      "url": "https://bulletins-officiels.social.gouv.fr/circulaire-interministerielle-ndeg-dgcssd3bdgesco2026158-du-26-novembre-2026-relative-au-renforcement-de-la-mise-en-oeuvre-des-decisions-dorientation-des-eleves-en-situation-de-handicap-et-au-developpement-des-services-medico-sociaux-dans-les-etablisse",
+      "ajoute": "2026-12-07"
+    },
     {
       "id": "decret-2026-1106",
       "date": "2026-12-01",
@@ -25,6 +92,27 @@
       "source": "Journal officiel (données DILA)",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168257",
       "ajoute": "2026-12-03"
+    },
+    {
+      "id": "arrete-2026-11-18-pass-2027",
+      "date": "2026-11-28",
+      "dateTexte": "2026-11-18",
+      "type": "Arrêté",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Plafond de la Sécurité sociale 2027",
+      "accroche": "PMSS porté à 4 075 euros au 1er janvier 2027",
+      "titre": "Arrêté du 18 novembre 2026 portant fixation du plafond de la sécurité sociale pour l'année 2027",
+      "resume": "L'arrêté fixe le **plafond de la sécurité sociale** applicable en **2027** : **48 900 euros par an** et **4 075 euros par mois**.",
+      "points": [
+        "Plafond **annuel 48 900 euros**, **trimestriel 12 225 euros**, **mensuel 4 075 euros**",
+        "Quinzaine **2 038 euros**, semaine **940 euros**, jour **224 euros**, heure **30 euros** (inchangé)",
+        "Montants spécifiques à **Mayotte** : 3 229 euros par mois et 38 748 euros par an"
+      ],
+      "application": "Applicable aux rémunérations versées à compter du 1er janvier 2027.",
+      "impact": "Les services paie doivent paramétrer le nouveau plafond, qui modifie les tranches de cotisations plafonnées (vieillesse, retraite complémentaire, prévoyance) et plusieurs seuils d'exonération et d'indemnisation.",
+      "source": "Journal officiel",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055159295",
+      "ajoute": "2026-12-07"
     },
     {
       "id": "decret-2026-1095",
