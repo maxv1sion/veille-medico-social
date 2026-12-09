@@ -1,6 +1,6 @@
-Passage du 2026-12-08
-57 archives quotidiennes disponibles, dernière : JORF_20261208-002515.tar.gz
-JORF_20261207-212957.tar.gz : 195 textes lus, articles rattachés à 174 textes | racines XML {'JO': 142, 'SECTION_TA': 529, 'TEXTELR': 195, 'TEXTE_VERSION': 195, 'ARTICLE': 3806} | exemples ['20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/19/55/JORFCONT000055195520.xml', '20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/19/43/JORFCONT000055194340.xml', '20261207-212957/jorf/global/conteneur/JORF/CONT/00/00/55/18/17/JORFCONT000055181771.xml']
-JORF_20261208-002515.tar.gz : 84 textes lus, articles rattachés à 84 textes | racines XML {'JO': 1, 'SECTION_TA': 13, 'TEXTELR': 84, 'TEXTE_VERSION': 84, 'ARTICLE': 248} | exemples ['20261208-002515/jorf/global/conteneur/JORF/CONT/00/00/55/20/17/JORFCONT000055201703.xml', '20261208-002515/jorf/global/section_ta/JORF/SCTA/00/00/55/20/17/JORFSCTA000055201753.xml', '20261208-002515/jorf/global/section_ta/JORF/SCTA/00/00/55/20/17/JORFSCTA000055201754.xml']
+Passage du 2026-12-09
+59 archives quotidiennes disponibles, dernière : JORF_20261209-025942.tar.gz
+JORF_20261208-215442.tar.gz : 248 textes lus, articles rattachés à 238 textes | racines XML {'JO': 172, 'SECTION_TA': 931, 'TEXTELR': 248, 'TEXTE_VERSION': 248, 'ARTICLE': 5810} | exemples ['20261208-215442/jorf/global/conteneur/JORF/CONT/00/00/55/20/17/JORFCONT000055201703.xml', '20261208-215442/jorf/global/conteneur/JORF/CONT/00/00/55/14/36/JORFCONT000055143678.xml', '20261208-215442/jorf/global/conteneur/JORF/CONT/00/00/55/08/84/JORFCONT000055088400.xml']
+JORF_20261209-025942.tar.gz : 98 textes lus, articles rattachés à 98 textes | racines XML {'JO': 1, 'SECTION_TA': 27, 'TEXTELR': 98, 'TEXTE_VERSION': 98, 'ARTICLE': 335} | exemples ['20261209-025942/jorf/global/conteneur/JORF/CONT/00/00/55/20/76/JORFCONT000055207603.xml', '20261209-025942/jorf/global/section_ta/JORF/SCTA/00/00/55/20/76/JORFSCTA000055207618.xml', '20261209-025942/jorf/global/section_ta/JORF/SCTA/00/00/55/20/77/JORFSCTA000055207711.xml']
 1 candidat(s) déjà examiné(s) retiré(s) de la liste
-2 archive(s) traitée(s), 2 nouveau(x) texte(s) pertinent(s)
+2 archive(s) traitée(s), 0 nouveau(x) texte(s) pertinent(s)
