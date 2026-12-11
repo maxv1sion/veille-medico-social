@@ -1,6 +1,5 @@
-Passage du 2026-12-10
-62 archives quotidiennes disponibles, dernière : JORF_20261210-114907.tar.gz
-JORF_20261209-215857.tar.gz : 325 textes lus, articles rattachés à 316 textes | racines XML {'JO': 197, 'SECTION_TA': 856, 'TEXTELR': 325, 'TEXTE_VERSION': 325, 'ARTICLE': 5989} | exemples ['20261209-215857/jorf/global/conteneur/JORF/CONT/00/00/55/20/76/JORFCONT000055207603.xml', '20261209-215857/jorf/global/conteneur/JORF/CONT/00/00/55/12/93/JORFCONT000055129304.xml', '20261209-215857/jorf/global/conteneur/JORF/CONT/00/00/55/18/17/JORFCONT000055181771.xml']
-JORF_20261210-013632.tar.gz : 184 textes lus, articles rattachés à 184 textes | racines XML {'JO': 1, 'SECTION_TA': 86, 'TEXTELR': 184, 'TEXTE_VERSION': 184, 'ARTICLE': 653} | exemples ['20261210-013632/jorf/global/conteneur/JORF/CONT/00/00/55/22/21/JORFCONT000055222128.xml', '20261210-013632/jorf/global/section_ta/JORF/SCTA/00/00/55/22/23/JORFSCTA000055222325.xml', '20261210-013632/jorf/global/section_ta/JORF/SCTA/00/00/55/22/23/JORFSCTA000055222398.xml']
-JORF_20261210-114907.tar.gz : 0 textes lus, articles rattachés à 0 textes | racines XML {'JO': 1} | exemples ['20261210-114907/jorf/global/conteneur/JORF/CONT/00/00/55/22/21/JORFCONT000055222128.xml']
-3 archive(s) traitée(s), 0 nouveau(x) texte(s) pertinent(s)
+Passage du 2026-12-11
+64 archives quotidiennes disponibles, dernière : JORF_20261211-002441.tar.gz
+JORF_20261210-221953.tar.gz : 386 textes lus, articles rattachés à 371 textes | racines XML {'JO': 212, 'SECTION_TA': 1682, 'TEXTELR': 386, 'TEXTE_VERSION': 386, 'ARTICLE': 7880} | exemples ['20261210-221953/jorf/global/conteneur/JORF/CONT/00/00/55/22/21/JORFCONT000055222128.xml', '20261210-221953/jorf/global/conteneur/JORF/CONT/00/00/55/13/70/JORFCONT000055137046.xml', '20261210-221953/jorf/global/conteneur/JORF/CONT/00/00/55/12/93/JORFCONT000055129304.xml']
+JORF_20261211-002441.tar.gz : 89 textes lus, articles rattachés à 89 textes | racines XML {'JO': 1, 'SECTION_TA': 8, 'TEXTELR': 89, 'TEXTE_VERSION': 89, 'ARTICLE': 193} | exemples ['20261211-002441/jorf/global/conteneur/JORF/CONT/00/00/55/23/33/JORFCONT000055233345.xml', '20261211-002441/jorf/global/section_ta/JORF/SCTA/00/00/55/23/34/JORFSCTA000055233454.xml', '20261211-002441/jorf/global/section_ta/JORF/SCTA/00/00/55/23/35/JORFSCTA000055233502.xml']
+2 archive(s) traitée(s), 0 nouveau(x) texte(s) pertinent(s)
