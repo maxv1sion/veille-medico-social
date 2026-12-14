@@ -1,8 +1,29 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-11"
+    "derniereMaj": "2026-12-14"
   },
   "items": [
+    {
+      "id": "cncdh-declaration-droits-personnes-agees-2026",
+      "date": "2026-12-13",
+      "type": "Décision / avis",
+      "theme": "Personnes âgées / EHPAD",
+      "sujet": "Droits des personnes âgées",
+      "accroche": "La CNCDH appelle à fonder la politique de l'autonomie sur les droits",
+      "titre": "Déclaration sur l'effectivité des droits des personnes âgées en vue de la Conférence nationale de l'autonomie 2026",
+      "resume": "Adoptée à l'unanimité le 15 octobre 2026, cette déclaration de la **CNCDH** demande que la Conférence nationale de l'autonomie fasse de l'**approche par les droits** le fil conducteur de la politique du grand âge. Elle pointe l'**âgisme**, la complexité administrative liée à la **dématérialisation** et les atteintes à la **liberté d'aller et venir**.",
+      "points": [
+        "Texte consultatif, **sans valeur normative**, adopté en assemblée plénière le **15 octobre 2026**",
+        "Recommande une meilleure adéquation entre les **restrictions à la liberté d'aller et venir et à la vie privée** et les impératifs de sécurité",
+        "Insiste sur la santé et le vieillissement des **aidants** et sur l'**attractivité des métiers du care**",
+        "Demande d'anticiper le **financement à long terme** de l'autonomie et de diversifier l'offre de logement"
+      ],
+      "application": "Contribution à la Conférence nationale de l'autonomie 2026, utile aux établissements et services accompagnant des personnes âgées.",
+      "impact": "Aucune obligation nouvelle, mais un repère pour les projets d'établissement et la politique de bientraitance, notamment sur les restrictions de liberté d'aller et venir et le soutien aux aidants.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243607",
+      "ajoute": "2026-12-14"
+    },
     {
       "id": "decret-2026-1125",
       "date": "2026-12-05",
