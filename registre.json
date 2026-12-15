@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-14"
+    "derniereMaj": "2026-12-15"
   },
   "items": [
     {
@@ -23,6 +23,73 @@
       "source": "Journal officiel (données DILA)",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055243607",
       "ajoute": "2026-12-14"
+    },
+    {
+      "id": "cass-2e-civ-2026-12-10-24-13945",
+      "date": "2026-12-10",
+      "dateTexte": "2026-12-10",
+      "type": "Jurisprudence",
+      "theme": "Santé, sécurité et arrêts de travail",
+      "sujet": "Faute inexcusable - la preuve",
+      "accroche": "L'employeur doit désormais prouver les mesures de protection prises",
+      "titre": "Cour de cassation, deuxième chambre civile, 10 décembre 2026, 24-13.945, Publié au bulletin",
+      "resume": "**Revirement** : en cas d'accident du travail ou de maladie professionnelle, la victime doit d'abord établir que l'employeur avait ou aurait dû avoir **conscience du danger**. Il revient ensuite à l'**employeur de démontrer** qu'il a pris les mesures nécessaires pour l'en préserver.",
+      "points": [
+        "Arrêt **publié au Bulletin et au Rapport** de la Cour de cassation",
+        "Avant : la victime devait prouver **à la fois** la conscience du danger et l'absence de mesures de protection",
+        "Désormais : la preuve des **mesures de prévention** pèse sur l'**employeur**, une fois la conscience du danger établie",
+        "La Cour aligne sa position sur la logique de l'**obligation de sécurité** suivie par la chambre sociale"
+      ],
+      "application": "Règle appliquée par la Cour au litige jugé, donc à prendre en compte dans les contentieux de faute inexcusable en cours et à venir.",
+      "impact": "L'employeur doit pouvoir produire ses preuves de prévention : versions successives du document unique, plan d'actions, formations, consignes et équipements remis, notamment pour les risques connus du secteur (manutention, violences, agents infectieux).",
+      "reference": "Cass. 2e civ. 10 décembre 2026, n° 24-13.945",
+      "source": "Cour de cassation",
+      "url": "https://www.courdecassation.fr/decision/6b1a7f0b6c2e177812d81a3e",
+      "ajoute": "2026-12-15"
+    },
+    {
+      "id": "cass-soc-2026-12-09-24-22856",
+      "date": "2026-12-09",
+      "dateTexte": "2026-12-09",
+      "type": "Jurisprudence",
+      "theme": "Dialogue social et salariés protégés",
+      "sujet": "CSE - expertises et IA",
+      "accroche": "Nouvelle technologie : expert sans preuve d'impact, expertises comptables sous contrôle du juge",
+      "titre": "Cour de cassation, civile, Chambre sociale, 9 décembre 2026, 24-22.856, Publié au bulletin",
+      "resume": "Le CSE peut recourir à un **expert habilité** en cas d'introduction d'une **nouvelle technologie** sans avoir à prouver d'effets sur la santé, la sécurité ou les conditions de travail. En revanche, en cas de litige, le juge doit apprécier la **nécessité des expertises comptables** votées par le CSE.",
+      "points": [
+        "Arrêt **publié**, cassation partielle",
+        "Un **logiciel RH** utilisant l'**intelligence artificielle**, les données de masse et l'informatique en nuage constitue une nouvelle technologie justifiant l'expertise",
+        "Le contrôle de nécessité porte sur les expertises des **trois consultations récurrentes** : orientations stratégiques, situation économique et financière, politique sociale"
+      ],
+      "application": "Arrêt de la chambre sociale, applicable aux employeurs dotés d'un CSE ayant recours à l'expertise.",
+      "impact": "Avant de déployer un logiciel RH ou métier intégrant de l'IA, il faut anticiper la consultation du CSE et le coût d'une expertise. L'employeur garde la possibilité de contester devant le juge la nécessité d'une expertise comptable.",
+      "reference": "Cass. soc. 9 décembre 2026, n° 24-22.856",
+      "source": "Cour de cassation",
+      "url": "https://www.courdecassation.fr/decision/6b192daa6c2e177812c635eb",
+      "ajoute": "2026-12-15"
+    },
+    {
+      "id": "cass-soc-2026-12-09-25-15381",
+      "date": "2026-12-09",
+      "dateTexte": "2026-12-09",
+      "type": "Jurisprudence",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Télétravail et titres-restaurant",
+      "accroche": "Un syndicat signataire de l'accord télétravail peut agir pour l'égalité de traitement",
+      "titre": "Cour de cassation, civile, Chambre sociale, 9 décembre 2026, 25-15.381, Publié au bulletin",
+      "resume": "Des syndicats peuvent contester en justice l'**absence de titres-restaurant pour les télétravailleurs**, même s'ils ont **signé l'accord de télétravail**, dès lors que cet accord ne traite pas du sujet et que la différence de traitement vient d'une **décision unilatérale de l'employeur**.",
+      "points": [
+        "Arrêt **publié**, cassation avec renvoi",
+        "L'action fondée sur l'**égalité de traitement** entre télétravailleurs et salariés sur site est **recevable**",
+        "La Cour se prononce sur la recevabilité : le **fond** reste à juger par la cour d'appel de renvoi"
+      ],
+      "application": "Arrêt de la chambre sociale, applicable aux employeurs de droit privé ayant mis en place le télétravail.",
+      "impact": "Vérifier que l'accord ou la charte de télétravail règle clairement la prise en charge des repas, car le silence du texte n'empêche pas une action syndicale sur l'égalité de traitement.",
+      "reference": "Cass. soc. 9 décembre 2026, n° 25-15.381",
+      "source": "Cour de cassation",
+      "url": "https://www.courdecassation.fr/decision/6b192da66c2e177812c635ce",
+      "ajoute": "2026-12-15"
     },
     {
       "id": "decret-2026-1125",
@@ -202,6 +269,29 @@
       "ajoute": "2026-12-01"
     },
     {
+      "id": "ce-2026-11-25-507086",
+      "date": "2026-11-25",
+      "dateTexte": "2026-11-25",
+      "type": "Jurisprudence",
+      "theme": "Financement",
+      "sujet": "EHPAD - réserves et tarifs",
+      "accroche": "Les réserves d'hébergement non administré restent hors modulation tarifaire",
+      "titre": "Conseil d'État, 1ère et 4ème chambres réunies, 25 novembre 2026, n° 507086",
+      "resume": "Le Conseil d'État valide l'instruction budgétaire du 27 mai 2025 : les **réserves et reports à nouveau de la section hébergement**, pour les places d'EHPAD où le tarif départemental ne s'impose pas, ne relèvent pas de la **modulation des tarifs** au renouvellement du CPOM.",
+      "points": [
+        "**Rejet** du recours contre l'annexe 3 de l'instruction budgétaire 2025, décision **inédite** au recueil Lebon",
+        "La modulation (article **R. 314-43-3 du CASF**) ne vise que les réserves et reports issus de **financements publics**",
+        "Son impact ne peut dépasser la **moitié** des reports et réserves injustifiés sur la durée du contrat",
+        "L'instruction budgétaire **peut être contestée** devant le juge, car elle a des effets notables sur les établissements"
+      ],
+      "application": "Concerne les EHPAD non habilités ou minoritairement habilités à l'aide sociale, lors du renouvellement de leur CPOM.",
+      "impact": "Les gestionnaires ont intérêt à distinguer dans leurs comptes l'origine des réserves et à documenter leur justification avant la négociation du CPOM.",
+      "reference": "CE 25 novembre 2026, n° 507086",
+      "source": "Conseil d'État",
+      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-11-25/507086",
+      "ajoute": "2026-12-15"
+    },
+    {
       "id": "instruction-dgcs-ditnd-cnsa-2026-153",
       "date": "2026-11-23",
       "dateTexte": "2026-11-20",
@@ -289,6 +379,27 @@
       "source": "Journal officiel (données DILA)",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055102982",
       "ajoute": "2026-11-19"
+    },
+    {
+      "id": "instruction-2026-164",
+      "date": "2026-11-19",
+      "dateTexte": "2026-10-29",
+      "type": "Instruction / circulaire",
+      "theme": "Numérique et données",
+      "sujet": "ESMS Numérique - rallonge",
+      "accroche": "10 M€ supplémentaires et dépôt des dossiers repoussé au 2 novembre 2026",
+      "titre": "Instruction n° DGRINES/SDTP/DGCS/TOPH/CNSA/DAPO/2026/164 du 29 octobre 2026 modifiant l'instruction n° DNS/TS/DGCS/TOPH/CNSA/DAPO/2026/91 du 21 juillet 2026 relative à la mise en œuvre de la phase de généralisation du programme ESMS Numérique",
+      "resume": "Modifie la campagne 2026 du programme **ESMS Numérique** : le dépôt des candidatures est prolongé jusqu'au **2 novembre 2026** et **10 M€** issus du **FATOPH** s'ajoutent à l'enveloppe initiale.",
+      "points": [
+        "Enveloppe totale portée à **18,261 M€** pour 2026",
+        "**Pas de cumul** des crédits FMIS et FATOPH pour un même projet",
+        "Crédits FATOPH versés à **50 % en 2027** et **50 % en 2028**"
+      ],
+      "application": "Concerne les ESMS ayant candidaté à la campagne 2026 du programme ESMS Numérique, l'instruction ayant été publiée au BO du 19 novembre 2026, après la date limite de dépôt.",
+      "impact": "Les porteurs de projets retenus doivent identifier le fonds qui les finance, car un financement FATOPH est versé en deux fois, en 2027 et 2028, ce qui pèse sur la trésorerie.",
+      "source": "Bulletins officiels Solidarités",
+      "url": "https://bulletins-officiels.social.gouv.fr/instruction-ndeg-dgrinessdtpdgcstophcnsadapo2026164-du-29-octobre-2026-modifiant-linstruction-ndeg-dnstsdgcstophcnsadapo202691-du-21-juillet-2026-relative-la-mise-en-oeuvre-de-la-phase-de-generalisation-du-programme-esms-numerique",
+      "ajoute": "2026-12-15"
     },
     {
       "id": "arrete-2026-11-09-agrement",
@@ -805,7 +916,7 @@
         },
         {
           "date": "2026-10-13",
-          "detail": "Adoptée en première lecture par l'Assemblée nationale le 13 octobre 2026 (503 voix pour, aucune contre), examen au Sénat à venir",
+          "detail": "Adoptée en première lecture par l'Assemblée nationale le 13 octobre 2026 (503 voix pour, aucune contre), transmise au Sénat le 13 octobre 2026 (n° 45), examen en séance publique au Sénat prévu à partir du 18 janvier 2027",
           "fait": false,
           "libelle": "Examen et adoption"
         },
@@ -846,13 +957,13 @@
           "libelle": "Dépôt au Parlement"
         },
         {
-          "date": "2026-12-08",
-          "detail": "Adoptée en première lecture par l'Assemblée nationale le 12 octobre 2026 (T.A. n° 352), transmise au Sénat le 13 octobre 2026 (n° 32) - texte de la commission des affaires sociales du Sénat établi le 3 novembre 2026 (n° 142) - adoptée en première lecture par le Sénat le 19 novembre 2026 à l'unanimité (344 voix pour), avec modifications - accord en commission mixte paritaire le 8 décembre 2026 (texte de la CMP : Sénat n° 247, Assemblée nationale n° 3600), lecture des conclusions par les deux assemblées à venir",
-          "fait": false,
+          "date": "2026-12-14",
+          "detail": "Adoptée en première lecture par l'Assemblée nationale le 12 octobre 2026 (T.A. n° 352), transmise au Sénat le 13 octobre 2026 (n° 32) - texte de la commission des affaires sociales du Sénat établi le 3 novembre 2026 (n° 142) - adoptée en première lecture par le Sénat le 19 novembre 2026 à l'unanimité (344 voix pour), avec modifications - accord en commission mixte paritaire le 8 décembre 2026 (texte de la CMP : Sénat n° 247, Assemblée nationale n° 3600), texte de la CMP adopté définitivement le 14 décembre 2026 par le Sénat (344 voix pour, aucune contre) et par l'Assemblée nationale (220 voix pour, aucune contre, 76 abstentions)",
+          "fait": true,
           "libelle": "Examen et adoption"
         },
         {
-          "detail": "Après adoption définitive par le Parlement",
+          "detail": "Texte définitivement adopté le 14 décembre 2026, promulgation et publication au Journal officiel à venir",
           "fait": false,
           "libelle": "Promulgation"
         }
@@ -1000,8 +1111,8 @@
           "libelle": "Dépôt au Parlement"
         },
         {
-          "date": "2026-12-08",
-          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure déposées",
+          "date": "2026-12-14",
+          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées",
           "fait": false,
           "libelle": "Examen et adoption"
         },
