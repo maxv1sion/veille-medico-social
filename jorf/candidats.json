@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14",
+  "maj": "2026-12-16",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -383,8 +383,24 @@
     "JORF_20261212-004531.tar.gz",
     "JORF_20261212-211306.tar.gz",
     "JORF_20261213-013704.tar.gz",
-    "JORF_20261213-212749.tar.gz"
+    "JORF_20261213-212749.tar.gz",
+    "JORF_20261214-215912.tar.gz",
+    "JORF_20261215-004448.tar.gz",
+    "JORF_20261215-215752.tar.gz"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "JORFTEXT000055253151",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 11 décembre 2026 fixant le montant des dotations mentionnées à l'article R. 6123-25 du code du travail pour l'exercice 2027",
+      "nor": "TRSD2633081A",
+      "datePubli": "2026-12-15",
+      "dateTexte": "2026-12-11",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055253151",
+      "ajoute": "2026-12-16",
+      "fichier": "telechargements/JO/2026-12-15/JORFTEXT000055253151.txt"
+    }
+  ],
   "regles": "129b46a65094"
 }

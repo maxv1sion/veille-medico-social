@@ -5,7 +5,7 @@ Date de signature : 2026-12-11
 Publication au Journal officiel : 2026-12-13
 NOR : TRAT2427637D
 Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055241832
-Source : données ouvertes DILA, archive JORF_20261213-013704.tar.gz
+Source : données ouvertes DILA, archive JORF_20261214-215912.tar.gz
 
 NOTICE
 Publics concernés : conducteurs routiers, personnels roulants et entreprises exécutant des opérations de transport routier de voyageurs ou de marchandises non soumis au règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route.
