@@ -1,6 +1,6 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-15"
+    "derniereMaj": "2026-12-16"
   },
   "items": [
     {
@@ -90,6 +90,47 @@
       "source": "Cour de cassation",
       "url": "https://www.courdecassation.fr/decision/6b192da66c2e177812c635ce",
       "ajoute": "2026-12-15"
+    },
+    {
+      "id": "pjl-protection-enfants",
+      "date": "2026-12-09",
+      "type": "Projet de loi",
+      "theme": "Enfance et famille",
+      "sujet": "Protection des enfants - projet de loi",
+      "accroche": "Honorabilité contrôlée chaque année, dernier vote attendu au Sénat",
+      "titre": "Projet de loi relatif à la protection des enfants",
+      "resume": "Le texte issu de la commission mixte paritaire harmonise le **contrôle d'honorabilité** des professionnels et bénévoles intervenant auprès de **mineurs ou de majeurs vulnérables**, et revoit plusieurs règles de la **protection de l'enfance**. L'Assemblée nationale l'a adopté le 9 décembre 2026, le **vote du Sénat** est inscrit à l'ordre du jour du **17 décembre 2026**.",
+      "points": [
+        "Contrôle d'honorabilité **avant la prise d'activité, puis au minimum une fois par an**, pour des activités listées par décret (article 5)",
+        "Employeur ou responsable qui n'assure pas ce contrôle : jusqu'à **2 ans d'emprisonnement et 30 000 euros d'amende**",
+        "Suspension du salarié dans l'attente du contrôle : **un mois maximum, rémunération maintenue**",
+        "Protection de l'enfance : **trajectoire sur cinq ans** pour la mise en place de **taux et normes d'encadrement** (article 7 bis C)",
+        "**Séjours de remobilisation éducative** encadrés : quatre mois maximum, renouvelables jusqu'à deux fois"
+      ],
+      "application": "Texte non définitif. Pour le contrôle d'honorabilité, entrée en vigueur prévue par décret en Conseil d'État, éventuellement par étapes, au plus tard le 1er septembre 2028.",
+      "impact": "Les employeurs accueillant des mineurs ou des majeurs vulnérables peuvent déjà recenser les postes et bénévoles concernés et prévoir un suivi annuel des vérifications, dont l'oubli serait sanctionné pénalement.",
+      "etapes": [
+        {
+          "libelle": "Dépôt au Parlement",
+          "date": "2026-05-27",
+          "detail": "Déposé à l'Assemblée nationale (n° 2841 rectifié), procédure accélérée",
+          "fait": true
+        },
+        {
+          "libelle": "Examen et adoption",
+          "date": "2026-12-09",
+          "detail": "Adopté en première lecture par l'Assemblée nationale le 21 juillet 2026 (T.A. n° 338) et par le Sénat le 3 novembre 2026 (T.A. n° 24) - accord en commission mixte paritaire (rapport du 3 décembre 2026, texte Sénat n° 234) - texte de la CMP adopté par l'Assemblée nationale le 9 décembre 2026 (321 voix pour, 5 contre, 138 abstentions), vote du Sénat prévu le 17 décembre 2026",
+          "fait": false
+        },
+        {
+          "libelle": "Promulgation",
+          "detail": "Après adoption définitive par le Parlement",
+          "fait": false
+        }
+      ],
+      "source": "Sénat",
+      "url": "https://www.senat.fr/leg/pjl26-234.html",
+      "ajoute": "2026-12-16"
     },
     {
       "id": "decret-2026-1125",
@@ -1254,6 +1295,45 @@
       "source": "Journal officiel (copie FHF)",
       "url": "https://emploi.fhf.fr/sites/default/files/2026-09/d%C3%A9cret%202026-866%20-%20dur%C3%A9e%20maximale%20d%C3%A9rogatoire%20d'indemnisation%20et%20sanction%20des%20abus.pdf",
       "ajoute": "2026-10-19"
+    },
+    {
+      "id": "pjl-transparence-remunerations",
+      "date": "2026-09-10",
+      "type": "Projet de loi",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Transparence des rémunérations",
+      "accroche": "Fourchette de salaire à l'embauche et nouveaux indicateurs d'écarts",
+      "titre": "Projet de loi portant transposition de la directive (UE) 2023/970 du Parlement européen et du Conseil du 10 mai 2023",
+      "resume": "Le projet de loi transpose la directive européenne sur l'**égalité des rémunérations entre les femmes et les hommes** par la **transparence des rémunérations**. Il crée des obligations dès le **recrutement**, un **droit à l'information** des salariés et de nouveaux **indicateurs** à déclarer, dans le privé comme dans la fonction publique.",
+      "points": [
+        "**Recrutement** : fourchette de rémunération à communiquer, **interdiction de demander** la rémunération actuelle ou passée du candidat",
+        "**Droit à l'information** du salarié sur les rémunérations, avec une réponse sous **deux mois maximum**",
+        "**Indicateurs** à déclarer à partir de **50 salariés**, et pour les employeurs publics gérant au moins **100 agents**",
+        "**CSE** informé entre 50 et 99 salariés, **consulté à partir de 100 salariés**",
+        "Pénalité pouvant atteindre **1 %** des rémunérations versées, **2 %** en cas de récidive"
+      ],
+      "application": "Texte non adopté, déposé au Sénat. Pour le secteur privé, le projet prévoit une entrée en vigueur par décret au plus tard un an après la promulgation, avec des délais plus longs pour l'indicateur par catégorie de travail dans les entreprises de moins de 150 salariés.",
+      "impact": "Les employeurs du secteur peuvent anticiper en vérifiant leurs offres d'emploi, leurs trames d'entretien et la justification des écarts de rémunération, y compris les reprises d'ancienneté et les primes.",
+      "etapes": [
+        {
+          "libelle": "Dépôt au Parlement",
+          "date": "2026-09-10",
+          "detail": "Déposé au Sénat (n° 944, 2025-2026), procédure accélérée",
+          "fait": true
+        },
+        {
+          "libelle": "Examen et adoption",
+          "detail": "1re lecture au Sénat, date d'examen non fixée",
+          "fait": false
+        },
+        {
+          "libelle": "Promulgation",
+          "fait": false
+        }
+      ],
+      "source": "Sénat",
+      "url": "https://www.senat.fr/leg/pjl25-944.html",
+      "ajoute": "2026-12-16"
     },
     {
       "id": "cass-soc-2026-09-09-25-11901",
