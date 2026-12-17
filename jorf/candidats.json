@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-16",
+  "maj": "2026-12-17",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -387,8 +387,23 @@
     "JORF_20261214-215912.tar.gz",
     "JORF_20261215-004448.tar.gz",
     "JORF_20261215-215752.tar.gz",
-    "JORF_20261216-012942.tar.gz"
+    "JORF_20261216-012942.tar.gz",
+    "JORF_20261216-221227.tar.gz",
+    "JORF_20261217-012844.tar.gz"
   ],
-  "items": [],
+  "items": [
+    {
+      "id": "JORFTEXT000055272880",
+      "nature": "DECRET",
+      "titre": "Décret n° 2026-1187 du 14 décembre 2026 relatif à la procédure d'approbation du projet de répartition des contributions de l'association chargée de la gestion du fonds de développement pour l'insertion professionnelle des handicapés",
+      "nor": "TRSD2624150D",
+      "datePubli": "2026-12-17",
+      "dateTexte": "2026-12-14",
+      "type": "Décret",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055272880",
+      "ajoute": "2026-12-17",
+      "fichier": "telechargements/JO/2026-12-17/JORFTEXT000055272880.txt"
+    }
+  ],
   "regles": "129b46a65094"
 }
