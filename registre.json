@@ -1,8 +1,50 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-16"
+    "derniereMaj": "2026-12-17"
   },
   "items": [
+    {
+      "id": "ppl-epargne-salariale",
+      "date": "2026-12-15",
+      "dateTexte": "2026-01-29",
+      "type": "Proposition de loi",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Épargne salariale - déblocage exceptionnel",
+      "accroche": "Jusqu'à 7 500 € débloqués, une information obligatoire par l'employeur",
+      "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+      "resume": "Le texte permettrait aux salariés de **débloquer par anticipation** leur participation et leur intéressement placés sur un plan d'épargne salariale, dans la limite de **7 500 €**, pour financer l'achat d'un bien ou d'un service. L'employeur devrait en **informer les bénéficiaires**.",
+      "points": [
+        "Sommes concernées : participation et intéressement affectés à un plan d'épargne salariale **avant le 1er janvier 2027**",
+        "Plafond global de **7 500 €** nets de prélèvements sociaux, en **une seule fois**, dans l'**année suivant la promulgation**",
+        "Information des bénéficiaires par l'employeur dans les **2 mois** suivant la promulgation",
+        "**Accord collectif ou décision de l'employeur** nécessaire si les sommes sont investies en titres de l'entreprise ou dans certains fonds",
+        "**Exclus** : les plans d'épargne retraite et les parts de fonds solidaires"
+      ],
+      "application": "Texte non définitif : applicable après le vote du Sénat, inscrit à l'ordre du jour du 17 décembre 2026, puis la promulgation.",
+      "impact": "Seuls sont concernés les employeurs de droit privé dotés d'un plan d'épargne salariale. Ils peuvent préparer dès maintenant l'information des salariés avec l'organisme gestionnaire, le délai de 2 mois courant dès la promulgation.",
+      "etapes": [
+        {
+          "libelle": "Dépôt au Parlement",
+          "date": "2026-01-29",
+          "detail": "Déposée au Sénat (n° 325, 2025-2026), procédure accélérée engagée le 7 avril 2026",
+          "fait": true
+        },
+        {
+          "libelle": "Examen et adoption",
+          "date": "2026-12-15",
+          "detail": "Adoptée en première lecture par le Sénat le 7 avril 2026 (T.A. n° 81) et par l'Assemblée nationale le 16 novembre 2026 (T.A. n° 365) - texte de la commission mixte paritaire déposé le 8 décembre 2026 (Sénat n° 250), adopté par l'Assemblée nationale le 15 décembre 2026 (T.A. n° 407), vote du Sénat prévu le 17 décembre 2026",
+          "fait": false
+        },
+        {
+          "libelle": "Promulgation",
+          "detail": "Après adoption définitive par le Parlement",
+          "fait": false
+        }
+      ],
+      "source": "Sénat",
+      "url": "https://www.senat.fr/dossier-legislatif/ppl25-325.html",
+      "ajoute": "2026-12-17"
+    },
     {
       "id": "cncdh-declaration-droits-personnes-agees-2026",
       "date": "2026-12-13",
@@ -1152,8 +1194,8 @@
           "libelle": "Dépôt au Parlement"
         },
         {
-          "date": "2026-12-14",
-          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées",
+          "date": "2026-12-16",
+          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées - motions de censure rejetées le 16 décembre 2026 (145 et 169 voix, pour 288 requises), texte considéré comme adopté en nouvelle lecture par l'Assemblée nationale, puis rejeté le même jour par le Sénat (question préalable, T.A. n° 47) - lecture définitive à l'Assemblée nationale : nouveau recours à l'article 49 alinéa 3 annoncé le 16 décembre 2026, issue attendue le 18 décembre 2026",
           "fait": false,
           "libelle": "Examen et adoption"
         },
