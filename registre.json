@@ -1,8 +1,29 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-17"
+    "derniereMaj": "2026-12-18"
   },
   "items": [
+    {
+      "id": "note-dgrines-2026-191",
+      "date": "2026-12-17",
+      "dateTexte": "2026-12-15",
+      "type": "Instruction / circulaire",
+      "theme": "Enfance et famille",
+      "sujet": "PCR enfance protégée - le numérique",
+      "accroche": "Le cahier des charges des fonctionnalités numériques est diffusé",
+      "titre": "Note d'information n° DGRINES/SDTP/2026/191 du 15 décembre 2026 relative à la diffusion du cahier des charges des fonctionnalités numériques en vue de la mise en œuvre du parcours coordonné renforcé (PCR) « enfance protégée »",
+      "resume": "Cette note diffuse le **cahier des charges des fonctionnalités numériques** attendues pour mettre en œuvre le **parcours coordonné renforcé (PCR) « enfance protégée »**, consacré à la santé des enfants et des jeunes protégés.",
+      "points": [
+        "Public du PCR : mineurs et **jeunes majeurs de moins de 21 ans** relevant de l'aide sociale à l'enfance ou d'une mesure de protection en milieu ouvert",
+        "Structures pouvant le porter : notamment **établissements et centres de santé**, maisons de santé, CPTS, DAC et **PMI**",
+        "Candidatures instruites par les **ARS** avec les conseils départementaux, selon un calendrier propre à chaque région"
+      ],
+      "application": "Note publiée au Bulletin officiel du 17 décembre 2026, à l'attention des acteurs de la mise en œuvre du PCR « enfance protégée ».",
+      "impact": "Les établissements et services de protection de l'enfance qui travaillent avec une structure porteuse ont intérêt à consulter le cahier des charges avant de choisir ou d'adapter leurs outils de coordination.",
+      "source": "Bulletins officiels Solidarités",
+      "url": "https://bulletins-officiels.social.gouv.fr/note-dinformation-ndeg-dgrinessdtp2026191-du-15-decembre-2026-relative-la-diffusion-du-cahier-des-charges-des-fonctionnalites-numeriques-en-vue-de-la-mise-en-oeuvre-du-parcours-coordonne-renforce-pcr-enfance-protegee",
+      "ajoute": "2026-12-18"
+    },
     {
       "id": "ppl-epargne-salariale",
       "date": "2026-12-15",
@@ -31,13 +52,13 @@
         },
         {
           "libelle": "Examen et adoption",
-          "date": "2026-12-15",
-          "detail": "Adoptée en première lecture par le Sénat le 7 avril 2026 (T.A. n° 81) et par l'Assemblée nationale le 16 novembre 2026 (T.A. n° 365) - texte de la commission mixte paritaire déposé le 8 décembre 2026 (Sénat n° 250), adopté par l'Assemblée nationale le 15 décembre 2026 (T.A. n° 407), vote du Sénat prévu le 17 décembre 2026",
-          "fait": false
+          "date": "2026-12-17",
+          "detail": "Adoptée en première lecture par le Sénat le 7 avril 2026 (T.A. n° 81) et par l'Assemblée nationale le 16 novembre 2026 (T.A. n° 365) - texte de la commission mixte paritaire déposé le 8 décembre 2026 (Sénat n° 250), adopté par l'Assemblée nationale le 15 décembre 2026 (T.A. n° 407), puis par le Sénat le 17 décembre 2026 (235 voix pour, 107 contre, 1 abstention)",
+          "fait": true
         },
         {
           "libelle": "Promulgation",
-          "detail": "Après adoption définitive par le Parlement",
+          "detail": "Texte définitivement adopté le 17 décembre 2026, promulgation et publication au Journal officiel à venir",
           "fait": false
         }
       ],
@@ -88,6 +109,51 @@
       "source": "Cour de cassation",
       "url": "https://www.courdecassation.fr/decision/6b1a7f0b6c2e177812d81a3e",
       "ajoute": "2026-12-15"
+    },
+    {
+      "id": "boss-fait-generateur-2026-12",
+      "date": "2026-12-10",
+      "type": "Guide / questions-réponses",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Paie - le fait générateur",
+      "accroche": "Les nouvelles règles de rattachement des cotisations s'imposent en janvier 2027",
+      "titre": "Bulletin officiel de la sécurité sociale (BOSS) - Assiette générale, chapitre 5 - Fait générateur des cotisations (mise à jour du 10 décembre 2026)",
+      "resume": "Le BOSS précise que ses règles sur le **fait générateur** des cotisations s'appliquent aux **périodes d'emploi débutant à compter de janvier 2027**. Une rémunération suit les taux, plafonds et exonérations de la **période d'emploi** à laquelle elle se rapporte, et non ceux de la date de versement.",
+      "points": [
+        "**Rappel de salaire** : règles en vigueur pendant la période d'emploi concernée",
+        "**Tolérance** : un rappel versé en janvier 2027 au titre de novembre 2026 peut suivre les taux de janvier 2027",
+        "**Prime à date habituelle** : règles du mois habituel de versement",
+        "**Éléments variables** (heures supplémentaires, absences) : rattachement possible au mois de prise en compte en paie",
+        "Fin de la **phase d'adaptation** ouverte le 1er juillet 2025"
+      ],
+      "application": "Périodes d'emploi débutant à compter du 1er janvier 2027, pour tous les employeurs qui versent des cotisations de sécurité sociale.",
+      "impact": "L'employeur doit vérifier avec son éditeur de paie le rattachement des rappels, des primes et des sommes versées après un départ, et sécuriser les périodes déclarées en DSN.",
+      "source": "BOSS",
+      "url": "https://boss.gouv.fr/portail/accueil/regles-dassujettissement/assiette-generale.html",
+      "ajoute": "2026-12-18"
+    },
+    {
+      "id": "decret-2026-1145",
+      "date": "2026-12-10",
+      "dateTexte": "2026-12-08",
+      "type": "Décret",
+      "theme": "Numérique et données",
+      "sujet": "DMP et médecine du travail",
+      "accroche": "Le médecin du travail accède au DMP, avec l'accord exprès du salarié",
+      "titre": "Décret n° 2026-1145 du 8 décembre 2026 relatif au dossier médical partagé et autorisant une catégorie de traitement de données comportant le numéro d'inscription au répertoire national d'identification des personnes physiques",
+      "resume": "Le **médecin du travail** peut consulter le **dossier médical partagé (DMP)** d'un salarié, uniquement avec son **consentement explicite** validé dans Mon espace santé. Le décret revoit aussi la transmission des **lettres de liaison** de sortie et la protection des données des mineurs.",
+      "points": [
+        "Accès limité aux données **strictement nécessaires** au suivi individuel de l'état de santé du travailleur",
+        "Information préalable du salarié à chaque demande : finalité, durée, **droit de refuser** et de restreindre l'accès",
+        "**Volet santé au travail** du DMP alimenté avec un consentement distinct",
+        "**Lettre de liaison** dématérialisée envoyée par la messagerie de Mon espace santé et versée au DMP, papier maintenu sur demande",
+        "Un **mineur** peut demander que les données sur sa contraception ne soient pas consultables par son représentant légal"
+      ],
+      "application": "En vigueur depuis le 11 décembre 2026, les règles de gestion des droits d'accès du médecin du travail devant être précisées par arrêté.",
+      "impact": "L'employeur n'a aucun accès au DMP et n'a pas à demander à un salarié s'il a consenti ou refusé. Les établissements accueillant des personnes sortant d'hospitalisation doivent s'attendre à trouver la lettre de liaison dans le DMP plutôt que sur papier.",
+      "source": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222748",
+      "ajoute": "2026-12-18"
     },
     {
       "id": "cass-soc-2026-12-09-24-22856",
@@ -160,19 +226,43 @@
         },
         {
           "libelle": "Examen et adoption",
-          "date": "2026-12-09",
-          "detail": "Adopté en première lecture par l'Assemblée nationale le 21 juillet 2026 (T.A. n° 338) et par le Sénat le 3 novembre 2026 (T.A. n° 24) - accord en commission mixte paritaire (rapport du 3 décembre 2026, texte Sénat n° 234) - texte de la CMP adopté par l'Assemblée nationale le 9 décembre 2026 (321 voix pour, 5 contre, 138 abstentions), vote du Sénat prévu le 17 décembre 2026",
-          "fait": false
+          "date": "2026-12-17",
+          "detail": "Adopté en première lecture par l'Assemblée nationale le 21 juillet 2026 (T.A. n° 338) et par le Sénat le 3 novembre 2026 (T.A. n° 24) - accord en commission mixte paritaire (rapport du 3 décembre 2026, texte Sénat n° 234) - texte de la CMP adopté par l'Assemblée nationale le 9 décembre 2026 (321 voix pour, 5 contre, 138 abstentions), puis adopté définitivement par le Sénat le 17 décembre 2026",
+          "fait": true
         },
         {
           "libelle": "Promulgation",
-          "detail": "Après adoption définitive par le Parlement",
+          "detail": "Texte définitivement adopté le 17 décembre 2026, promulgation et publication au Journal officiel à venir",
           "fait": false
         }
       ],
       "source": "Sénat",
       "url": "https://www.senat.fr/leg/pjl26-234.html",
       "ajoute": "2026-12-16"
+    },
+    {
+      "id": "ce-2026-12-07-505687",
+      "date": "2026-12-07",
+      "dateTexte": "2026-12-07",
+      "type": "Jurisprudence",
+      "theme": "RH et fonction publique",
+      "sujet": "Parler à la presse en EHPAD",
+      "accroche": "Pas de statut de lanceur d'alerte, mais une sanction jugée trop lourde",
+      "titre": "Conseil d'État, 5ème et 6ème chambres réunies, 7 décembre 2026, n° 505687",
+      "resume": "Un infirmier contractuel d'un EHPAD public qui dénonce dans la presse la chaleur dans les chambres n'est **pas un lanceur d'alerte** et manque à son **devoir de réserve**. L'exclusion temporaire de **six semaines**, dont deux avec sursis, est toutefois annulée car **disproportionnée**.",
+      "points": [
+        "Pas de protection : le signalement ne révélait pas de **menace ou préjudice grave pour l'intérêt général**, des mesures ayant déjà été prises",
+        "**Faute retenue** : manquement à la discrétion professionnelle et au devoir de réserve",
+        "Sanction excessive : **aucune intention de nuire**, aucune information confidentielle révélée, direction non mise en cause",
+        "Conséquence : carrière à **reconstituer** et **4 000 €** de frais de justice à la charge de l'employeur",
+        "Décision **mentionnée aux tables** du recueil Lebon"
+      ],
+      "application": "Concerne les agents publics, titulaires et contractuels, des établissements publics sociaux, médico-sociaux et de santé.",
+      "impact": "Avant de sanctionner une prise de parole publique, l'employeur public doit vérifier si l'agent relève du statut de lanceur d'alerte, puis doser la sanction selon l'intention, le contenu des propos et leurs effets. Garder la trace des mesures prises après un signalement est déterminant.",
+      "reference": "CE 7 décembre 2026, n° 505687",
+      "source": "Conseil d'État",
+      "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-07/505687",
+      "ajoute": "2026-12-18"
     },
     {
       "id": "decret-2026-1125",
@@ -1195,7 +1285,7 @@
         },
         {
           "date": "2026-12-16",
-          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées - motions de censure rejetées le 16 décembre 2026 (145 et 169 voix, pour 288 requises), texte considéré comme adopté en nouvelle lecture par l'Assemblée nationale, puis rejeté le même jour par le Sénat (question préalable, T.A. n° 47) - lecture définitive à l'Assemblée nationale : nouveau recours à l'article 49 alinéa 3 annoncé le 16 décembre 2026, issue attendue le 18 décembre 2026",
+          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées - motions de censure rejetées le 16 décembre 2026 (145 et 169 voix, pour 288 requises), texte considéré comme adopté en nouvelle lecture par l'Assemblée nationale, puis rejeté le même jour par le Sénat (question préalable, T.A. n° 47) - lecture définitive à l'Assemblée nationale : article 49 alinéa 3 engagé le 16 décembre 2026, 2 motions de censure déposées, examen prévu le 18 décembre 2026",
           "fait": false,
           "libelle": "Examen et adoption"
         },
