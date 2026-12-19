@@ -1,6 +1,5 @@
-Passage du 2026-12-18
-77 archives quotidiennes disponibles, dernière : JORF_20261218-030832.tar.gz
-JORF_20261217-214803.tar.gz : 266 textes lus, articles rattachés à 259 textes | racines XML {'JO': 154, 'SECTION_TA': 1826, 'TEXTELR': 266, 'TEXTE_VERSION': 266, 'ARTICLE': 7943} | exemples ['20261217-214803/jorf/global/conteneur/JORF/CONT/00/00/55/27/26/JORFCONT000055272695.xml', '20261217-214803/jorf/global/conteneur/JORF/CONT/00/00/55/15/87/JORFCONT000055158798.xml', '20261217-214803/jorf/global/conteneur/JORF/CONT/00/00/55/14/36/JORFCONT000055143678.xml']
-JORF_20261218-030832.tar.gz : 163 textes lus, articles rattachés à 163 textes | racines XML {'JO': 1, 'SECTION_TA': 33, 'TEXTELR': 163, 'TEXTE_VERSION': 163, 'ARTICLE': 724} | exemples ['20261218-030832/jorf/global/conteneur/JORF/CONT/00/00/55/27/92/JORFCONT000055279243.xml', '20261218-030832/jorf/global/section_ta/JORF/SCTA/00/00/55/27/95/JORFSCTA000055279574.xml', '20261218-030832/jorf/global/section_ta/JORF/SCTA/00/00/55/27/95/JORFSCTA000055279575.xml']
-1 candidat(s) déjà examiné(s) retiré(s) de la liste
+Passage du 2026-12-19
+79 archives quotidiennes disponibles, dernière : JORF_20261219-014638.tar.gz
+JORF_20261218-213518.tar.gz : 292 textes lus, articles rattachés à 275 textes | racines XML {'JO': 146, 'SECTION_TA': 844, 'TEXTELR': 292, 'TEXTE_VERSION': 292, 'ARTICLE': 5154} | exemples ['20261218-213518/jorf/global/conteneur/JORF/CONT/00/00/55/27/92/JORFCONT000055279243.xml', '20261218-213518/jorf/global/conteneur/JORF/CONT/00/00/55/25/95/JORFCONT000055259526.xml', '20261218-213518/jorf/global/conteneur/JORF/CONT/00/00/55/22/21/JORFCONT000055222128.xml']
+JORF_20261219-014638.tar.gz : 97 textes lus, articles rattachés à 97 textes | racines XML {'JO': 1, 'SECTION_TA': 25, 'TEXTELR': 97, 'TEXTE_VERSION': 97, 'ARTICLE': 403} | exemples ['20261219-014638/jorf/global/conteneur/JORF/CONT/00/00/55/29/57/JORFCONT000055295760.xml', '20261219-014638/jorf/global/section_ta/JORF/SCTA/00/00/55/29/58/JORFSCTA000055295826.xml', '20261219-014638/jorf/global/section_ta/JORF/SCTA/00/00/55/29/58/JORFSCTA000055295847.xml']
 2 archive(s) traitée(s), 1 nouveau(x) texte(s) pertinent(s)

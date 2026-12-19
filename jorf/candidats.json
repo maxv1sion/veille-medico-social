@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-18",
+  "maj": "2026-12-19",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -391,9 +391,23 @@
     "JORF_20261216-221227.tar.gz",
     "JORF_20261217-012844.tar.gz",
     "JORF_20261217-214803.tar.gz",
-    "JORF_20261218-030832.tar.gz"
+    "JORF_20261218-030832.tar.gz",
+    "JORF_20261218-213518.tar.gz",
+    "JORF_20261219-014638.tar.gz"
   ],
   "items": [
+    {
+      "id": "JORFTEXT000055296110",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 18 décembre 2026 relatif à l'agrément de certains accords de travail applicables dans les établissements et services du secteur social et médico-social privé à but non lucratif",
+      "nor": "SFHA2634374A",
+      "datePubli": "2026-12-19",
+      "dateTexte": "2026-12-18",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296110",
+      "ajoute": "2026-12-19",
+      "fichier": "telechargements/JO/2026-12-19/JORFTEXT000055296110.txt"
+    },
     {
       "id": "JORFTEXT000055279332",
       "nature": "DECRET",
