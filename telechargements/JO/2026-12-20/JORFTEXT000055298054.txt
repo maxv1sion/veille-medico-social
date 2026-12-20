@@ -1,0 +1,259 @@
+Décret n° 2026-1213 du 18 décembre 2026 relatif aux modalités de mise en œuvre du prélèvement direct par les plateformes numériques des cotisations et contributions sociales dues par les micro-entrepreneurs et à la lutte contre la fraude aux cotisations sociales
+
+Type : Décret
+Date de signature : 2026-12-18
+Publication au Journal officiel : 2026-12-20
+NOR : CPPS2629822D
+Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054
+Source : données ouvertes DILA, archive JORF_20261220-003147.tar.gz
+
+NOTICE
+Publics concernés : Agence centrale des organismes de sécurité sociale (ACOSS), Unions pour le recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF), autorités judiciaires de l'Etat, agents du système d'inspection du travail, employeurs, travailleurs indépendants, donneurs d'ordre et maîtres d'ouvrage, vendeurs et prestataires de plateformes numériques exerçant sous le régime de la micro-entreprise, opérateurs de plateforme numérique
+
+Objet : le décret précise la procédure d'anonymisation des agents de contrôle des organismes de recouvrement des cotisations et contributions sociales et des agents de l'inspection de travail dans le cadre de leur mission de lutte contre le travail dissimulé et notamment le contenu de l'autorisation délivrée par le directeur de l'organisme et le format du numéro d'immatriculation attribué à l'agent. Le décret adapte en outre les dispositions réglementaires du code de sécurité sociale à la nouvelle procédure de « flagrance sociale ». Par ailleurs, le décret fixe le seuil à partir duquel le maître de l'ouvrage est tenu d'exercer une vigilance en matière de travail dissimulé. Il détermine également le seuil à partir duquel le maître de l'ouvrage ou le donneur d'ordre n'est pas tenu, dans le cadre de la solidarité financière, au paiement des majorations dues en raison du travail dissimulé en cas de paiement rapide des cotisations et contributions sociales éludées. Il définit également les modalités du recours qui peut être exercé auprès du président du tribunal judiciaire aux fins de suspendre l'exécution d'une contrainte émise par les organismes de recouvrement. Il adapte les dispositions du code du travail relatives à la diffusion sur le site internet du ministère chargé du travail des condamnations prononcées pour travail illégal ainsi que celles relatives à la sanction de fermeture administrative. Le décret précise les modalités selon lesquelles l'obligation de prélèvement par les opérateurs de plateforme numérique des cotisations et contributions sociales, impôts et taxes dues par leurs utilisateurs micro-entrepreneurs sur les sommes qui leur sont reversées s'appliquera à compter du 1er janvier 2027. Enfin, il organise la procédure applicable au prononcé des pénalités sanctionnant le défaut de transmission aux opérateurs de plateforme par l'un de ces utilisateurs des données permettant leur identification et par les opérateurs de plateforme à l'ACOSS de ces mêmes données.
+
+Entrée en vigueur : le texte entre en vigueur le lendemain de sa publication, à l'exception des dispositions relatives à l'obligation de vigilance en matière de travail dissimulé du maître d'ouvrage qui entrent en vigueur pour les opérations engagées à compter du 25 décembre 2026, celles relatives aux remises de majorations dont peuvent bénéficier les maîtres d'ouvrage et donneurs d'ordre qui s'appliquent pour les contrôles engagés à compter du 25 décembre 2026, celles relatives au prélèvement direct des cotisations et contributions sociales des micro-entrepreneurs par les plateformes numériques qui s'appliquent aux chiffres d'affaires et recettes réalisés à compter du 1er janvier 2027, celles relatives à la flagrance sociale qui s'appliquent pour les contrôles engagés à compter du 1er janvier 2027, celles relatives au recours qui peut être formé pour suspendre l'exécution d'une contrainte qui s'appliquent aux contraintes notifiées à compter du 1er janvier 2027, et celles relatives à l'anonymisation des agents des organismes de recouvrement et de l'inspection du travail qui entrent en vigueur pour les contrôles engagés à compter du lendemain de la publication du décret.
+
+Application : le présent décret est pris en application des articles 56, 93, 95, 96 et 98 de la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, et de l'article 6 de la loi n° 2023-1250 du 26 décembre 2023 modifiée de financement de la sécurité sociale pour 2024.
+
+VISAS
+Le Premier ministre,
+Sur le rapport du ministre de l'action et des comptes publics,
+Vu le règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE ;
+Vu le code général des impôts ;
+Vu le code des relations entre le public et l'administration, notamment son article L. 112-9 ;
+Vu le code rural et de la pêche maritime, notamment ses articles L. 724-7-1 et L. 725-3 ;
+Vu le code de la sécurité sociale ;
+Vu le code du travail ;
+Vu la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés ;
+Vu la loi n° 2023-1250 du 26 décembre 2023 modifiée de financement de la sécurité sociale pour 2024, notamment son article 6 ;
+Vu l'avis du conseil d'administration de l'Agence centrale des organismes de sécurité sociale en date du 20 novembre 2026 ;
+Vu l'avis du conseil central d'administration de la Mutualité sociale agricole en date du 24 novembre 2026 ;
+Vu l'avis du Conseil de la protection sociale des travailleurs indépendants en date du 25 novembre 2026 ;
+Vu l'avis de la Commission nationale de l'informatique et des libertés en date du 10 décembre 2026 ;
+Le Conseil d'Etat (section sociale) entendu,
+Décrète :
+
+Article 1
+Le code de la sécurité sociale est ainsi modifié :
+1° Le chapitre III du titre IV du livre II est ainsi modifié :
+a) Au 1° de l'article R. 243-19, après la référence : « L. 137-37, » est ajoutée la référence : « au L. 613-6-1, » ;
+b) A l'article R. 243-59-9, la référence : « R. 243-43-4 » est supprimée et les mots : « et R. 244-1 » sont remplacés par les mots : « , R. 244-1, R. 613-6-14, R. 613-6-15, R. 613-6-17, R. 613-6-18, R. 613-18 et R. 613-19 » ;
+2° La section 2 du chapitre III du titre Ier du livre VI est complétée par des articles R. 613-6-1 à R. 613-6-20 ainsi rédigés :
+
+« Art. R. 613-6-1. - Pour les finalités mentionnées au premier alinéa du II de l'article L. 613-6-1, les vendeurs et prestataires transmettent aux opérateurs des plateformes auxquelles ils ont recours, dans les conditions prévues par chaque opérateur :
+« 1° Leur nom de famille, leurs prénoms, leur date et leur lieu de naissance ;
+« 2° Leur adresse postale, adresse électronique et leur numéro de téléphone ;
+« 3° Leur numéro SIRET ou à défaut le numéro SIREN sous lequel est enregistrée leur activité ;
+« 4° S'ils sont redevables de la taxe mentionnée au chapitre Ier du titre II de la première partie du livre Ier du code général des impôts, leur numéro d'identification mentionné à l'article 286 ter du même code.
+« Ces données mentionnées au 1° à 3° sont transmises une fois par mois, au plus tard trois jours avant le dernier jour du mois, par les opérateurs mentionnés au premier alinéa à l'Agence centrale des organismes de sécurité sociale. »
+
+« Art. R. 613-6-2. - Avant le terme du mois civil au cours duquel l'opérateur de plateforme a procédé à la transmission des données mentionnée au dernier alinéa de l'article R. 613-6-1, l'Agence centrale des organismes de sécurité sociale lui transmet :
+« 1° La liste des vendeurs et prestataires devant faire l'objet d'un prélèvement par l'opérateur en application du I de l'article L. 613-6-1 au titre de leur activité sur cette plateforme, le cas échéant, au cours du mois suivant ;
+« 2° Le ou les taux de prélèvement applicables au cours du mois suivant pour chaque catégorie d'activité exercée sur la plateforme et selon la situation particulière de chaque vendeur ou prestataire.
+
+« Art. R. 613-6-3. - Le montant des cotisations et contributions sociales, impôts et taxes dus par les vendeurs et les prestataires mentionnés au premier alinéa du I de l'article L. 613-6-1 est prélevé par les opérateurs mentionnés à ce même alinéa sur les sommes qu'ils versent à ces mêmes vendeurs et prestataires au titre du chiffre d'affaires ou des recettes réalisés par l'intermédiaire de leur plateforme à chacun de ces versements.
+« Ces différents montants sont exprimés en euros. Si des ventes ou des prestations ont été effectuées dans une autre monnaie, l'opérateur de plateforme les convertit en euros en leur appliquant le taux de change en vigueur le jour du versement au vendeur ou au prestataire. Le change est effectué par application du taux de change publié par la Banque centrale européenne correspondant au jour concerné ou, si aucune publication n'est intervenue ce jour-là, du taux de change du jour de publication précédent.
+« Pour réaliser les prélèvements mentionnés au premier alinéa, les opérateurs de plateforme appliquent le taux de prélèvement communiqué par l'Agence centrale des organismes de sécurité sociale selon les modalités prévues à l'article R. 613-6-2. Le taux appliqué correspond à la catégorie d'activité exercée par le vendeur ou prestataire, à la situation particulière de ce dernier et au mois du versement.
+
+« Art. R. 613-6-4. - L'opérateur de plateforme transmet chaque mois, au plus tard le dixième jour du mois, à l'Agence centrale des organismes de sécurité sociale :
+« 1° Le montant du chiffre d'affaires ou des recettes réalisés le mois précédent par l'intermédiaire de la plateforme, par catégorie d'activité, par chaque vendeur ou prestataire déduction faite, le cas échéant, du montant de la taxe mentionnée au chapitre Ier du titre II de la première partie du livre Ier du code général des impôts appliqué à ce montant par le vendeur ou le prestataire quand ce montant est connu de l'opérateur ;
+« 2° Le cas échéant, le numéro d'identification mentionné au 4° de l'article R. 613-6-1 en précisant si l'opérateur a connaissance du montant de la taxe mentionné au 1° ;
+« 3° Le montant des sommes prélevées le mois précédent en application de l'article R. 613-6-3 pour chaque vendeur ou prestataire et par catégorie d'activité.
+« S'il constate que les informations ou données transmises à l'Agence centrale des organismes de sécurité sociale doivent être corrigées, l'opérateur de plateforme lui transmet sans délai les corrections opérées auprès du vendeur ou du prestataire concerné ou, s'agissant d'une correction apportée au numéro d'identification mentionné au 2°, au plus tard lorsque le vendeur ou le prestataire concerné a été informé de cette correction.
+« Les demandes de régularisation et les contestations des montants déclarés par l'opérateur en application du présent article formées par le vendeur ou le prestataire sont adressées à l'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont il relève.
+
+« Art. R. 613-6-5. - Dans le délai mentionné au premier alinéa de l'article R. 613-6-4, l'opérateur de plateforme reverse les sommes prélevées le mois précédent en application de l'article R. 613-6-3 par virement à l'organisme mentionné à l'article L. 213-1 désigné à cette fin par le directeur de l'Agence centrale des organismes de sécurité sociale.
+
+« Art. R. 613-6-6. - En l'absence de reversement par l'opérateur de plateforme des sommes prélevées en application de l'article R. 613-6-5, ces sommes sont recouvrées auprès de l'opérateur par l'organisme mentionné à l'article L. 213-1 désigné à cette fin par le directeur de l'Agence centrale des organismes de sécurité sociale dans les conditions et sous les garanties, sûretés et sanctions applicables aux cotisations et contributions précomptées sur la rémunération des salariés prévues aux chapitres III et IV du titre IV du livre II, sans préjudice des sanctions applicables en vertu des II et IV de l'article L. 613-6-1.
+
+« Art. R. 613-6-7. - Les opérateurs de plateforme informent chaque vendeur et prestataire devant faire l'objet d'un prélèvement en application du I de l'article L. 613-6-1 :
+« 1° Avant le premier prélèvement :
+« a) De la date à partir de laquelle les prélèvements commencent à s'appliquer aux ventes ou aux prestations qu'ils réalisent ainsi que de l'éventuelle suspension de ces prélèvements ;
+« b) Des modalités de régularisation et de contestation auprès de l'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont relève le vendeur ou le prestataire des montants déclarés par l'opérateur en application de l'article R. 613-6-4 ;
+« c) De ce que les prélèvements réalisés au titre de l'article R. 613-6-3 ne le dispensent pas des obligations de déclaration et de paiement des cotisations et contributions sociales, impôts et taxes auxquels les vendeurs et prestataires restent soumis pour la part de leur chiffre d'affaires ou de recettes qui n'a pas fait l'objet de ces prélèvements ;
+« d) Du traitement de leurs données à caractère personnel mis en place pour réaliser les prélèvements mentionnés à l'article R. 613-6-3. Cette information comporte les mentions prévues aux articles 13 et 14 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, en particulier l'information selon laquelle le droit d'opposition ne s'applique pas au traitement mentionné à l'article R. 613-6-10 et à l'exercice de leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 du même règlement ; Les personnes dont les données et informations sont traitées peuvent exercer leurs droits auprès de l'Agence centrale des organismes de sécurité sociale ;
+« 2° Chaque mois :
+« a) De leur identification par l'Agence centrale des organismes de sécurité sociale dans la liste des vendeurs et prestataires devant faire l'objet d'un prélèvement au cours du mois suivant mentionnée au 1° de l'article R. 613-6-3 ;
+« b) Du ou des taux de prélèvement applicables au cours du mois suivant pour chaque catégorie d'activité et selon la situation particulière de chaque vendeur ou prestataire qui leur ont été communiqué par l'Agence centrale des organismes de sécurité sociale1 en application du 2° de l'article R. 613-6-2 ;
+« 3° Du montant des sommes prélevées, des montants de chiffre d'affaires ou de recettes auxquelles elles se rapportent et du taux appliqué.
+
+« Art. R. 613-6-8. - L'organisme mentionné à l'article L. 213-1 ou à l'article L. 752-1 dont relève le vendeur ou le prestataire informe les vendeurs et prestataires des montant prélevés et des montants de chiffre d'affaires ou de recettes auxquels ils se rapportent, tels que déclarés par les opérateurs de plateforme en application de l'article R. 243-6-4.
+« Il informe également les vendeurs et prestataires du traitement de leurs données à caractère personnel mis en place en application de l'article R. 613-6-10. Cette information comporte les mentions prévues à l'article 14 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, en particulier l'information selon laquelle le droit d'opposition ne s'applique pas à ce traitement et à l'exercice de leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 du même règlement.
+
+« Art. R. 613-6-9. - L'Agence centrale des organismes de sécurité sociale met en place un téléservice qui permet aux opérateurs de plateformes mentionnés au premier alinéa du II et du III de l'article L. 613-6-1 :
+« 1° De transmettre les données et informations mentionnées à l'article R. 613-6-1 et au 2° de l'article R. 613-6-4 ;
+« 2° De recevoir la liste des vendeurs et prestataires mentionnée au 1° de l'article R. 613-6-2 ;
+« 3° De recevoir les taux de prélèvement mentionnés au 2° de l'article R. 613-6-2 ;
+« 4° De déclarer les montants de chiffre d'affaires ou des recettes mentionnés au 1° de l'article R. 613-6-4 ;
+« 5° De déclarer le montant des sommes prélevées mentionné au 3° de l'article R. 613-6-4 ;
+« 6° De reverser les sommes mentionnées à l'article R. 613-6-5 et d'être remboursés par l'organisme mentionné à ce même article en cas de trop perçu ;
+« 7° De corriger, si nécessaire, les données, informations et montants mentionnés au 1°, au 4° et au 5° initialement transmis ou déclarés.
+
+« Art. R. 613-6-10. - L'Agence centrale des organismes de sécurité sociale est autorisée à mettre en œuvre un traitement automatisé des données à caractère personnel enregistrées dans le téléservice mentionné à l'article R. 613-6-9 pour les finalités suivantes :
+« 1° L'établissement de la liste des vendeurs et prestataires mentionnée au 1° de l'article R. 613-6-2 ;
+« 2° La détermination des taux de prélèvement mentionnés au 2° de l'article R. 613 6-2 ;
+« 3° Le recouvrement des cotisations et contributions sociales ainsi que des taxes et, le cas échéant, du versement libératoire mentionné au I de l'article 151-0 du code général des impôts, mentionnés au premier alinéa du I de l'article L. 613-6-1 ;
+« Le traitement est placé sous la responsabilité de traitement de l'Agence centrale des organismes de sécurité sociale et mis en œuvre pour l'exécution d'une mission d'intérêt public, conformément au e du 1 de l'article 6 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données.
+
+« Art. R. 613-6-11. - Les données à caractère personnel susceptibles d'être enregistrées pour les besoins du traitement mentionné à l'article R. 613-6-10 sont les suivantes :
+« 1° Les données mentionnées au dernier alinéa de l'article R. 613-6-1 ;
+« 2° Les données et informations mentionnées aux 1° à 3° de l'article R. 613-6-4.
+« Seuls les agents de l'Agence centrale des organismes de sécurité sociale et des organismes désignés mentionnés aux articles R. 613-6-5 et R. 613-6-6 spécialement habilités par le directeur de ces organismes ont accès au traitement à raison de leurs attributions et dans la limite du besoin d'en connaître.
+« Les personnels habilités des opérateurs de plateforme ont accès au traitement pour les seules données qui concernent les vendeurs et prestataires ayant recours à cette plateforme.
+« Les agents des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1 ainsi que ceux des autres organismes de sécurité sociale et de l'administration fiscale, spécialement habilités par leur directeur, peuvent être destinataires des données enregistrées dans le traitement, pour l'accomplissement de leurs missions de recouvrement, d'ouverture de droits, de calcul des prestations, d'information des assurés et de contrôle à raison de leurs attributions et dans la limite du besoin d'en connaître.
+
+« Art. R. 613-6-12. - Les données à caractère personnel mentionnées à l'article R. 613-6-11 ne peuvent être conservées dans le traitement au-delà de cinq ans.
+« En cas de contestation ou de contentieux, ces délais sont prorogés, le cas échéant, jusqu'à l'intervention d'une décision juridictionnelle définitive.
+« L'enregistrement, l'utilisation, la conservation et la transmission de ces données sont réalisés selon des modalités propres à garantir leur confidentialité.
+
+« Art. R. 613-6-13. - En application du e du paragraphe 1 de l'article 23 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données et de l'article 56 de la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés, le droit d'opposition prévu à l'article 21 de ce même règlement ne s'applique pas au traitement de données prévu à l'article R. 631-6-10.
+« Les vendeurs et prestataires dont les données à caractère personnel sont susceptibles d'être enregistrées pour les besoins du traitement mentionné à l'article R. 613-6-10 exercent leurs droits d'accès, de rectification et d'effacement des données prévus respectivement aux articles 15, 16 et 17 de ce même règlement auprès de l'Agence centrale des organismes de sécurité sociale.
+
+« Art. R. 613-6-14. - Lorsque l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale envisage de prononcer la pénalité mentionnée au 2° du II de l'article L. 613-6-1, le directeur de l'organisme en informe l'opérateur de la plateforme en lui indiquant :
+« 1° Les documents, informations et données examinés, les données inexactes ou manquantes ainsi que les vendeurs et prestataires dont l'identification n'a pas été rendue possible ;
+« 2° Les périodes auxquelles se rapportent ces documents, informations et données et, le cas échéant, les données inexactes ou manquantes et les impossibilités d'identification mentionnées au 1° ;
+« 3° Le montant de la pénalité envisagé ;
+« 4° La faculté dont il dispose de régulariser les données inexactes ou manquantes dans un délai de trente jours ;
+« 5° La faculté dont il dispose de répondre aux observations faites et notamment de communiquer à l'organisme tout élément apportant la preuve que l'impossibilité d'identification des vendeurs et prestataires est imputable à un manquement de ces derniers aux obligations prévues au premier alinéa du II de l'article L. 643-6-1 dans ce même délai ;
+« 6° Le droit pour l'organisme d'engager la mise en recouvrement de la pénalité en l'absence de réponse ou de régularisation de sa part à l'issue dans ce même délai.
+
+« Art. R. 613-6-15. - Lorsque l'opérateur a fait part de ses observations dans le délai prévu au 5° de l'article R. 613-6-14, le directeur de l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale répond aux observations de l'opérateur dans un délai de trente jours tenant compte, le cas échéant, des régularisations réalisées dans le délai prévu au 4° de l'article R. 613-6-14.
+« Il lui confirme s'il maintient ou non la pénalité et s'il y a lieu, le cas échéant, de modifier le montant initialement envisagé mentionné au 3° de l'article R. 613-6-14.
+
+« Art. R. 613-6-16. - Il est tenu compte pour déterminer le montant de la pénalité mentionnée au 2° du II de l'article L. 613-6-1 des éléments suivants :
+« 1° La proportion de données inexactes ou manquantes par rapport à l'ensemble des données à transmettre par l'opérateur de la plateforme ;
+« 2° Le chiffre d'affaires annuel réalisé par l'opérateur l'année précédente ;
+« 3° Les mesures mises en place par l'opérateur pour réduire le nombre de données inexactes ou manquantes et les impossibilités d'identification de vendeurs ou prestataires dont il a apporté la preuve ;
+« 4° L'inobservation répétée par l'opérateur des obligations de transmission prévues au premier alinéa du II de l'article L. 643-6-1 et de ses obligations de déclaration et de paiement auprès des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1.
+
+« Art. R. 613-6-17. - Lorsque l'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale envisage de prononcer la pénalité mentionnée au 1° du II de l'article L. 613-6-1, il en informe le vendeur ou prestataire concerné en lui indiquant :
+« 1° Les documents, informations et données examinés ainsi que les données inexactes ou manquantes ;
+« 2° Les périodes auxquelles se rapportent ces documents, informations et données ; le cas échéant, les données inexactes ou manquantes ;
+« 3° Le montant de la pénalité envisagé ;
+« 4° La faculté dont il dispose de répondre à ces observations et notamment de communiquer à l'organisme tout élément permettant d'apporter la preuve de sa transmission à l'opérateur de plateforme des données permettant son identification dans un délai de trente jours ;
+« 5° Le droit pour l'organisme d'engager la mise en recouvrement de la pénalité en l'absence de réponse de sa part à l'issue de ce même délai.
+
+« Art. R. 613-6-18. - Lorsque le vendeur ou prestataire a fait part de ses observations dans le délai prévu au 4° de l'article R. 613-6-17, l'organisme désigné mentionné à l'article L. 213-1 répond aux observations du vendeur ou du prestataire dans un délai de trente jours et lui confirme s'il maintient ou non la pénalité et s'il y a lieu, le cas échéant, de modifier le montant initialement envisagé mentionné au 3° de l'article R. 613-6-17.
+
+« Art. R. 613-6-19. - Il est tenu compte pour déterminer le montant de la pénalité mentionnée au 1° du II de l'article L. 613-6-1 des éléments suivants :
+« 1° Le montant du chiffre d'affaires ou des recettes réalisés par le vendeur ou le prestataire par l'intermédiaire de la plateforme ;
+« 2° L'inobservation répétée par le vendeur ou le prestataire des obligations de transmission prévues au premier alinéa du II de l'article L. 643-6-1 et de ses obligations de déclaration et de paiement auprès des organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1.
+
+« Art. R. 613-6-20. - L'organisme mentionné à l'article L. 213-1 désigné par le directeur de l'Agence centrale des organismes de sécurité sociale engage, dans les conditions définies à l'article R. 244-1, la mise en recouvrement des pénalités prévues aux 1° et 2° du II de l'article L. 613-6-1 :
+« 1° Soit en l'absence de réponse de l'opérateur, du vendeur ou du prestataire à l'issue du délai fixé au 5° de l'article R. 613-6-14 et au 4° de l'article R. 613-6-17 ;
+« 2° Soit après la notification de la décision mentionnée aux articles R. 613-6-15 et R. 613-6-18 ».
+
+Article 2
+Le code de la sécurité sociale est ainsi modifié :
+1° Le chapitre III du titre III du livre Ier est ainsi modifié :
+a) L'article R. 133-1 est ainsi rédigé :
+
+« Art. R. 133-1. - Outre les mentions prévues au second alinéa du I de l'article L. 133-1, le procès-verbal de flagrance sociale prévu au même article mentionne la période concernée, les faits constatés, les circonstances susceptibles de menacer le recouvrement de tout ou partie de la créance et, lorsqu'il est fait application des dispositions de l'article L. 8271-6 du code du travail, l'auteur du constat.
+« Une copie du procès-verbal est notifiée à la personne contrôlée par tout moyen permettant de rapporter la preuve de sa date de réception. » ;
+
+b) A l'article R. 133-1-1 :
+i) Les I et II sont supprimés et les III, IV, V deviennent les I, II, III ;
+ii) Au I, les mots : « En l'absence de production de garanties ou lorsque le directeur de l'organisme de recouvrement constate que les garanties produites sont insuffisantes au regard de l'estimation qu'il en a faite » sont remplacés par les mots : « Après la notification de la copie du procès-verbal de flagrance sociale » et le troisième alinéa est supprimé ;
+iii) Au premier alinéa du II, la référence : « III » est remplacée par la référence « I » ;
+iv) Au III, la référence : « V » est remplacée par la référence : « III » ;
+c) L'article R. 133-4 est ainsi rétabli :
+
+« Art. R. 133-4. - La demande d'arrêt de l'exécution provisoire mentionnée à l'article L. 244-9 du présent code et au 1° du II de l'article L. 725-3 du code rural et de la pêche maritime est formée par assignation.
+« Le président du tribunal judiciaire spécialement désigné en application de l'article L. 211-16 du code de l'organisation judiciaire statue en référé.
+« Sous réserve des dispositions particulières du présent article, les demandes sont formées, instruites et jugées conformément aux dispositions du code de procédure civile.
+« L'ordonnance rendue est insusceptible d'appel et de pourvoi. Elle peut être modifiée ou rapportée en référé en cas de circonstances nouvelles. » ;
+
+2° A la section 4 du chapitre III du titre IV du livre II :
+a) A l'article R. 243-59 :
+i) Au quatrième alinéa du III, le mot : « document » est remplacé par le mot : « procès-verbal » et les mots : « ou les différents éléments listés au premier alinéa de cet article » sont supprimés ;
+ii) Aux cinquième et septième alinéas du III, le mot : « document » est remplacé par le mot : « procès-verbal » ;
+iii) Au dernier alinéa du III, le mot : « huitième » est remplacé par le mot : « neuvième » et le mot : « dixième » est remplacé par le mot : « onzième » ;
+b) L'article R. 243-60-2 est ainsi rétabli :
+
+« Art. R. 243-60-2. - Le délai mentionné au deuxième alinéa du II de l'article L. 243-7-7 est de trente jours à compter de la notification de la mise en demeure. » ;
+
+c) L'article R. 243-60-3 est ainsi rétabli :
+
+« Art. R 243-60-3. - I. - L'autorisation mentionnée à l'article L. 243-10 est délivrée par écrit. Elle indique :
+« 1° L'identité de l'agent de contrôle qui en est bénéficiaire et le numéro d'immatriculation administrative qui lui est attribué ;
+« 2° La procédure au titre de laquelle elle est délivrée ;
+« 3° Les conditions d'exercice du contrôle qui la motivent.
+« En cas d'urgence, par dérogation au premier alinéa, l'autorisation peut être délivrée par tout moyen. Dans ce cas, le directeur de l'organisme dont relève l'agent la confirme dès le premier jour ouvrable suivant sa délivrance dans les conditions prévues aux 1° à 3° du présent I.
+« II. - Cette autorisation est valable pour toute la durée de la procédure au titre de laquelle elle est délivrée et pour l'ensemble des actes liés à l'exercice de la mission de l'agent qui en est bénéficiaire. » ;
+
+d) Sont insérés deux articles R. 243-60-4 et R. 243-60-5 ainsi rédigés :
+
+« Art. R. 243-60-4. - I. - Le numéro d'immatriculation administrative mentionné au I de l'article L. 243-10 est constitué d'un code composé de caractères alphanumériques attribué individuellement à l'agent et permettant de l'identifier avec certitude.
+« II. - Dans le cas où le numéro d'immatriculation délivré à l'agent ne permet plus d'assurer son anonymat, un nouveau numéro peut lui être attribué par l'autorité compétente.
+
+« Art. R. 243-60-5. - Pour l'application du deuxième alinéa du II de l'article L. 243-10, la requête est adressée, par lettre recommandée avec demande d'avis de réception ou par remise, au greffe de la juridiction de jugement, contre récépissé. »
+
+Article 3
+Le code rural et de la pêche maritime est ainsi modifié :
+A l'article R. 724-9, après la référence : « R. 243-59-10 », sont insérés les mots : « et R. 243-60-2 à R. 243-60-5 ».
+
+Article 4
+Le code du travail est ainsi modifié :
+1° Il est ajouté dans le chapitre III du titre Ier du livre Ier de la huitième partie une section 6 intitulée « Mesure d'anonymisation des agents » et comprenant les articles R. 8113-10, R. 8113-11 et R. 8113-12 ainsi rédigés :
+
+« Art. R. 8113-10. - I. - L'autorisation mentionnée à l'article L. 8113-12 est délivrée par écrit par le directeur régional de l'économie, de l'emploi, du travail et des solidarités pour les agents de contrôle de l'inspection du travail mentionnés à l'article L. 8112-1 du code du travail ou par le directeur général du travail pour les agents de contrôle affectés au groupe national de veille, d'appui, et de contrôle visé à l'article R. 8121-15 du code du travail. L'autorisation indique :
+« 1° L'identité de l'agent de contrôle qui en est bénéficiaire et le numéro d'immatriculation administrative qui lui est attribué ;
+« 2° La procédure au titre de laquelle elle est délivrée ;
+« 3° Les conditions d'exercice du contrôle qui la motivent.
+« En cas d'urgence, l'autorisation peut être délivrée par tout moyen. Dans ce cas, elle est confirmée dès le premier jour ouvrable suivant sa délivrance dans les conditions prévues aux 1° à 3° du présent I.
+« II. - Cette autorisation est valable pour toute la durée de la procédure au titre de laquelle elle est délivrée et pour l'ensemble des actes liés à l'exercice de la mission de l'agent qui en est bénéficiaire.
+
+« Art. R. 8113-11. - Le numéro d'immatriculation administrative mentionné au du I de l'article L. 8113-12 est constitué d'un code composé de caractères alphanumériques attribué individuellement à l'agent et permettant de l'identifier avec certitude.
+« Dans le cas où le numéro d'immatriculation délivré à l'agent ne permet plus d'assurer son anonymat, un nouveau numéro peut lui être attribué par l'autorité compétente.
+
+« Art. R. 8113-12. - Pour l'application du deuxième alinéa du II de l'article L. 8113-12, la requête est adressée, par lettre recommandée avec demande d'avis de réception ou par remise, au greffe de la juridiction de jugement, contre récépissé. » ;
+2° A la première phrase de l'article R. 8211-1, les mots : « sixième alinéa de l'article L. 8224-3, à la seconde phrase du 4° de l'article L. 8256-3 ainsi qu'au dernier alinéa des articles L. 8224-5, L. 8234-1, L. 8234-2, L. 8243-1, L. 8243-2 et L. 8256-7 » sont remplacés par les mots : « 4° de l'article L. 8224-3, au 3° de l'article L. 8224-5, au dernier alinéa des articles L. 8234-1, L. 8234-2, L. 8243-1, L. 8243-2 et L. 8256-7, ainsi qu'au 4° de l'article L. 8256-3 ».
+
+3° Après l'article R. 8222-1, il est inséré un article R. 8222-1-1 ainsi rédigé :
+
+« Art. R. 8222-1-1. - Le montant minimal mentionné au premier alinéa de l'article L. 8222-1-1 est fixé à 5 000 euros hors taxes. »
+4° La première phase de l'article R. 8272-7 est ainsi modifiée :
+a) Les mots : « l'employeur verbalisé » sont remplacés par les mots : « la personne concernée » ;
+b) Les mots : « qu'il encourt » sont remplacés par les mots : « qu'elle encourt » ;
+5° L'article R. 8272-8 est ainsi modifié :
+a) Au premier alinéa :
+i) Les mots : « ayant servi à commettre l'infraction conformément » sont remplacés par le mot : « mentionnés » ;
+ii) Après les mots : « des infractions relevées », sont insérés les mots : « ou des manquements constatés » ;
+b) Au troisième alinéa :
+i) Après les mots : « tout autre matériel », il est inséré le mot : « lui » ;
+ii) Les mots : « à l'employeur » sont supprimés ;
+6° Le premier alinéa de l'article R. 8272-9 est ainsi modifié :
+a) Les mots : « l'employeur mis en cause » sont remplacés par les mots : « l'entreprise mise en cause » ;
+b) Les mots : « son entreprise » sont remplacés par les mots : « celle-ci » ;
+c) Les mots : « l'établissement mis en cause » sont remplacés par les mots : « le lieu concerné » ;
+d) La seconde occurrence du mot : « employeur » est remplacée par le mot : « concerné ».
+
+Article 5
+1° Les dispositions du b du 2° de l'article 2 s'appliquent aux contrôles engagés à compter du 25 décembre 2026 et celles du 3° de l'article 4 aux opérations engagées à compter de la même date ;
+2° Les dispositions des a et b du 1° et a du 2° de l'article 2 s'appliquent aux contrôles engagés à compter du 1er janvier 2027 ;
+3° Les dispositions de l'article 1er s'appliquent aux chiffres d'affaires et aux recettes réalisés à compter du 1er janvier 2027 ;
+4° Les dispositions du c du 1° de l'article 2 s'appliquent aux contraintes notifiées à compter du 1er janvier 2027 ;
+5° Les dispositions des c et d du 2° de l'article 2 et le 1° de l'article 4 s'appliquent aux contrôles engagés à compter du lendemain de la publication du présent décret.
+
+Article 6
+Le ministre du travail et des solidarités, la ministre de la santé, des familles, de l'autonomie et des personnes handicapées et le ministre de l'action et des comptes publics sont chargés, chacun en ce qui le concerne, de l'exécution du présent décret, qui sera publié au Journal officiel de la République française.
+
+SIGNATAIRES
+Fait le 18 décembre 2026.
+
+Sébastien LECORNU
+
+Par le Premier ministre :
+
+Le ministre de l'action et des comptes publics,
+
+David AMIEL
+
+Le ministre du travail et des solidarités,
+
+Jean-Pierre FARANDOU
+
+La ministre de la santé, des familles, de l'autonomie et des personnes handicapées,
+
+Stéphanie RIST
