@@ -1,8 +1,53 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-18"
+    "derniereMaj": "2026-12-21"
   },
   "items": [
+    {
+      "id": "decret-2026-1213",
+      "date": "2026-12-20",
+      "dateTexte": "2026-12-18",
+      "type": "Décret",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Travail dissimulé - vigilance",
+      "accroche": "Obligation de vigilance du maître d'ouvrage dès 5 000 euros HT",
+      "titre": "Décret n° 2026-1213 du 18 décembre 2026 relatif aux modalités de mise en œuvre du prélèvement direct par les plateformes numériques des cotisations et contributions sociales dues par les micro-entrepreneurs et à la lutte contre la fraude aux cotisations sociales",
+      "resume": "Pris pour l'application de la **loi du 25 juin 2026 contre les fraudes sociales et fiscales**, le décret fixe le **seuil de vigilance du maître d'ouvrage** en matière de **travail dissimulé**, adapte les contrôles Urssaf à la **flagrance sociale** et organise le prélèvement des cotisations des micro-entrepreneurs par les plateformes numériques.",
+      "points": [
+        "**Maître d'ouvrage** : obligation de vigilance en matière de travail dissimulé à partir d'un montant de **5 000 euros hors taxes** (article R. 8222-1-1 du code du travail), pour les **opérations engagées à compter du 25 décembre 2026**",
+        "Fixation du seuil permettant au maître d'ouvrage ou au donneur d'ordre d'être dispensé des **majorations** dues au titre de la **solidarité financière** en cas de paiement rapide des cotisations éludées, pour les **contrôles engagés à compter du 25 décembre 2026**",
+        "**Flagrance sociale** : procédure applicable aux **contrôles engagés à compter du 1er janvier 2027**",
+        "**Recours devant le président du tribunal judiciaire** pour suspendre l'exécution d'une **contrainte** Urssaf, pour les contraintes notifiées à compter du 1er janvier 2027",
+        "Possibilité d'**anonymisation des agents** de l'Urssaf et de l'inspection du travail dans la lutte contre le travail dissimulé"
+      ],
+      "application": "Entrée en vigueur le 21 décembre 2026, avec des dates propres au 25 décembre 2026 (vigilance et majorations) et au 1er janvier 2027 (flagrance sociale, contraintes, plateformes).",
+      "impact": "L'employeur qui fait réaliser des travaux ou commande une prestation d'au moins 5 000 euros HT doit recueillir les attestations de vigilance de son cocontractant, sous peine d'être solidairement tenu des cotisations éludées. Il doit aussi intégrer les nouvelles règles de contrôle et de contestation des contraintes Urssaf.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054",
+      "ajoute": "2026-12-21"
+    },
+    {
+      "id": "arrete-2026-12-18-agrement",
+      "date": "2026-12-19",
+      "dateTexte": "2026-12-18",
+      "type": "Arrêté",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Agrément des accords",
+      "accroche": "54 accords d'entreprise agréés, 13 refusés",
+      "titre": "Arrêté du 18 décembre 2026 relatif à l'agrément de certains accords de travail applicables dans les établissements et services du secteur social et médico-social privé à but non lucratif",
+      "resume": "L'arrêté **agrée 54 accords d'entreprise et décisions unilatérales** et en **refuse 13**, après avis de la Commission nationale d'agrément du 17 décembre 2026. Il ne comporte aucun accord de branche.",
+      "points": [
+        "**Agréés** : prime de partage de la valeur, égalité professionnelle, télétravail, droit à la déconnexion, travail de nuit, forfait annuel en jours, complémentaire santé et prévoyance, mesures seniors, CSE, plans de sauvegarde de l'emploi",
+        "Plusieurs accords agréés portent sur l'**harmonisation consécutive à l'intégration des accords CHRS dans la CCN 66** ou sur la **transition de socle conventionnel de la complémentaire santé**",
+        "**Refusés** : surtout des **primes de partage de la valeur**, ainsi que des mesures salariales (prime mensuelle en points, échelon de fin de carrière, classement indiciaire), un compte épargne temps et un accord sur la durée du travail et les congés",
+        "Un refus d'agrément de l'**arrêté du 16 septembre 2026** (prime de partage de la valeur) est **abrogé**"
+      ],
+      "application": "Agrément à compter de la date d'effet prévue par chaque accord ou, à défaut, du lendemain de la publication au JO du 19 décembre 2026.",
+      "impact": "Un accord ou une décision unilatérale non agréé ne peut pas prendre effet dans un ESSMS financé (article L. 314-6 du CASF). Les employeurs doivent vérifier l'agrément avant de verser une prime de partage de la valeur ou une mesure salariale nouvelle.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055296110",
+      "ajoute": "2026-12-21"
+    },
     {
       "id": "note-dgrines-2026-191",
       "date": "2026-12-17",
@@ -23,6 +68,28 @@
       "source": "Bulletins officiels Solidarités",
       "url": "https://bulletins-officiels.social.gouv.fr/note-dinformation-ndeg-dgrinessdtp2026191-du-15-decembre-2026-relative-la-diffusion-du-cahier-des-charges-des-fonctionnalites-numeriques-en-vue-de-la-mise-en-oeuvre-du-parcours-coordonne-renforce-pcr-enfance-protegee",
       "ajoute": "2026-12-18"
+    },
+    {
+      "id": "cass-soc-2026-12-16-24-22098",
+      "date": "2026-12-16",
+      "type": "Jurisprudence",
+      "theme": "Temps de travail et congés",
+      "sujet": "Formation syndicale",
+      "accroche": "Pas d'heures supplémentaires au-delà de l'horaire habituel",
+      "titre": "Cour de cassation, civile, Chambre sociale, 16 décembre 2026, 24-22.098, Publié au bulletin",
+      "resume": "Le temps passé en **congé de formation économique, sociale, environnementale et syndicale** au-delà de l'**horaire habituel** du salarié n'est **pas assimilé à du temps de travail effectif** et n'ouvre donc pas droit à des **heures supplémentaires**.",
+      "points": [
+        "Le salarié, éducateur, réclamait le paiement d'**heures supplémentaires** et de **repos compensateur** pour des temps de formation dépassant son horaire habituel",
+        "L'article **L. 2145-10** du code du travail assimile la durée du congé à du temps de travail effectif, mais les temps **supérieurs à l'horaire habituel** ne sont **pas assimilés par la loi**",
+        "Le salarié conserve le **maintien total de sa rémunération** pendant le congé (article **L. 2145-6**)",
+        "**Cassation** de l'ordonnance de référé du conseil de prud'hommes qui avait fait droit à la demande"
+      ],
+      "application": "Salariés bénéficiant d'un congé de formation économique, sociale, environnementale et syndicale.",
+      "impact": "L'employeur maintient la rémunération habituelle pendant la formation, sans payer d'heures supplémentaires pour le temps qui dépasse l'horaire habituel, sauf stipulation conventionnelle ou usage plus favorable.",
+      "reference": "Cass. soc. 16 déc. 2026, n° 24-22.098",
+      "source": "Légifrance (Cour de cassation)",
+      "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000055271703",
+      "ajoute": "2026-12-21"
     },
     {
       "id": "ppl-epargne-salariale",
@@ -1284,14 +1351,15 @@
           "libelle": "Dépôt au Parlement"
         },
         {
-          "date": "2026-12-16",
-          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées - motions de censure rejetées le 16 décembre 2026 (145 et 169 voix, pour 288 requises), texte considéré comme adopté en nouvelle lecture par l'Assemblée nationale, puis rejeté le même jour par le Sénat (question préalable, T.A. n° 47) - lecture définitive à l'Assemblée nationale : article 49 alinéa 3 engagé le 16 décembre 2026, 2 motions de censure déposées, examen prévu le 18 décembre 2026",
-          "fait": false,
+          "date": "2026-12-18",
+          "detail": "1re lecture à l'Assemblée nationale - texte rejeté le 23 octobre 2026 après la suppression des articles de la première partie (texte n° 358) - rapport de la commission des affaires sociales du Sénat déposé le 4 novembre 2026 (n° 144), examen en séance publique au Sénat à partir du 9 novembre 2026 - première partie (recettes) adoptée par le Sénat le 13 novembre 2026 (200 voix pour, 110 contre), examen de la partie dépenses en cours - ensemble du texte adopté en première lecture par le Sénat le 18 novembre 2026 (201 voix pour, 124 contre), suite de la navette à venir - commission mixte paritaire réunie le 26 novembre 2026 sans parvenir à un accord, nouvelle lecture à l'Assemblée nationale : engagement de la responsabilité du Gouvernement (article 49 alinéa 3) le 8 décembre 2026 sur l'article liminaire et la première partie, 2 motions de censure rejetées le 11 décembre 2026 - article 49 alinéa 3 engagé le 11 décembre 2026 sur la deuxième partie (motions de censure rejetées le 14 décembre 2026), puis le 14 décembre 2026 sur la troisième partie et l'ensemble du texte, 2 motions de censure déposées - motions de censure rejetées le 16 décembre 2026 (145 et 169 voix, pour 288 requises), texte considéré comme adopté en nouvelle lecture par l'Assemblée nationale, puis rejeté le même jour par le Sénat (question préalable, T.A. n° 47) - lecture définitive à l'Assemblée nationale : article 49 alinéa 3 engagé le 16 décembre 2026, 2 motions de censure déposées, examen prévu le 18 décembre 2026 - motions de censure rejetées le 18 décembre 2026 (119 et 149 voix, pour 288 requises), texte définitivement adopté le 18 décembre 2026",
+          "fait": true,
           "libelle": "Examen et adoption"
         },
         {
           "fait": false,
-          "libelle": "Promulgation"
+          "libelle": "Promulgation",
+          "detail": "Texte définitivement adopté le 18 décembre 2026, décision du Conseil constitutionnel puis promulgation à venir"
         }
       ],
       "source": "Sécurité sociale",
