@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-23",
   "traites": [
     "JORF_20260525-201636.tar.gz",
     "JORF_20260526-212444.tar.gz",
@@ -398,32 +398,46 @@
     "JORF_20261220-003147.tar.gz",
     "JORF_20261220-212727.tar.gz",
     "JORF_20261221-220843.tar.gz",
-    "JORF_20261222-012835.tar.gz"
+    "JORF_20261222-012835.tar.gz",
+    "JORF_20261222-213619.tar.gz",
+    "JORF_20261223-095133.tar.gz"
   ],
   "items": [
     {
-      "id": "JORFTEXT000055309108",
-      "nature": "DECRET",
-      "titre": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
-      "nor": "TRST2614523D",
-      "datePubli": "2026-12-22",
-      "dateTexte": "2026-12-21",
-      "type": "Décret",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
-      "ajoute": "2026-12-22",
-      "fichier": "telechargements/JO/2026-12-22/JORFTEXT000055309108.txt"
+      "id": "JORFTEXT000055318357",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 16 décembre 2026 portant fixation en métropole au titre de l'année 2027 du montant des cotisations dues au titre du régime de l'assurance contre les accidents du travail et les maladies professionnelles des non-salariés agricoles et des personnes mentionnées à l'article L. 731-23 du code rural et de la pêche maritime et de la part des cotisations affectées à chaque catégorie de dépenses de ce régime",
+      "nor": "AGRS2633826A",
+      "datePubli": "2026-12-23",
+      "dateTexte": "2026-12-16",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318357",
+      "ajoute": "2026-12-23",
+      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055318357.txt"
     },
     {
-      "id": "JORFTEXT000055309139",
-      "nature": "DECRET",
-      "titre": "Décret n° 2026-1215 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
-      "nor": "TRST2619791D",
-      "datePubli": "2026-12-22",
+      "id": "JORFTEXT000055318396",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 18 décembre 2026 portant fixation pour l'année 2027 du montant des cotisations dues au titre du régime de l'assurance obligatoire des non-salariés agricoles contre les accidents du travail et les maladies professionnelles et le montant de la part des cotisations affectée à chaque catégorie de dépenses de ce régime, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte",
+      "nor": "AGRS2633897A",
+      "datePubli": "2026-12-23",
+      "dateTexte": "2026-12-18",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318396",
+      "ajoute": "2026-12-23",
+      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055318396.txt"
+    },
+    {
+      "id": "JORFTEXT000055319160",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 21 décembre 2026 portant ouverture du concours pour l'accès au cycle d'études préparatoires au concours interne d'admission au cycle de formation des élèves-directeurs des soins de la fonction publique hospitalière",
+      "nor": "SFHH2633417A",
+      "datePubli": "2026-12-23",
       "dateTexte": "2026-12-21",
-      "type": "Décret",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309139",
-      "ajoute": "2026-12-22",
-      "fichier": "telechargements/JO/2026-12-22/JORFTEXT000055309139.txt"
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319160",
+      "ajoute": "2026-12-23",
+      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055319160.txt"
     }
   ],
   "regles": "129b46a65094"
