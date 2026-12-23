@@ -1,8 +1,31 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-22"
+    "derniereMaj": "2026-12-23"
   },
   "items": [
+    {
+      "id": "decret-2026-1214",
+      "date": "2026-12-22",
+      "dateTexte": "2026-12-21",
+      "type": "Décret",
+      "theme": "Contrat de travail et rupture",
+      "sujet": "Fin de contrat - attestation chômage",
+      "accroche": "L'attestation employeur devient le document d'assurance chômage mis à disposition par France Travail",
+      "titre": "Décret n° 2026-1214 du 21 décembre 2026 portant simplification et suppression de diverses formalités prévues par le code du travail",
+      "resume": "Le décret renomme l'attestation employeur en **document d'assurance chômage**, qui sera à compter du **1er juillet 2027** mis à disposition du salarié **par France Travail, de façon dématérialisée**, et supprime le **dépôt du règlement intérieur** ainsi que la déclaration préalable des groupements d'employeurs, en application de la loi de simplification de la vie économique du 26 mai 2026.",
+      "points": [
+        "**Fin du contrat** : à partir du **1er juillet 2027**, France Travail met sans délai le document d'assurance chômage à disposition du salarié par voie électronique, l'employeur l'**informe des modalités** de mise à disposition (nouvel article R. 1234-9 du code du travail)",
+        "L'employeur **délivre lui-même le document** lorsqu'il n'est pas soumis à la déclaration de fin de contrat ou lorsque ses données transmises sont **incomplètes ou inexactes**",
+        "L'employeur reste **responsable des informations transmises** et doit répondre **sans délai** aux demandes du salarié",
+        "**Règlement intérieur** : abrogation des articles R. 1321-2 et R. 1321-3, la formalité de **dépôt** est supprimée",
+        "**Groupements d'employeurs** : fin de la déclaration préalable, envoi des informations à l'inspection du travail **dans le mois suivant la constitution** - toilettage complémentaire par le décret n° 2026-1215 du même jour"
+      ],
+      "application": "Entrée en vigueur le 23 décembre 2026, sauf la mise à disposition du document d'assurance chômage par France Travail (article 2) qui s'applique le 1er juillet 2027.",
+      "impact": "Les procédures de sortie et les modèles de courrier de fin de contrat devront être adaptés d'ici juillet 2027, en fiabilisant les données de la DSN de fin de contrat dont dépend le document. Le règlement intérieur n'a plus à être déposé au greffe du conseil de prud'hommes.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055309108",
+      "ajoute": "2026-12-23"
+    },
     {
       "id": "decret-2026-1213",
       "date": "2026-12-20",
