@@ -5,7 +5,7 @@ Date de signature : 2026-12-18
 Publication au Journal officiel : 2026-12-20
 NOR : CPPS2629822D
 Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055298054
-Source : données ouvertes DILA, archive JORF_20261222-213619.tar.gz
+Source : données ouvertes DILA, archive JORF_20261223-220122.tar.gz
 
 NOTICE
 Publics concernés : Agence centrale des organismes de sécurité sociale (ACOSS), Unions pour le recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF), autorités judiciaires de l'Etat, agents du système d'inspection du travail, employeurs, travailleurs indépendants, donneurs d'ordre et maîtres d'ouvrage, vendeurs et prestataires de plateformes numériques exerçant sous le régime de la micro-entreprise, opérateurs de plateforme numérique

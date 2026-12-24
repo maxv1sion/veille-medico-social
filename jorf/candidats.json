@@ -1,8 +1,6 @@
 {
-  "maj": "2026-12-23",
+  "maj": "2026-12-24",
   "traites": [
-    "JORF_20260525-201636.tar.gz",
-    "JORF_20260526-212444.tar.gz",
     "JORF_20260527-002826.tar.gz",
     "JORF_20260527-222846.tar.gz",
     "JORF_20260528-002624.tar.gz",
@@ -400,9 +398,47 @@
     "JORF_20261221-220843.tar.gz",
     "JORF_20261222-012835.tar.gz",
     "JORF_20261222-213619.tar.gz",
-    "JORF_20261223-095133.tar.gz"
+    "JORF_20261223-095133.tar.gz",
+    "JORF_20261223-220122.tar.gz",
+    "JORF_20261224-010723.tar.gz"
   ],
   "items": [
+    {
+      "id": "JORFTEXT000055332798",
+      "nature": "LOI",
+      "titre": "LOI n° 2026-1238 du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (1)",
+      "nor": "ECOX2625568L",
+      "datePubli": "2026-12-24",
+      "dateTexte": "2026-12-23",
+      "type": "Loi",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798",
+      "ajoute": "2026-12-24",
+      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055332798.txt"
+    },
+    {
+      "id": "JORFTEXT000055333617",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 23 décembre 2026 modifiant l'arrêté du 15 juin 2026 fixant pour l'année 2026 l'objectif de dépenses et le montant total annuel des dépenses pour les établissements et services relevant de la Caisse nationale de solidarité pour l'autonomie mentionnée à l'article L. 314-3 du code de l'action sociale et des familles et fixant le montant mentionné à l'article L. 314-3-4 du même code",
+      "nor": "SFHS2635222A",
+      "datePubli": "2026-12-24",
+      "dateTexte": "2026-12-23",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333617",
+      "ajoute": "2026-12-24",
+      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055333617.txt"
+    },
+    {
+      "id": "JORFTEXT000055333632",
+      "nature": "ARRETE",
+      "titre": "Arrêté du 23 décembre 2026 modifiant l'arrêté du 8 juin 2026 fixant pour l'année 2026 l'objectif de dépenses d'assurance maladie et le montant total annuel des dépenses des établissements mentionnés à l'article L. 314-3-3 du code de l'action sociale et des familles",
+      "nor": "SFHS2635226A",
+      "datePubli": "2026-12-24",
+      "dateTexte": "2026-12-23",
+      "type": "Arrêté",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333632",
+      "ajoute": "2026-12-24",
+      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055333632.txt"
+    },
     {
       "id": "JORFTEXT000055318357",
       "nature": "ARRETE",
