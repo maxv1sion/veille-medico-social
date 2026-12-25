@@ -1,7 +1,6 @@
 {
-  "maj": "2026-12-24",
+  "maj": "2026-12-25",
   "traites": [
-    "JORF_20260527-002826.tar.gz",
     "JORF_20260527-222846.tar.gz",
     "JORF_20260528-002624.tar.gz",
     "JORF_20260528-212842.tar.gz",
@@ -400,81 +399,9 @@
     "JORF_20261222-213619.tar.gz",
     "JORF_20261223-095133.tar.gz",
     "JORF_20261223-220122.tar.gz",
-    "JORF_20261224-010723.tar.gz"
+    "JORF_20261224-010723.tar.gz",
+    "JORF_20261224-221423.tar.gz"
   ],
-  "items": [
-    {
-      "id": "JORFTEXT000055332798",
-      "nature": "LOI",
-      "titre": "LOI n° 2026-1238 du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (1)",
-      "nor": "ECOX2625568L",
-      "datePubli": "2026-12-24",
-      "dateTexte": "2026-12-23",
-      "type": "Loi",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055332798",
-      "ajoute": "2026-12-24",
-      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055332798.txt"
-    },
-    {
-      "id": "JORFTEXT000055333617",
-      "nature": "ARRETE",
-      "titre": "Arrêté du 23 décembre 2026 modifiant l'arrêté du 15 juin 2026 fixant pour l'année 2026 l'objectif de dépenses et le montant total annuel des dépenses pour les établissements et services relevant de la Caisse nationale de solidarité pour l'autonomie mentionnée à l'article L. 314-3 du code de l'action sociale et des familles et fixant le montant mentionné à l'article L. 314-3-4 du même code",
-      "nor": "SFHS2635222A",
-      "datePubli": "2026-12-24",
-      "dateTexte": "2026-12-23",
-      "type": "Arrêté",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333617",
-      "ajoute": "2026-12-24",
-      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055333617.txt"
-    },
-    {
-      "id": "JORFTEXT000055333632",
-      "nature": "ARRETE",
-      "titre": "Arrêté du 23 décembre 2026 modifiant l'arrêté du 8 juin 2026 fixant pour l'année 2026 l'objectif de dépenses d'assurance maladie et le montant total annuel des dépenses des établissements mentionnés à l'article L. 314-3-3 du code de l'action sociale et des familles",
-      "nor": "SFHS2635226A",
-      "datePubli": "2026-12-24",
-      "dateTexte": "2026-12-23",
-      "type": "Arrêté",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055333632",
-      "ajoute": "2026-12-24",
-      "fichier": "telechargements/JO/2026-12-24/JORFTEXT000055333632.txt"
-    },
-    {
-      "id": "JORFTEXT000055318357",
-      "nature": "ARRETE",
-      "titre": "Arrêté du 16 décembre 2026 portant fixation en métropole au titre de l'année 2027 du montant des cotisations dues au titre du régime de l'assurance contre les accidents du travail et les maladies professionnelles des non-salariés agricoles et des personnes mentionnées à l'article L. 731-23 du code rural et de la pêche maritime et de la part des cotisations affectées à chaque catégorie de dépenses de ce régime",
-      "nor": "AGRS2633826A",
-      "datePubli": "2026-12-23",
-      "dateTexte": "2026-12-16",
-      "type": "Arrêté",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318357",
-      "ajoute": "2026-12-23",
-      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055318357.txt"
-    },
-    {
-      "id": "JORFTEXT000055318396",
-      "nature": "ARRETE",
-      "titre": "Arrêté du 18 décembre 2026 portant fixation pour l'année 2027 du montant des cotisations dues au titre du régime de l'assurance obligatoire des non-salariés agricoles contre les accidents du travail et les maladies professionnelles et le montant de la part des cotisations affectée à chaque catégorie de dépenses de ce régime, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Mayotte",
-      "nor": "AGRS2633897A",
-      "datePubli": "2026-12-23",
-      "dateTexte": "2026-12-18",
-      "type": "Arrêté",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055318396",
-      "ajoute": "2026-12-23",
-      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055318396.txt"
-    },
-    {
-      "id": "JORFTEXT000055319160",
-      "nature": "ARRETE",
-      "titre": "Arrêté du 21 décembre 2026 portant ouverture du concours pour l'accès au cycle d'études préparatoires au concours interne d'admission au cycle de formation des élèves-directeurs des soins de la fonction publique hospitalière",
-      "nor": "SFHH2633417A",
-      "datePubli": "2026-12-23",
-      "dateTexte": "2026-12-21",
-      "type": "Arrêté",
-      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055319160",
-      "ajoute": "2026-12-23",
-      "fichier": "telechargements/JO/2026-12-23/JORFTEXT000055319160.txt"
-    }
-  ],
+  "items": [],
   "regles": "129b46a65094"
 }
