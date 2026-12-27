@@ -1,5 +1,5 @@
-Passage du 2026-12-26
-91 archives quotidiennes disponibles, dernière : JORF_20261226-022943.tar.gz
-JORF_20261225-201430.tar.gz : 1 textes lus, articles rattachés à 1 textes | racines XML {'JO': 1, 'SECTION_TA': 14, 'TEXTELR': 1, 'TEXTE_VERSION': 1, 'ARTICLE': 28} | exemples ['20261225-201430/jorf/global/conteneur/JORF/CONT/00/00/54/30/94/JORFCONT000054309426.xml', '20261225-201430/jorf/global/section_ta/JORF/SCTA/00/00/54/31/13/JORFSCTA000054311334.xml', '20261225-201430/jorf/global/section_ta/JORF/SCTA/00/00/54/31/13/JORFSCTA000054311339.xml']
-JORF_20261226-022943.tar.gz : 117 textes lus, articles rattachés à 117 textes | racines XML {'JO': 1, 'SECTION_TA': 28, 'TEXTELR': 117, 'TEXTE_VERSION': 117, 'ARTICLE': 400} | exemples ['20261226-022943/jorf/global/conteneur/JORF/CONT/00/00/55/34/57/JORFCONT000055345700.xml', '20261226-022943/jorf/global/section_ta/JORF/SCTA/00/00/55/34/57/JORFSCTA000055345720.xml', '20261226-022943/jorf/global/section_ta/JORF/SCTA/00/00/55/34/57/JORFSCTA000055345721.xml']
-2 archive(s) traitée(s), 2 nouveau(x) texte(s) pertinent(s)
+Passage du 2026-12-27
+93 archives quotidiennes disponibles, dernière : JORF_20261227-004758.tar.gz
+JORF_20261226-212654.tar.gz : 264 textes lus, articles rattachés à 251 textes | racines XML {'JO': 147, 'SECTION_TA': 781, 'TEXTELR': 264, 'TEXTE_VERSION': 264, 'ARTICLE': 4489} | exemples ['20261226-212654/jorf/global/conteneur/JORF/CONT/00/00/55/34/57/JORFCONT000055345700.xml', '20261226-212654/jorf/global/conteneur/JORF/CONT/00/00/55/27/92/JORFCONT000055279243.xml', '20261226-212654/jorf/global/conteneur/JORF/CONT/00/00/55/27/26/JORFCONT000055272695.xml']
+JORF_20261227-004758.tar.gz : 86 textes lus, articles rattachés à 86 textes | racines XML {'JO': 1, 'SECTION_TA': 42, 'TEXTELR': 86, 'TEXTE_VERSION': 86, 'ARTICLE': 361} | exemples ['20261227-004758/jorf/global/conteneur/JORF/CONT/00/00/55/34/72/JORFCONT000055347247.xml', '20261227-004758/jorf/global/section_ta/JORF/SCTA/00/00/55/34/73/JORFSCTA000055347346.xml', '20261227-004758/jorf/global/section_ta/JORF/SCTA/00/00/55/34/73/JORFSCTA000055347379.xml']
+2 archive(s) traitée(s), 3 nouveau(x) texte(s) pertinent(s)

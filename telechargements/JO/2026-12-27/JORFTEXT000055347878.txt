@@ -1,0 +1,344 @@
+Arrêté du 23 décembre 2026 portant fixation au titre de l'année 2027 des taux de cotisations dues au régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles et de la part des cotisations affectées à chaque catégorie de dépenses de ce régime
+
+Type : Arrêté
+Date de signature : 2026-12-23
+Publication au Journal officiel : 2026-12-27
+NOR : AGRS2634771A
+Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055347878
+Source : données ouvertes DILA, archive JORF_20261227-004758.tar.gz
+
+VISAS
+Le ministre du travail et des solidarités, la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire, la ministre de la santé, des familles, de l'autonomie et des personnes handicapées et le ministre de l'action et des comptes publics,
+Vu le code rural et de la pêche maritime, notamment son article D. 751-74 ;
+Vu le code de la sécurité sociale ;
+Vu le code du travail ;
+Vu l'arrêté du 24 octobre 1984 modifié fixant les modalités de la tarification individualisée du régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles ;
+Vu l'arrêté du 3 février 2012 modifié relatif aux avances, aux subventions, aux prêts et à l'attribution de ristournes sur cotisations ou à l'imposition de cotisations supplémentaires en matière d'accidents du travail et de maladies professionnelles des salariés agricoles ;
+Vu l'avis du Conseil supérieur des prestations sociales agricoles (section de l'assurance des salariés agricoles contre les accidents du travail et les maladies professionnelles) en date du 9 décembre 2026,
+Arrêtent :
+
+Article 1
+En application de l'article L. 751-24 du code rural et de la pêche maritime, les cotisations dues au titre du régime de l'assurance obligatoire des salariés agricoles contre les accidents du travail et les maladies professionnelles sont affectées à la couverture des charges de ce régime, dans les conditions suivantes :
+
+- dépenses de gestion, de contrôle médical et d'action sanitaire et sociale : 7,60 % ;
+- fonds national de prévention : 4,50 % ;
+- avances accordées dans le cadre des conventions d'objectifs : 1,50 % ;
+- charges techniques : 86,40 %.
+
+Article 2
+Le pourcentage mentionné au 3° de l'article D. 751-77 du code rural et de la pêche maritime est fixé à 0 %.
+
+Article 3
+Le coefficient correcteur défini à l'article D. 751-77 du code rural et de la pêche maritime est fixé à 1,1049.
+Le taux de risque accidents de trajet défini au quatrième alinéa de l'article D. 751-75 du code rural et de la pêche maritime est fixé à 0,1100 %.
+La majoration forfaitaire définie à l'article D. 751-78 du code rural et de la pêche maritime est fixée à : - 1,0563 %.
+La majoration correspondant au montant de la contribution mentionnée au 2° du II de l'article L. 741-9 du code rural et de la pêche maritime est fixée à 0,08 %.
+Les secteurs d'activité professionnelle agricole, les catégories de risques dépendant de chacun d'eux, les taux de cotisations mentionnés à l'article D. 751-74 du code rural et de la pêche maritime ainsi que la majoration forfaitaire corrigée de la répercussion de l'individualisation sont fixés comme suit :
+
+Majoration forfaitaire corrigée 
+
+ de la répercussion 
+
+ de l'individualisation
+(en pourcentage)
+
+Taux de cotisation 
+
+ en pourcentage, majoration 
+
+ forfaitaire incluse
+
+Secteur de la culture et de l'élevage (secteurs 1 et 2)
+
+Cultures spécialisées
+
+- 0,8561
+
+2,06
+
+Champignonnières
+
+- 0,8561
+
+2,06
+
+Elevage spécialisé de gros animaux
+
+- 0,7587
+
+2,47
+
+Elevage spécialisé de petits animaux
+
+- 0,8247
+
+3,60
+
+Entraînement, dressage, haras
+
+- 0,9091
+
+6,46
+
+Conchyliculture
+
+- 0,9000
+
+2,68
+
+Marais salants
+
+- 0,8561
+
+2,06
+
+Cultures et élevage non spécialisés
+
+- 1,0095
+
+1,92
+
+Viticulture
+
+- 0,9257
+
+3,75
+
+Secteur des travaux forestiers (secteur 3)
+
+Sylviculture
+
+- 0,0521
+
+5,05
+
+Gemmage
+
+3,28
+
+Exploitations de bois
+
+- 0,9126
+
+5,98
+
+Scieries fixes
+
+- 0,5596
+
+5,29
+
+Secteur des entreprises de travaux agricoles (secteur 4)
+
+Entreprises de travaux agricoles
+
+- 0,9850
+
+2,28
+
+Entreprises de jardins, entreprises paysagistes, entreprises de reboisement
+
+- 0,8185
+
+2,74
+
+Secteur des entreprises artisanales rurales (secteur 5)
+
+Artisans ruraux du bâtiment
+
+5,08
+
+Artisans ruraux autres
+
+5,08
+
+Secteur des coopératives agricoles (secteurs 6 et 7)
+
+Stockage, conditionnement de produits agricoles, à l'exception des fleurs, fruits ou légumes
+
+- 0,4895
+
+2,22
+
+Approvisionnement
+
+- 0,5892
+
+1,47
+
+Collecte, traitement, distribution de produits laitiers
+
+- 0,3353
+
+2,42
+
+Traitement de la viande (hors volailles) comprenant une ou plusieurs des opérations suivantes : abattage, découpe-désossage, conserverie
+
+0,1533
+
+8,03
+
+Conserveries de produits autres que la viande
+
+- 0,0815
+
+4,44
+
+Vinification
+
+- 0,7896
+
+1,14
+
+Insémination artificielle
+
+- 0,7587
+
+2,47
+
+Sucrerie, distillation
+
+- 0,7896
+
+1,14
+
+Meunerie, panification
+
+- 0,0815
+
+4,44
+
+Stockage, conditionnement de fleurs, fruits ou légumes
+
+- 0,3941
+
+3,19
+
+Traitement des viandes de volailles : abattage, découpe, transformation
+
+- 0,0815
+
+4,44
+
+Coopératives diverses
+
+- 0,0815
+
+4,44
+
+Secteur des organismes professionnels agricoles (secteur 8)
+
+Organismes de mutualité agricole
+
+1,20
+
+Caisses de crédit agricole mutuel
+
+1,20
+
+Autres organismes, établissements et groupements professionnels agricoles visés au 6° de l'article L. 722-20 du code rural et de la pêche maritime, à l'exclusion des organismes à caractère coopératif
+
+1,20
+
+Sociétés d'intérêt collectif agricole en électricité (SICAE)
+SICAE - Personnel statutaire
+
+0,17
+
+SICAE - Personnel non-statutaire
+
+1,44
+
+Secteur des activités diverses (secteur 9)
+
+Apprentis
+
+1,95
+
+Gardes-chasse, gardes-pêche
+
+- 1,0209
+
+2,12
+
+Jardiniers, jardiniers-gardes de propriété, gardes forestiers
+
+- 1,0209
+
+2,12
+
+Organismes de remplacement, entreprises de travail temporaire
+
+- 1,0209
+
+2,12
+
+Personnels enseignants agricoles privés visé au 5° de l'article L. 722-20 du code rural et de la pêche maritime, y compris les heures de délégation effectuées par ces personnels, ou employé par les groupements professionnels agricoles visés au 6° de l'article L. 722-20 du code rural et de la pêche maritime.
+
+0,43
+
+Travailleurs handicapés des établissements ou services d'accompagnement par le travail (E.S.A.T)
+
+1,71
+
+Stagiaires de la formation professionnelle continue
+
+2,20
+
+Salariés d'entreprises étrangères sans établissement en France.
+
+0,71
+
+Article 4
+Les coopératives ou organismes exerçant une activité relevant d'une catégorie professionnelle figurant dans les secteurs 1 à 4 doivent être classés dans cette catégorie.
+
+Article 5
+Le taux de cotisation applicable au personnel travaillant exclusivement au siège social et dans les bureaux des exploitations, entreprises et organismes agricoles relevant des différents secteurs d'activité professionnelle définis à l'article 3, à l'exception des sociétés d'intérêt collectif agricole en électricité (SICAE), est fixé à 1,20 %.
+
+Article 6
+Le taux de cotisation applicable aux groupements d'employeurs définis aux articles L. 1253-1 à L. 1253-18 du code du travail est celui de l'activité principale exercée par les salariés de chacun de ces groupements.
+Le taux de la cotisation prévu à l'article D. 751-16-5 du code rural et de la pêche maritime due pour les entrepreneurs salariés et les entrepreneurs salariés associés d'une coopérative d'activité et d'emploi mentionnés au 12° du II de l'article L. 751-1 du même code, est celui de l'activité principale exercée par les salariés de la coopérative d'activité et d'emploi.
+
+Article 7
+Le taux de cotisation applicable aux élèves des établissements privés d'enseignement technique et de formation professionnelle agricoles (y compris Haut-Rhin, Bas-Rhin et Moselle) est fixé à 0,46 % dont 0,08 % de majoration en application de l'article D. 751-75 du code rural et de la pêche maritime.
+
+Article 8
+Le taux de cotisation applicable aux membres bénévoles des organismes sociaux est fixé à 0,18 %.
+
+Article 9
+Le directeur de la sécurité sociale et la secrétaire générale du ministère de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire sont chargés de l'exécution du présent arrêté, qui sera publié au Journal officiel de la République française.
+
+SIGNATAIRES
+Fait le 23 décembre 2026.
+
+La ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire,
+
+Pour la ministre et par délégation :
+
+Le sous-directeur du travail et de la protection sociale,
+
+J.-L. LETONTURIER
+
+Le ministre du travail et des solidarités,
+
+Pour le ministre et par délégation :
+
+La cheffe de service adjointe au directeur de la sécurité sociale,
+
+D. CHAMPETIER
+
+La ministre de la santé, des familles, de l'autonomie et des personnes handicapées,
+
+Pour la ministre et par délégation :
+
+La cheffe de service adjointe au directeur de la sécurité sociale,
+
+D. CHAMPETIER
+
+Le ministre de l'action et des comptes publics,
+
+Pour le ministre et par délégation :
+
+La sous-directrice chargée de la 6
+e sous-direction de la direction du budget,
+F. BEKHIR
