@@ -1,8 +1,95 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-29"
+    "derniereMaj": "2026-12-30"
   },
   "items": [
+    {
+      "id": "decret-2026-1265",
+      "date": "2026-12-29",
+      "dateTexte": "2026-12-26",
+      "type": "Décret",
+      "theme": "Handicap",
+      "sujet": "Référent handicap",
+      "accroche": "Lettre de mission, formation et bilan annuel au CSE",
+      "titre": "Décret n° 2026-1265 du 26 décembre 2026 relatif au référent handicap",
+      "resume": "Le décret précise les obligations de l'employeur d'**au moins 250 salariés** envers le **référent handicap** qu'il désigne : **lettre de mission**, moyens, **formation minimale** et **bilan annuel** présenté au **CSE**.",
+      "points": [
+        "**Lettre de mission** obligatoire : activités, articulation avec les RH, le service de prévention et de santé au travail et le CSE, accès aux informations, **temps consacré**, formation et obligation de discrétion",
+        "Coordonnées du référent portées à la connaissance de **tous les salariés**",
+        "**Formation minimale** : sensibilisation aux handicaps, discriminations, obligations légales de l'employeur et dispositifs de maintien en emploi (organisme certifié qualité)",
+        "**Bilan annuel d'activité** transmis à l'employeur et **présenté au CSE**, utilisé pour la négociation sur l'emploi des travailleurs handicapés",
+        "Référents déjà désignés : lettre de mission et formation à mettre en place **dans les 12 mois**"
+      ],
+      "application": "Entrée en vigueur le **1er janvier 2027**, pour les employeurs d'au moins 250 salariés (articles R. 5213-87-1 à R. 5213-87-6 du code du travail).",
+      "impact": "Les employeurs d'au moins 250 salariés doivent rédiger ou mettre à jour la lettre de mission du référent handicap, prévoir son temps et sa formation avant fin 2027, et inscrire son bilan annuel à l'ordre du jour du CSE.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055363922",
+      "ajoute": "2026-12-30"
+    },
+    {
+      "id": "arrete-2026-12-23-prix-hebergement-ehpad",
+      "date": "2026-12-29",
+      "dateTexte": "2026-12-23",
+      "type": "Arrêté",
+      "theme": "Personnes âgées / EHPAD",
+      "sujet": "Prix d'hébergement 2027",
+      "accroche": "Hausse limitée à 2,26 % en 2027",
+      "titre": "Arrêté du 23 décembre 2026 relatif aux prix des prestations d'hébergement de certains établissements accueillant des personnes âgées",
+      "resume": "Le prix du **socle de prestations** et des autres prestations d'hébergement des établissements pour personnes âgées non habilités à l'aide sociale (article L. 342-1 du CASF) ne peut augmenter de plus de **2,26 %** en **2027**.",
+      "points": [
+        "Taux maximal d'évolution : **2,26 %** en 2027 par rapport à 2026",
+        "Concerne le **socle de prestations** et les **autres prestations d'hébergement** (article L. 342-1 du CASF)",
+        "Établissements partiellement habilités (article L. 342-3-1) : tarifs des résidents **non bénéficiaires de l'aide sociale** revalorisés dans la même limite, sous réserve de l'écart avec les tarifs aide sociale"
+      ],
+      "application": "Applicable aux prix pratiqués en **2027**, pour les EHPAD et résidences non habilités ou partiellement habilités à l'aide sociale.",
+      "impact": "Les établissements concernés doivent plafonner la hausse de leurs prix d'hébergement 2027 à 2,26 % et en tenir compte dans leur budget et l'information des résidents.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364447",
+      "ajoute": "2026-12-30"
+    },
+    {
+      "id": "arrete-2026-12-23-prix-sad",
+      "date": "2026-12-29",
+      "dateTexte": "2026-12-23",
+      "type": "Arrêté",
+      "theme": "Domicile",
+      "sujet": "Prix des SAD 2027",
+      "accroche": "Hausse limitée à 4,67 % en 2027",
+      "titre": "Arrêté du 23 décembre 2026 relatif aux prix des prestations d'aide et d'accompagnement à domicile de certains services autonomie à domicile",
+      "resume": "Les prix des prestations d'aide et d'accompagnement des **services autonomie à domicile non habilités à l'aide sociale**, financées par l'**APA** ou la **PCH**, ne peuvent augmenter de plus de **4,67 %** en **2027**.",
+      "points": [
+        "Taux maximal d'évolution : **4,67 %** en 2027 par rapport à 2026",
+        "Concerne les prestations comprises dans un **plan d'aide APA ou PCH** (article L. 347-1 du CASF)",
+        "Taux calculé selon l'évolution de la **masse salariale** et du coût des services (indice INSEE des prix de production des services)"
+      ],
+      "application": "Entrée en vigueur le **1er janvier 2027**, pour les services autonomie à domicile non habilités à l'aide sociale.",
+      "impact": "Les services concernés doivent limiter la hausse de leurs tarifs 2027 à 4,67 % et ajuster leurs devis et contrats avec les bénéficiaires.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364455",
+      "ajoute": "2026-12-30"
+    },
+    {
+      "id": "decret-2026-1275",
+      "date": "2026-12-29",
+      "dateTexte": "2026-12-26",
+      "type": "Décret",
+      "theme": "Financement",
+      "sujet": "Agrément ESUS simplifié",
+      "accroche": "La liste des structures présumées solidaires passe par décret",
+      "titre": "Décret n° 2026-1275 du 26 décembre 2026 fixant les catégories d'entreprises de l'économie sociale et solidaire présumées satisfaire aux conditions énoncées au 1° et 2° du I de l'article L. 3332-17-1 du code du travail",
+      "resume": "Le décret fixe la liste des structures de l'ESS **présumées solidaires**, qui bénéficient d'une **procédure simplifiée d'agrément ESUS** (Entreprise solidaire d'utilité sociale). Elle comprend plusieurs **établissements et services sociaux et médico-sociaux**.",
+      "points": [
+        "Nouvel article **D. 3332-21-7** du code du travail : **19 catégories** présumées solidaires",
+        "Sont notamment visés : **ESAT**, établissements et services pour **enfants et adultes handicapés**, services de l'**aide sociale à l'enfance**, **CHRS**, organismes d'insertion sociale, structures de l'**insertion par l'activité économique**, entreprises adaptées",
+        "Également : **associations et fondations reconnues d'utilité publique** recherchant une utilité sociale, porteurs d'**habitat inclusif** sous convention",
+        "La structure doit relever de l'ESS et poursuivre une **utilité sociale** au sens de la loi du 31 juillet 2014"
+      ],
+      "application": "Applicable à compter du **1er janvier 2027**, pour les structures sollicitant l'agrément ESUS.",
+      "impact": "Les gestionnaires associatifs d'ESSMS relevant de ces catégories peuvent obtenir plus facilement l'agrément ESUS, utile pour accéder à l'épargne salariale solidaire et à certains financements.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055364516",
+      "ajoute": "2026-12-30"
+    },
     {
       "id": "decret-2026-1254",
       "date": "2026-12-27",
