@@ -1,0 +1,2063 @@
+Arrêté du 15 décembre 2026 modifiant l'arrêté du 28 mars 2022 portant approbation du référentiel relatif à l'identification électronique des acteurs des secteurs sanitaire, médico-social et social, personnes physiques et morales, et à l'identification électronique des usagers des services numériques en santé
+
+Type : Arrêté
+Date de signature : 2026-12-15
+Publication au Journal officiel : 2026-12-30
+NOR : SFHI2631982A
+Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378595
+Source : données ouvertes DILA, archive JORF_20261230-032301.tar.gz
+
+VISAS
+La ministre de la santé, des familles, de l'autonomie et des personnes handicapées,
+Vu le règlement (UE) 910/2014 du Parlement européen et du Conseil du 23 mars 2014 sur l'identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE (règlement eIDAS) ;
+Vu le règlement d'exécution (UE) 2015/1502 de la Commission du 8 septembre 2015 fixant les spécifications techniques et procédures minimales relatives aux niveaux de garantie des moyens d'identification électronique ;
+Vu le règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE ;
+Vu la directive 2015/1535 du Parlement européen et du Conseil du 9 septembre 2015 prévoyant une procédure d'information dans le domaine des réglementations techniques et des règles relatives aux services de la société de l'information, notamment la notification n° 2021/426/F adressée à la Commission européenne le 6 juillet 2021 ;
+Vu le code de la santé publique, notamment ses articles L. 1470-2 et L. 1470-5 ;
+Vu la loi n° 78-17 du 6 janvier 1978 modifiée relative à l'informatique, aux fichiers et aux libertés ;
+Vu l'arrêté du 28 mars 2022 portant approbation du référentiel relatif à l'identification électronique des acteurs des secteurs sanitaire, médico-social et social, personnes physiques et morales, et à l'identification électronique des usagers des services numériques en santé ;
+Vu l'arrêté du 9 janvier 2025 portant approbation de l'avenant modifiant la convention constitutive du groupement d'intérêt public « Agence du numérique en santé », précisant les missions de l'ANS, complétant les modalités de sa gouvernance et portant modification de son siège social,
+Arrête :
+
+Article 1
+L'annexe à l'arrêté du 28 mars 2022 susvisé est remplacée par l'annexe au présent arrêté.
+
+Article 2
+Le présent arrêté sera publié au Journal officiel de la République française.
+
+Article
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+ANNEXE
+SOMMAIRE
+
+1. Introduction
+1.1. Objet du référentiel
+1.2. Périmètre d'application du référentiel
+1.3. Définitions et concepts généraux
+1.4. L'Identification électronique des utilisateurs
+1.5. Documentation et liens utiles
+1.5.1. Réglementation
+1.5.2. Autres documents
+2. Moyens d'Identification électronique
+2.1. Sélection des moyens d'Identification électronique
+2.1.1. Inventaire des services et des schémas d'Identification électronique
+2.1.2. Moyens d'Identification électroniques autorisés
+2.2. Appli carte Vitale
+2.3. Moyens d'Identification électronique certifiés eIDAS de niveau substantiel ou élevé
+2.3.1. Généralités
+2.3.2. Données d'identité
+2.4. Moyens d'Identification électronique de transition
+2.4.1. Généralités
+2.4.2. Données d'identité
+2.4.3. Processus de gestion du moyen d'Identification électronique
+2.4.4. Moyens d'Identification électronique
+2.5. Exigences transverses
+2.5.1. Gestion des sessions
+3. Glossaire
+
+Introduction
+Objet du référentiel
+
+Pris en application des dispositions des articles L. 1470-2 et L. 1470-5 du code de la santé publique (voir [ART_L1470]), le référentiel d'Identification électronique définit le niveau minimum de garantie attendu s'agissant des modalités d'Identification électronique des utilisateurs des services numériques en santé. Le référentiel est décomposé en trois volets, dédiés respectivement :
+
+- aux acteurs des secteurs sanitaire, médico-social et social [personnes physiques] (voir [IE-ASPP]) ;
+- aux acteurs des secteurs sanitaire, médico-social et social [personnes morales] (voir [IE-ASPM]) ;
+- aux usagers (le présent document).
+
+Le présent volet fixe les règles d'Identification électronique des Usagers au sens du § 1.3. Il précise quels identifiants et dispositifs d'authentification ces personnes peuvent utiliser selon le cadre d'usage.
+Ce volet se limite à l'étape d'Identification et d'authentification des usagers accédant à des services numériques de santé. L'étape d'habilitation, ou de contrôle d'accès, dans laquelle des autorisations sont données à l'usager, est en dehors du périmètre de ce document.
+
+Périmètre d'application du référentiel
+
+En application de l'article L. 1470-1 du code de la santé publique (voir [ART_L1470]), le présent référentiel s'applique aux outils, systèmes d'information et services numériques qui sont mis en œuvre par voie électronique, par des organismes publics ou privés, à distance ou non, dès lors que ces outils concourent à des activités de prévention, de diagnostic, de soin, de prise en charge, de suivi, ou d'interventions nécessaires à la coordination de plusieurs de ces activités et qu'ils traitent des Données de santé à caractère personnel au sens du RGPD (cf. considérant 35 du RGPD).
+Cette définition s'entend au sens large et couvre ainsi tous les traitements de données au sens de l'article 4 du RGPD (« toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données ou des ensembles de Données à caractère personnel, telles que la collecte, l'enregistrement, l'organisation, la structuration, la conservation, l'adaptation ou la modification, l'extraction, la consultation, l'utilisation, la communication par transmission, la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion, la limitation, l'effacement ou la destruction »), dès lors que le service numérique en santé facilite ou permet toute activité de prévention, de diagnostic, de soin, de prise en charge, de suivi de la personne, à des fins sanitaire, médico-sociale ou sociale.
+Au sein de ce périmètre, le présent volet s'applique à l'Identification électronique des usagers de ces services numériques.
+
+Définitions et concepts généraux
+
+Données d'identité
+Dans le cadre de ce référentiel, les Données d'identité d'une personne physique sont définies comme l'ensemble des traits d'identité permettant d'identifier une personne de manière unique : nom de famille, liste des prénoms, sexe, date et lieu de naissance.
+Fournisseur de service (FS)
+Un Fournisseur de service est une personne morale qui fournit un Service numérique en santé dans un environnement de production à des Utilisateurs.
+Fournisseur d'identité (FI)
+Un Fournisseur d'identité est une entité qui crée et gère les identités électroniques de personnes physiques à qui elle délivre un Moyen d'Identification électronique associé à leur identité. Un Fournisseur d'identité est ainsi responsable d'un ou de plusieurs Schémas d'Identification électronique.
+Fédérateur de Fournisseurs d'identité
+Un Fédérateur de Fournisseurs d'identité est un service d'intermédiation entre des Fournisseurs d'identité et des Fournisseurs de service. Il permet à un Fournisseur de service de disposer d'une solution unique d'Identification électronique de ses utilisateurs, tout en laissant à ceux-ci le choix du Fournisseur d'identité utilisé (dans la limite du respect d'exigences minimales de sécurité).
+Identifiant
+Un Identifiant est un attribut unique d'un Utilisateur dans un Répertoire d'identité, permettant de différencier deux personnes y compris dans le cas où leurs traits d'identité sont similaires ou très proches.
+Identification électronique
+Le terme Identification électronique désigne le processus utilisé par un Utilisateur pour s'identifier (indiquer qui il est) et s'authentifier (vérification qu'il est bien celui qu'il prétend être) auprès d'un Service.
+Moyens d'Identification électronique
+Un Moyen d'Identification électronique (MIE) est un dispositif matériel et/ou immatériel contenant un Identifiant utilisé pour s'authentifier sur un Service. Dans le règlement eIDAS, un Moyen d'Identification électronique est associé à un niveau de garantie faible, substantiel ou élevé selon le niveau de sécurité qu'il offre.
+Moyen d'Identification électronique nominal ou principal
+C'est le Moyen d'Identification électronique prévu par un Fournisseur de service pour être principalement utilisé par un utilisateur pour se connecter à un service numérique, dans les conditions habituelles de son environnement de travail.
+Répertoire d'identité
+Un Répertoire d'identité est une base de données ou un système d'enregistrement qui contient les Données d'identité des personnes physiques reconnues dans le cadre d'un Schéma d'Identification électronique.
+Répertoire d'identité sectoriel
+Un Répertoire d'identité sectoriel intègre des Données sectorielles associées aux Données d'identité. On peut distinguer les Répertoires sectoriels de référence mentionnés à l'article L. 1470-4 du code de la santé publique et les Répertoires d'identité sectoriels locaux (par exemple au sein d'un établissement de santé).
+Schéma d'Identification électronique
+Un Schéma d'Identification électronique est un ensemble de règles, processus et technologies utilisé pour émettre des Moyens d'Identification électronique permettant de vérifier l'identité d'un Utilisateur. Il comprend par exemple les Fournisseurs d'identités, les Moyens d'Identification électronique, les procédures d'enregistrement, d'enrôlement, de révocation, d'authentification et de vérification (par exemple pour des Données sectorielles).
+Service numérique en santé
+Les Services numériques en santé sont les systèmes d'information ou les Services ou outils numériques mis en œuvre par des personnes physiques ou morales de droit public ou de droit privé, y compris les organismes d'assurance maladie, proposés par voie électronique, qui concourent à des activités de prévention, de diagnostic, de soin ou de suivi médical ou médico-social, ou à des interventions nécessaires à la coordination de plusieurs de ces activités (article L. 1470-1 du CSP).
+Usager
+L'usager est toute personne bénéficiaire ou potentiellement bénéficiaire des Services numérique en santé, incluant le patient, ses ayants droit et ses aidants. Dans le cadre de la Carte Vitale (physique ou numérique), l'usager est l'assuré social ou son bénéficiaire utilisant un Moyen d'Identification électronique pour accéder aux Services numériques en santé et attester de ses droits.
+Utilisateur
+Le terme Utilisateur désigne toute personne physique entrant dans le champ de ce volet du référentiel. Il s'agit donc des Usagers des services numériques de santé.
+
+L'Identification électronique des utilisateurs
+
+L'usager obtient dans un premier temps un Moyen d'Identification électronique auprès d'un Fournisseur d'identité. Ses traits d'identité sont vérifiés et enregistrés lors de l'étape d'enregistrement et un identifiant est attribué. Le Moyen d'Identification électronique est alors préparé et activé pour l'usager.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Lorsque le Fournisseur de service délègue l'Identification électronique, l'usager choisit un Fournisseur d'identité parmi ceux qui lui sont proposés. Le Fournisseur d'identité choisi vérifie, sur sa propre interface, le Moyen d'Identification électronique présenté par l'usager. Les Données d'identité de l'usager sont ensuite transmises au Fournisseur de service.
+L'Appli carte Vitale, mentionnée à l'article R. 161-33-11 du code de la sécurité sociale [ART_R161-33-11], intègre directement l'INS qualifiée du porteur et de ses ayants droit. Si l'usager utilise un autre MIE et que le Fournisseur de service n'a pas encore obtenu son INS, celui-ci peut la demander au téléservice INSi, sous réserve que le service y soit éligible.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Après l'Identification électronique vient l'étape d'habilitation, hors du périmètre du présent volet. Le Fournisseur de service octroie alors à l'usager les accès correspondant à ses habilitations.
+Lorsque le service numérique auquel s'est connecté l'usager accède lui-même à un second service numérique, ce dernier peut demander l'Identification voire l'authentification de cette même personne physique. Dans ce cas, il est possible de mettre en œuvre une Identification électronique indirecte, selon des modalités décrites dans le volet du référentiel d'Identification électronique dédié aux personnes morales (cf. [IE-ASPM]).
+
+Documentation et liens utiles
+Réglementation
+
+Renvoi
+
+Document
+
+[ART_L1470]
+
+Articles L. 1470-1 à 1470-5 du code de la santé publique (issus de l'ordonnance n° 2021-581 du 12 mai 2021 relative à l'Identification électronique des utilisateurs de services numériques en santé et des bénéficiaires de l'assurance maladie)
+
+ https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072665/LEGISCTA000043497475/
+
+[eIDAS]
+
+Règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23/07/2014 (« règlement eIDAS »), version consolidée après application du règlement (UE) 2024/1183 (« eIDAS v2 »)
+
+ https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:02014R0910-20241018
+
+[eIDAS-MIE]
+
+Règlement d'exécution (UE) 2015/1502 de la Commission du 8/09/2015 fixant les spécifications techniques et procédures minimales relatives aux niveaux de garantie des Moyens d'Identification électronique
+
+ https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32015R1502
+
+[RGPD]
+
+Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27/04/2016 (« règlement général sur la protection des données »)
+
+ https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32016R0679
+
+[ART_R161-33-11]
+
+Article R161-33-11 du code de la sécurité sociale
+
+ https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000046844796
+
+Autres documents
+
+Renvoi
+
+Document
+
+[AUTHENTIFICATION]
+
+Recommandations relatives à l'authentification multifacteur et aux mots de passe (ANSSI)
+
+ https://messervices.cyber.gouv.fr/documents-guides/anssi-guide-authentification_multifacteur_et_mots_de_passe.pdf
+
+[CNIL-MDP]
+
+Authentification par mot de passe : les mesures de sécurité élémentaires (CNIL)
+
+ https://www.cnil.fr/fr/mot-de-passe
+
+[IE-ASPM]
+
+Référentiel d'Identification électronique - Acteurs des secteurs sanitaire, médico-social et social [personnes morales]
+
+ https://esante.gouv.fr
+
+[IE-ASPP]
+
+Référentiel d'Identification électronique - Acteurs des secteurs sanitaire, médico-social et social [personnes physiques]
+
+ https://esante.gouv.fr
+
+[MOS-NOS]
+
+Modèle et nomenclatures des objets de santé
+https: // esante.gouv.fr/interoperabilite/mos-nos
+
+[RFC 6238]
+
+TOTP : Time-Based One-Time Password Algorithm
+
+ https://tools.ietf.org/html/rfc6238.html
+
+[RINS]
+
+Référentiel Identité Nationale de Santé
+
+ https://esante.gouv.fr/sites/default/files/media_entity/documents/referentiel_identite_national_de_sante.pdf
+
+[RNIV]
+
+Référentiel National d'Identitovigilance
+
+ https://esante.gouv.fr/sites/default/files/media_entity/documents/rniv-1-principes-communs.pdf
+
+Moyens d'Identification électronique
+Sélection des Moyens d'Identification électronique
+Inventaire des services et des Schémas d'Identification électronique
+
+Afin de s'assurer de sa conformité au présent référentiel, chaque Fournisseur de service doit identifier les Services numériques en santé dont il est responsable et sélectionner les Moyens d'Identification électronique permettant aux Utilisateurs de s'y connecter. Dans certains cas, les MIE utilisables peuvent dépendre du contexte (type d'Utilisateur, situation de mobilité…).
+Le Fournisseur d'identité peut être une entité tierce (cas de l'Appli carte Vitale ou d'un MIE eIDAS) sur laquelle repose le Fournisseur de service, ou bien le Fournisseur de service lui-même (un Fournisseur de service peut éventuellement être son propre Fournisseur d'identité).
+
+EXI RIE-US 01
+
+Le Fournisseur de service DOIT inventorier :
+- l'ensemble des Services numériques en santé qu'il fournit à des Utilisateurs ;
+- pour chaque service les Schémas d'Identification électronique et les Moyens d'Identification électronique permettant aux Utilisateurs de s'y connecter, le cas échéant en distinguant les contextes d'emploi.
+
+Moyens d'Identification électroniques autorisés
+
+L'objectif est d'atteindre, pour l'Identification électronique des Utilisateurs, un niveau de sécurité équivalent au niveau de garantie substantiel des identités électroniques au sens du règlement eIDAS (cf. [eIDAS] et [eIDAS-MIE]).
+
+EXI RIE-US 02
+
+Le Fournisseur de service DOIT proposer des Moyens d'Identification électronique des Utilisateurs parmi :
+- l'Appli carte Vitale, qui doit être obligatoirement supportée au plus tard le 31/12/2028 ;
+- les Moyens d'Identification électronique certifiés eIDAS de niveau de garantie substantiel ou élevé ;
+- les Moyens d'Identification électronique de transition, sous réserve d'acceptation de leurs risques résiduels, et au plus tard jusqu'au 31/12/2028.
+
+Appli carte Vitale
+
+L'Appli carte Vitale est une application pour appareil mobile qui offre des services équivalents à la carte Vitale ainsi que de nouveaux usages numériques. Elle est sous la co-responsabilité de traitement de la Caisse nationale de l'assurance maladie (CNAM) et de la Caisse centrale de la mutualité sociale agricole (CCMSA) et constitue le Moyen d'Identification électronique de référence des usagers pour l'Identification dans les services numériques en santé. Chaque usager disposant d'une carte Vitale et éligible à l'Appli carte Vitale pourra créer son identité électronique dans l'Appli carte Vitale.
+L'Appli carte Vitale devrait à terme obtenir la certification de niveau de garantie eIDAS substantiel. Les Données d'identité transmises par l'Appli carte Vitale intègrent l'INS qualifiée de l'usager, évitant ainsi au service numérique de rechercher l'INS auprès du téléservice INSi.
+
+Moyens d'Identification électronique certifiés eIDAS de niveau substantiel ou élevé
+Généralités
+
+Le Règlement eIDAS [eIDAS] définit pour les Moyens d'Identification électronique trois niveaux de garantie : faible, substantiel et élevé. Un règlement d'exécution [eIDAS-MIE] a ensuite précisé les exigences applicables (spécifications techniques et procédures minimales) pour chacun de ces niveaux.
+Un Moyen d'Identification électronique certifié conforme au niveau de garantie substantiel ou élevé peut être utilisé pour l'Identification électronique sur un service numérique en santé, dans les conditions fixées par l'EXI RIE-US 03. Le portefeuille européen d'identité numérique des citoyens (EUDI Wallet), défini par le règlement eIDAS, relève du niveau de garantie élevé.
+
+EXI RIE-US 03
+
+Lorsqu'il propose des Moyens d'Identification électronique certifiés eIDAS pour les Utilisateurs, le Fournisseur de service DOIT les choisir parmi les moyens suivants :
+- les Moyens notifiés par tout Etat Membre de l'UE (au titre de l'identité électronique de citoyens) au niveau de garantie substantiel ou élevé ;
+- les Moyens ayant obtenu en France une attestation de conformité au niveau de garantie substantiel ou élevé délivrée par l'ANSSI au titre du règlement eIDAS ou de l'article L. 102 du code des postes et des communications électroniques.
+
+La liste des Moyens d'Identification électronique certifiés par l'ANSSI est disponible sur son site institutionnel (1).
+Le portefeuille européen d'identité numérique certifié au niveau eIDAS élevé pour les citoyens français est par exemple l'application France identité avec la nouvelle carte d'identité électronique (CNIe).
+La fédération d'identité France Connect + réunit des Fournisseurs d'identité de niveau eIDAS substantiel ou élevé.
+
+(1) https://www.ssi.gouv.fr/uploads/liste-produits-et-services-qualifies.pdf
+
+Article
+Données d'identité
+
+L'identité électronique obtenue par un Moyen d'Identification électronique certifié eIDAS, autre que l'Appli carte Vitale ne comprend pas par défaut l'INS.
+
+EXI RIE-US 04
+
+Le Fournisseur de service DOIT associer au plus tôt l'identifiant de l'Utilisateur utilisant un MIE certifié eIDAS à son INS 
+
+S'il est éligible, le service numérique en santé peut interroger le téléservice INSi pour obtenir l'INS de l'Usager à partir de ses traits d'identité. Le service numérique en santé peut mémoriser cette association tout en planifiant des vérifications régulières conformément au référentiel de l'INS [RINS].
+
+Moyens d'Identification électronique de transition
+
+Généralités
+
+Les Moyens d'Identification électronique dits « de transition » répondent au cas où il n'est pas encore possible d'atteindre le niveau de garantie eIDAS substantiel. Ils renforcent la sécurité des accès aux services numériques en apportant un niveau de sécurité considéré comme minimal au regard des informations à protéger et conforme à l'état de l'art. Leur utilisation reste encadrée par l'EXI RIE-US 02.
+
+Le Fournisseur d'identité qui délivre un MIE de transition met en place un Schéma d'Identification électronique encadrant le cycle de vie complet du MIE. Il définit des processus et conçoit le MIE en prenant en compte les risques et spécificités de son contexte propre, dans le respect des exigences listées ci-après.
+
+Données d'identité
+
+Identifiant
+
+EXI RIE-US 05
+
+Le Fournisseur d'identité DOIT identifier les Utilisateurs d'un MIE de transition :
+
+- de préférence par le matricule INS ;
+
+- à défaut par un identifiant conforme à l'état de l'art (absence de collisions, autorité d'affectation définie, etc.).
+
+Le matricule INS constitue l'identifiant à privilégier, en particulier lorsque le service numérique doit référencer l'INS.
+
+Le recours à un identifiant privé reste nécessaire notamment dans deux cas : lorsque l'Utilisateur ne dispose pas d'une INS (par exemple, un touriste étranger) ou lorsque le service n'est pas éligible à l'utilisation de l'INS [RINS]. Cet identifiant est établi sous la responsabilité directe du Fournisseur de service ou sous celle de la personne morale qui l'attribue pour un ensemble d'applications.
+
+EXI RIE-US 06
+
+Le Fournisseur d'identité DOIT associer au plus tôt l'identifiant privé de l'Utilisateur utilisant un MIE de transition à son matricule INS.
+
+Attributs d'identité
+
+Les Données d'identité de l'Utilisateur doivent comprendre un ensemble de données suffisantes pour identifier de façon univoque l'Utilisateur et pouvoir traiter efficacement ses données.
+
+EXI RIE-US 07
+
+Le Fournisseur d'identité délivrant un MIE de transition DOIT enregistrer au minimum les traits d'identité suivants des Utilisateurs :
+
+- nom de famille ;
+
+- 1
+er prénom de naissance (simple ou composé) ;
+- sexe ;
+
+- date de naissance ;
+
+- ville de naissance (code géographique INSEE) ;
+
+- pays de naissance (code géographique INSEE).
+
+Il est recommandé de formater ces attributs selon les règles du référentiel [MOS-NOS]. D'autres attributs peuvent être ajoutés selon les besoins et le contexte des services utilisant cette identité électronique.
+
+Processus de gestion du Moyen d'Identification électronique
+
+Enregistrement
+
+Le processus d'enregistrement doit garantir l'exactitude des Données de l'identité électronique en mettant en place des vérifications.
+
+EXI RIE-US 08
+
+Le Fournisseur d'identité délivrant un MIE de transition DOIT implémenter un processus d'enregistrement respectant les exigences suivantes :
+
+- l'enregistrement de l'Utilisateur doit se baser sur une vérification d'identité systématique ;
+
+- lorsqu'une adresse électronique et/ou un numéro de téléphone mobile sont enregistrés, pour le mécanisme d'authentification ou pour la récupération des Moyens d'Identification électronique, une vérification de ces coordonnées doit être réalisée à l'enregistrement.
+
+La vérification d'identité de l'usager peut être effectuée par exemple par l'une des méthodes suivantes :
+
+- en se basant sur l'Identification électronique de la personne, par exemple via FranceConnect ;
+
+- par la vérification d'une pièce d'identité, numérisée ou non, éventuellement confrontée (manuellement ou automatiquement) à une photo de l'utilisateur, à une visioconférence ou à un face-à-face physique ;
+
+La vérification des coordonnées de l'utilisateur peut se faire par l'envoi d'un code ou d'un lien d'activation.
+
+Gestion du cycle de vie du MIE
+
+Les processus de gestion du Moyen d'Identification électronique doivent couvrir le cycle de vie complet de celui-ci :
+
+EXI RIE-US 09
+
+Le Fournisseur d'identité délivrant un MIE de transition DOIT implémenter des processus de gestion du MIE respectant les exigences suivantes :
+
+- les informations obtenues par la vérification d'identité initiale ne peuvent être modifiées qu'après une nouvelle vérification au moins aussi fiable ;
+
+- le renouvellement régulier du Moyen d'Identification électronique doit être prévu. Il vise à s'assurer de l'identité de son détenteur et du maintien des garanties de sécurité à l'état de l'art, par exemple en vérifiant que la longueur d'un mot de passe ou d'une clé cryptographique reste adaptée ;
+
+- le détenteur et le gestionnaire du Moyen d'Identification électronique doivent pouvoir à tout moment révoquer ce Moyen, afin d'empêcher son éventuelle utilisation frauduleuse (par exemple après la compromission de ce Moyen).
+
+Moyens d'Identification électronique
+
+Mécanisme d'authentification
+
+Le mécanisme d'authentification doit mettre en œuvre deux facteurs d'authentification et garantir un niveau de sécurité adapté au contexte.
+
+EXI RIE-US 10
+
+Le Fournisseur d'identité DOIT concevoir un Moyen d'Identification électronique réalisant une authentification à deux facteurs de types différents parmi les suivants :
+
+- connaissance : par exemple d'un mot de passe ;
+
+- possession : par exemple d'un appareil fixe ou mobile sur lequel s'effectue l'enregistrement ;
+
+- biométrie : par exemple une empreinte digitale stockée et vérifiée sur un matériel en possession de l'usager.
+
+Cette exigence peut prendre la forme d'un facteur d'authentification dynamique ajouté à la demande de mot de passe, par exemple :
+
+- de préférence un code TOTP (défini par la [RFC 6238]) généré sur un terminal enregistré et en possession de l'usager, par exemple un téléphone ou un ordinateur pour lesquels il existe des applications compatibles et disponibles en libre accès ;
+
+- un code à usage unique (OTP) envoyés par SMS (le recours aux SMS est toutefois déconseillé, et donc à éviter s'il est possible de s'en passer, du fait des multiples vulnérabilités connues).
+
+L'authentification peut aussi être réalisée par la saisie d'un mot de passe depuis un terminal enregistré et en possession de l'usager.
+
+L'association d'un mot de passe et d'un code à usage unique (OTP) envoyé par courriel est déconseillée. Lorsque l'accès à la messagerie repose sur un mot de passe, le mécanisme peut dépendre de deux secrets de connaissance. Le risque est accru si la même messagerie reçoit le code et permet de réinitialiser le mot de passe principal. Ce mécanisme n'est toléré que si des mesures de sécurité complémentaires ont été prises et jugées suffisantes, par exemple l'utilisation d'une messagerie sécurisée ou distincte de celle qui permet la réinitialisation du mot de passe principal, ou l'envoi de l'OTP par SMS si le mot de passe a été réinitialisé récemment.
+
+Concernant les codes TOTP générés par des applications conformes à la norme, le Fournisseur de service devrait recommander aux utilisateurs certaines applications identifiées comme fiables, en veillant surtout à déconseiller celles impactées par des vulnérabilités connues.
+
+Cette liste d'exemples n'est pas limitative, d'autres Moyens d'Identification électronique à deux facteurs sont possibles dès lors qu'ils reposent sur deux facteurs de types différents et que le niveau de sécurité apparaisse adapté au contexte. La conception du Moyen d'Identification électronique doit minimiser le risque de partage de ce Moyen avec des tiers. En particulier, lorsque l'un des facteurs d'authentification repose sur la possession d'un matériel, il faut demander à l'usager de s'assurer qu'il lui soit bien personnel et non partagé avec d'autres personnes (membres de son foyer par exemple).
+
+Du fait de l'absence de garantie sur la sécurité des terminaux des utilisateurs, des mesures doivent être mises en place afin d'éviter le vol ou la réutilisation frauduleuse des secrets de l'authentification. Des informations et avertissements circonstanciés sont à fournir aux usagers sur la protection de leur Moyen d'authentification.
+
+EXI RIE-US 11
+
+Le Fournisseur d'identité DOIT renforcer l'authentification d'un usager par :
+
+- des mesures de restriction de l'accès au compte, par au moins l'une des méthodes suivantes :
+
+- une temporisation d'accès au compte après plusieurs échecs, dont la durée augmente exponentiellement dans le temps. Il est recommandé que cette durée soit supérieure à 1 minute après 5 tentatives échouées, et permette de réaliser au maximum 25 tentatives infructueuses par 24 heures ;
+
+- Un mécanisme permettant de se prémunir contre les soumissions automatisées et intensives de tentatives (p. ex. : « captcha ») ;
+
+- un blocage du compte après un nombre d'authentifications échouées consécutives au plus égal à 10, assorti d'un mécanisme de déblocage proportionnel aux risques d'usurpation d'identité ;
+
+- des critères de construction du mot de passe, lorsque ce type de facteur est utilisé :
+
+- la complexité du mot de passe doit permettre d'assurer, au minimum, une entropie de 27 bits (cf. [AUTHENTIFICATION]), par exemple :
+
+- le mot de passe comporte au minimum 8 chiffres décimaux ;
+
+- le mot de passe comporte au minimum 6 caractères alphanumériques ;
+
+- le respect de ces contraintes est vérifié automatiquement à la définition et à chaque renouvellement du mot de passe ;
+
+- l'application de mesures de sécurité adaptées au contexte et relatives aux modalités de gestion des facteurs d'authentification et au mécanisme d'authentification.
+
+Le guide [AUTHENTIFICATION] de l'ANSSI et la recommandation sur les mots de passe [CNIL-MDP] de la CNIL fournissent des recommandations de référence décrivant l'état de l'art concernant la sécurisation de l'authentification et des mots de passe en particulier.
+
+De façon générale, il est fortement recommandé :
+
+- que l'authentification soit dynamique, c'est-à-dire qu'elle implique des échanges de données différentes à chaque authentification (empêchant le rejeu), par exemple reposant sur des mécanismes cryptographiques, des OTP (One Time Password ou code à usage unique), etc. ;
+
+- que des notifications de connexion soient communiquées à l'utilisateur (envoyées par courriel ou rendues disponibles sur son compte par exemple), activées par défaut et désactivables par l'utilisateur (comme cela est fait par exemple par FranceConnect).
+
+Exigences transverses
+
+Gestion des sessions
+
+Les sessions ouvertes sur un service numérique doivent être fermées après la détection d'absence d'activité de l'Utilisateur afin d'éviter sa réutilisation par un tiers.
+
+EXI RIE-US 12
+
+Le Fournisseur de service DOIT définir, selon les risques et les contraintes propres au service, le délai d'inactivité au terme duquel la session applicative de l'Utilisateur est fermée. Il DOIT s'assurer que la durée de vie de cette session n'excède pas celle de la session du Fournisseur d'identité utilisé.
+
+L'authentification de l'Utilisateur doit être vérifiée de façon régulière afin de s'assurer que sa session n'a pas été usurpée.
+
+EXI RIE-US 13
+
+Le Fournisseur d'identité DOIT définir, en prenant en compte le contexte de ses Utilisateurs, les mécanismes et la périodicité des demandes de réauthentification des Utilisateurs.
+
+Glossaire
+
+ANS
+
+Agence du numérique en santé
+
+ANSSI
+
+Agence nationale de sécurité des systèmes d'information
+
+eIDAS
+
+electronic IDentification Authentication and trust Services
+
+INS
+
+Identité nationale de santé
+
+MOS
+
+Modèle des objets de santé
+
+MIE
+
+Moyen d'Identification Electronique
+
+PGSSI-S
+
+Politique générale de sécurité des systèmes d'information de santé
+
+TOTP
+
+Time-based One Time Password ([RFC 6238])
+
+UE
+
+Union Européenne
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+SOMMAIRE
+
+1. Introduction
+
+1.1. Objet du référentiel
+
+1.2. Périmètre d'application du référentiel
+
+1.3. Définitions et concepts généraux
+
+1.4. L'identification électronique des utilisateurs
+
+1.5. Documentation et liens utiles
+
+1.5.1. Réglementation
+
+1.5.2. Autres documents
+
+2. Schémas d'identification électronique
+
+2.1. Sélection des Schémas d'Identification électronique
+
+2.1.1. Inventaire des Services et des Schémas d'Identification électronique
+
+2.1.2. Moyens d'Identification électroniques autorisés
+
+2.2. Pro Santé Connect
+
+2.3. Moyens d'Identification électronique autres que Pro Santé Connect
+
+2.3.1. Généralités
+
+2.3.2. Données d'identité
+
+2.3.3. Répertoire d'identité local
+
+2.3.4. Schéma d'Identification électronique
+
+2.3.5. Moyens d'Identification électronique
+
+2.4. Exigences transverses
+
+2.4.1. Gestion des accès et des habilitations
+
+2.4.2. Gestion des sessions
+
+2.4.3. Continuité d'activité
+
+3. Attestation de conformité des schémas d'identification électronique
+
+3.1. L'attestation de conformité
+
+3.2. Nécessité de production de l'attestation de conformité
+
+3.3. Levée des réserves
+
+3.4. Renouvellement de l'attestation
+
+4. Glossaire
+
+Introduction
+
+Objet du référentiel
+
+Pris en application des dispositions des articles L. 1470-2 et L. 1470-5 du code de la santé publique (voir [ART_L1470]), le référentiel d'Identification électronique définit le niveau de garantie attendu au regard des spécifications du règlement eIDAS (cf. [eIDAS-MIE]), s'agissant des modalités d'Identification électronique des utilisateurs des Services numériques en santé. Le référentiel est composé de trois volets, dédiés respectivement :
+
+- aux acteurs des secteurs sanitaire, médico-social et social [personnes physiques] (le présent document) ;
+
+- aux acteurs des secteurs sanitaire, médico-social et social [personnes morales] (voir [IE-ASPM]) ;
+
+- aux usagers (voir [IE-Usagers]).
+
+Le présent volet vise à encadrer les Schémas d'Identification électronique applicables aux personnes physiques intervenant dans les secteurs sanitaire, médico-social et social.
+
+Le référentiel concerne les étapes d'Identification (association d'une identité à une personne) et d'authentification (vérification qu'elle est bien celle qu'elle prétend être) des professionnels personnes physiques accédant à des Services numériques de santé.
+
+Périmètre d'application du référentiel
+
+En application de l'article L. 1470-1 du code de la santé publique (voir [ART_L1470]), le présent référentiel s'applique aux outils, systèmes d'information et Services numériques qui sont mis en œuvre par voie électronique, par des organismes publics ou privés, à distance ou non, dès lors que ces outils concourent à des activités de prévention, de diagnostic, de soin, de prise en charge, de suivi, ou d'interventions nécessaires à la coordination de plusieurs de ces activités et qu'ils traitent des Données de santé à caractère personnel au sens du RGPD (cf. considérant 35 dans [RGPD]).
+
+Cette définition s'entend au sens large et couvre ainsi tous les traitements de données au sens de l'article 4 du RGPD (« toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données ou des ensembles de Données à caractère personnel, telles que la collecte, l'enregistrement, l'organisation, la structuration, la conservation, l'adaptation ou la modification, l'extraction, la consultation, l'utilisation, la communication par transmission, la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion, la limitation, l'effacement ou la destruction »).
+
+En application de l'article L. 1470-2, ce volet du référentiel s'applique à l'Identification électronique des utilisateurs professionnels (personnes physiques) des Services numériques en santé.
+
+Définitions et concepts généraux
+
+Données d'identité
+
+Dans le cadre de ce référentiel, les Données d'identité d'une personne physique sont définies comme l'ensemble des traits d'identité permettant d'identifier une personne de manière unique : nom de famille, liste des prénoms, sexe, date et lieu de naissance.
+
+Données sectorielles
+
+Dans le cadre de ce référentiel, les Données sectorielles d'une personne physique sont définies comme :
+
+- les attributs sectoriels associés aux Données d'identité, par exemple la profession, le diplôme autorisant l'exercice de la profession, le(s) lieu(x) d'exercice de la profession… ;
+
+- le ou les identifiants attribués à cette personne dans les Répertoires sectoriels, par exemple dans le RPPS.
+
+Fournisseur de Service (FS)
+
+Un Fournisseur de Service est une personne morale qui fournit un Service numérique en santé dans un environnement de production à des Utilisateurs.
+
+Fournisseur d'identité (FI)
+
+Un Fournisseur d'identité est une entité qui crée et gère les identités électroniques de personnes physiques à qui elle délivre un Moyen d'Identification électronique associé à leur identité. Un Fournisseur d'identité est ainsi responsable d'un ou de plusieurs Schémas d'Identification électronique.
+
+Fédérateur de Fournisseurs d'identité
+
+Un Fédérateur de Fournisseurs d'identité est un Service d'intermédiation entre des Fournisseurs d'identité et des Fournisseurs de Service. Il permet à un Fournisseur de Service de disposer d'une solution unique d'Identification électronique de ses utilisateurs, tout en laissant à ceux-ci le choix du Fournisseur d'identité utilisé (dans la limite du respect d'exigences minimales de sécurité).
+
+Identifiant
+
+Un Identifiant est un attribut unique d'un Utilisateur dans un Répertoire d'identité, permettant de différencier deux personnes y compris dans le cas où leurs traits d'identité sont similaires ou très proches.
+
+Identification électronique
+
+Le terme Identification électronique désigne le processus utilisé par un Utilisateur pour s'identifier (indiquer qui il est) et s'authentifier (vérification qu'il est bien celui qu'il prétend être) auprès d'un Service.
+
+Moyens d'Identification électronique
+
+Un Moyen d'Identification électronique (MIE) est un dispositif matériel et/ou immatériel contenant un Identifiant utilisé pour s'authentifier sur un Service. Dans le règlement eIDAS, un Moyen d'Identification électronique est associé à un niveau de garantie faible, substantiel ou élevé selon le niveau de sécurité qu'il offre.
+
+Un MIE doit être conforme au présent référentiel pour l'accès aux Services numériques en santé.
+
+Moyen d'Identification électronique de secours
+
+C'est un Moyen d'Identification électronique prévu pour une utilisation temporaire et transitoire, pendant une durée limitée, sous le contrôle du Fournisseur de Service en cas d'indisponibilité du Moyen d'Identification électronique prévu en mode de fonctionnement nominal
+
+Un Moyen d'Identification électronique de secours peut ne pas être conforme à l'ensemble des exigences du référentiel, d'où la nécessité de limiter son utilisation à certaines circonstances et dans le temps, sous le contrôle du Fournisseur de Service.
+
+Répertoire d'identité
+
+Un Répertoire d'identité est une base de données ou un système d'enregistrement qui contient les Données d'identité des personnes physiques reconnues dans le cadre d'un Schéma d'Identification électronique.
+
+Répertoire d'identité sectoriel
+
+Un Répertoire d'identité sectoriel intègre des Données sectorielles associées aux Données d'identité. On peut distinguer les Répertoires sectoriels de référence mentionnés à l'article L. 1470-4 du code de la santé publique et les Répertoires d'identité sectoriels locaux (par exemple au sein d'un établissement de santé).
+
+Schéma d'Identification électronique
+
+Un Schéma d'Identification électronique est un ensemble de règles, processus et technologies utilisé pour émettre des Moyens d'Identification électronique permettant de vérifier l'identité d'un Utilisateur. Il comprend par exemple les Fournisseurs d'identités, les Moyens d'Identification électronique, les procédures d'enregistrement, d'enrôlement, de révocation, d'authentification et de vérification (par exemple pour des Données sectorielles).
+
+Service numérique en santé
+
+Les Services numériques en santé sont les systèmes d'information ou les Services ou outils numériques mis en œuvre par des personnes physiques ou morales de droit public ou de droit privé, y compris les organismes d'assurance maladie, proposés par voie électronique, qui concourent à des activités de prévention, de diagnostic, de soin ou de suivi médical ou médico-social, ou à des interventions nécessaires à la coordination de plusieurs de ces activités (article L. 1470-1 du CSP).
+
+Utilisateur
+
+Le terme Utilisateur désigne toute personne physique entrant dans le champ de ce volet du référentiel. Il s'agit donc des professionnels, personnes physiques (par opposition aux personnes morales), en charge d'activités relevant des secteurs sanitaire, médico-social et social ainsi que de l'ensemble des personnes exerçant sous leur autorité.
+
+L'Identification électronique des utilisateurs
+
+Un Utilisateur obtient dans un premier temps un Moyen d'Identification électronique auprès d'un Fournisseur d'identité selon les modalités de son Schéma d'Identification électronique.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Le Fournisseur d'identité associe l'identité qu'il gère avec l'Identifiant de l'Utilisateur dans le Répertoire sectoriel de référence : le RPPS (lorsque celui-ci y est inscrit).
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Lorsque l'Utilisateur se connecte à un Service numérique, le Fournisseur de Service délègue son Identification électronique auprès du Fournisseur d'identité. L'authentification se fait avec le Moyen d'Identification électronique délivré par le Fournisseur d'identité. Les Données d'identité et les Données sectorielles de l'Utilisateur sont transmises au Fournisseur de Service. Une fois l'Identification électronique vérifiée, le Fournisseur de Service octroie à l'Utilisateur les accès correspondant à ses habilitations (hors périmètre du présent référentiel).
+
+Lorsque le Service numérique auquel s'est connecté l'Utilisateur accède lui-même à un second Service numérique, il est possible de mettre en œuvre une Identification électronique indirecte, selon des modalités décrites dans le volet du Référentiel d'Identification électronique dédié aux personnes morales (cf. [IE-ASPM]).
+
+Documentation et liens utiles
+
+Réglementation
+
+Renvoi
+
+Document
+
+[ART_L1470]
+
+Articles L. 1470-1 à 1470-5 du code de la santé publique (issus de l'ordonnance n° 2021-581 du 12 mai 2021 relative à l'Identification électronique des utilisateurs de Services numériques en santé et des bénéficiaires de l'assurance maladie)
+
+https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043496464
+
+[Arrêté RPPS]
+
+Arrêté du 23 septembre 2022 relatif à la mise en œuvre du « Répertoire partagé des professionnels intervenant dans le système de santé »
+
+https: //www.legifrance.gouv.fr/jorf/id/JORFTEXT000046349842
+
+[eIDAS]
+
+Règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23/07/2014 (« règlement eIDAS »)
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32014R0910&from=FR
+
+[eIDAS-MIE]
+
+Règlement d'exécution (UE) 2015/1502 de la Commission du 8/09/2015 fixant les spécifications techniques et procédures minimales relatives aux niveaux de garantie des Moyens d'Identification électronique
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32015R1502
+
+[RGPD]
+
+Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27/04/2016 (« règlement général sur la protection des données »)
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32016R0679
+
+Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés (modifiée)
+
+https: //www.legifrance.gouv.fr/loda/id/JORFTEXT000000886460
+
+Autres documents
+
+Renvoi
+
+Document
+
+[IE-ASPM]
+
+Référentiel d'Identification électronique - Acteurs des secteurs sanitaire, médico-social et social [personnes morales]
+
+https://esante.gouv.fr
+
+[IE-Usagers]
+
+Référentiel d'Identification électronique - Usagers
+
+https://esante.gouv.fr
+
+[PSC]
+
+Référentiel Pro Santé Connect
+
+https://esante.gouv.fr/produits-services/referentiel-pro-sante-connect
+
+[RFC 6238]
+
+TOTP : Time-Based One-Time Password Algorithm
+
+https://tools.ietf.org/html/rfc6238.html
+
+Schémas d'identification électronique
+
+Sélection des Schémas d'Identification électronique
+
+Inventaire des Services et des Schémas d'Identification électronique
+
+Afin de s'assurer de sa conformité au présent référentiel, chaque Fournisseur de Service doit identifier les Services numériques en santé dont il est responsable et sélectionner les Schémas et Moyens d'Identification électronique permettant aux Utilisateurs de s'y connecter. Dans certains cas, les MIE utilisables peuvent dépendre du contexte (type d'Utilisateur, situation de mobilité…).
+
+EXI RIE-PS 01
+
+Le Fournisseur de Service DOIT inventorier :
+
+- l'ensemble des Services numériques en santé qu'il fournit à des Utilisateurs et dont il est responsable ;
+
+- pour chaque Service les Schémas d'Identification électronique et les Moyens d'Identification électronique permettant aux Utilisateurs de s'y connecter, le cas échéant en distinguant les contextes d'emploi.
+
+Moyens d'Identification électroniques autorisés
+
+L'objectif est d'atteindre, pour l'Identification électronique des Utilisateurs, un niveau de sécurité équivalent au niveau de garantie substantiel des identités électroniques au sens du règlement eIDAS (cf. [eIDAS] et [eIDAS-MIE]). Un Fournisseur de Service peut s'appuyer sur les Moyens d'Identification électronique proposés par l'ANS et mettre en place ses propres MIE dans le cadre d'un Schéma d'Identification électronique dédié.
+
+EXI RIE-PS 02
+
+Le Fournisseur de Service DOIT proposer des Moyens d'Identification électronique aux Utilisateurs parmi :
+
+1 Pro Santé Connect, dans le cadre des Schémas d'Identification électronique proposés, avec :
+
+a. L'application mobile d'Identification sectorielle de Pro Santé Connect ;
+
+b. Les cartes d'Identification sectorielles fournies par l'ANS compatibles avec Pro Santé Connect ;
+
+c. Les autres Moyens d'Identification électronique compatibles de Pro Santé Connect ;
+
+2 Les Moyens d'Identification électroniques proposés par les Fournisseurs d'identité de Pro Santé Connect, préalablement habilités par l'ANS ;
+
+3 Les Moyens d'Identification électronique reposant sur un Schéma d'Identification électronique ayant fait l'objet d'une attestation de conformité aux exigences du présent référentiel par le Fournisseur d'identité, au plus tard le 30/06/2027 pour les services en production à cette date ;
+
+4 Les cartes de la famille CPx délivrées par l'ANS pour l'authentification directe du porteur (hors Pro Santé Connect), pour les Fournisseurs de Services historiques spécifiquement autorisés par l'ANS pour cet usage.
+
+Remarques :
+
+1 L'application mobile d'Identification sectorielle de Pro Santé Connect est l'application « e-CPS » (le nom de l'application pourra évoluer).
+
+Les cartes d'identification sectorielles fournies par l'ANS compatibles avec Pro Santé Connect pour l'accès aux Services numériques en santé sont les cartes de professionnels de santé, reposant sur l'enregistrement dans le RPPS du porteur de la carte.
+
+La liste des autres MIE compatibles avec Pro Santé Connect, est mise à jour régulièrement sur le site de l'ANS. Il est à noter que l'usage local, hors Pro Santé Connect, de ces mêmes MIE nécessite une attestation de conformité, telle que prévue au point 3.
+
+2 Les Fournisseurs d'identités de Pro Santé Connect doivent être habilités par l'ANS. Il peut s'agir par exemple :
+
+- de Fournisseurs d'identité conformes au niveau de garantie substantiel ou élevé du règlement eIDAS (par exemple les portefeuilles d'identité numérique Européens : EUDI Wallet) ;
+
+- de certains établissements habilités par l'ANS comme Fournisseurs d'identité de Pro Santé Connect, sur la base d'une vérification de conformité aux exigences dédiées du référentiel Pro Santé Connect. Ces établissements doivent s'appuyer sur une solution logicielle de gestion des identités et des accès (IAM) ayant elle-même fait l'objet d'une habilitation technique en regard du même référentiel.
+
+3 Les modalités d'attestation de conformité sont décrites dans la suite de ce document. Un guide est proposé par l'ANS pour accompagner les structures concernées dans leur démarche.
+
+Il peut s'agir par exemple des MIE compatibles ou non avec PSC mis à disposition des PS au sein d'un ES pour accéder au SI local de l'ES hors PSC.
+
+Au plus tard le 30/06/2027 : une attestation de conformité aux exigences du présent référentiel doit être établie par le Fournisseur d'identité délivrant les MIE, avec des réserves éventuelles sur certaines exigences, qui devront être levées au plus tard le 31/12/2028.
+
+4 L'authentification directe par carte CPS ou par carte de la famille CPx, hors Pro Santé Connect, concerne essentiellement les téléservices nationaux de l'Assurance maladie et quelques Services publics nationaux historiques. Ces Services ont vocation à basculer progressivement sur Pro Santé Connect.
+
+L'utilisation de la carte CPS ou d'une carte CPx hors Pro Santé Connect pour l'accès à d'autres Services numériques doit faire l'objet d'une attestation de conformité du Schéma d'Identification électronique utilisé au présent référentiel (par exemple en cas d'enrôlement sur un Répertoire d'identité local d'une structure de santé). Les cartes CPx (autres que CPS) ne reposant pas sur un enregistrement dans le Répertoire sectoriel de référence (RPPS) ne devraient pas être utilisées pour l'accès à des Services numériques en santé.
+
+Pro Santé Connect
+
+Pro Santé Connect est le Fédérateur de Fournisseurs d'identité mis à disposition par l'ANS permettant l'Identification électronique des acteurs personnes physiques intervenant dans le système sanitaire, social et médico-social.
+
+EXI RIE-PS 03
+
+Le Fournisseur de Service DOIT permettre l'utilisation de Pro Santé Connect.
+
+Un Service numérique doit toujours permettre l'utilisation de Pro Santé Connect (par exemple les logiciels métier des professionnels), même si d'autres Moyens d'Identification électronique peuvent être utilisés, sous réserve de conformité aux autres exigences du présent référentiel (par exemple au sein du système d'information d'un établissement disposant d'une solution locale de gestion des identités et des accès offrant une fonctionnalité de « single sign-on » avec ses propres Moyen d'Identification électronique).
+
+Lorsque le Service numérique utilise Pro Santé Connect comme solution nominale d'Identification électronique, selon la criticité et les engagements de disponibilité du Service, le Fournisseur de Service doit prévoir une alternative en cas d'indisponibilité de Pro Santé Connect (exemple : coupure internet).
+
+Moyens d'Identification électronique autres que Pro Santé Connect
+
+Généralités
+
+En complément de Pro Santé Connect, ou en alternative locale (par exemple au sein d'une structure de santé qui voudrait disposer d'une solution autonome), un Fournisseur de Service peut s'appuyer sur d'autres Fournisseurs d'identité, ou se constituer lui-même Fournisseur d'identité, afin de s'adosser à un Répertoire d'identité local, ou de permettre l'utilisation d'autres Moyens d'Identification électronique.
+
+Le ou les Schémas d'Identification électronique mis en œuvre doivent alors être conformes aux exigences du présent référentiel et faire l'objet d'une attestation de conformité.
+
+Le Fournisseur d'identité peut éventuellement être habilité comme Fournisseur d'identité de Pro Santé Connect, sous réserve de satisfaire à des exigences spécifiques, vérifiées lors de l'habilitation par l'ANS en regard du Référentiel Pro Santé Connect (cf. [PSC]).
+
+Données d'identité
+
+EXI RIE-PS 04
+
+Le Fournisseur d'identité DOIT utiliser et être en mesure de fournir par l'intermédiaire des Moyens d'Identification électronique proposés :
+
+- L'Identifiant issu du Répertoire sectoriel de référence (RPPS) dès qu'il existe ;
+
+- A défaut, un Identifiant local conforme à l'état de l'art (absence de collisions, autorité d'affectation définie, etc.).
+
+Un Identifiant local est établi par le FI, par exemple en utilisant un matricule attribué par un SIRH, ou un identifiant LDAP / Active Directory. Un Moyen d'Identification électronique peut transmettre plusieurs identifiants pour un même acteur, par exemple à la fois un identifiant RPPS et un identifiant local.
+
+Lorsqu'un Répertoire d'identité local est utilisé, l'identifiant local et l'identifiant RPPS coexistent et un lien doit être établi entre les deux.
+
+EXI RIE-PS 05
+
+Le Fournisseur d'identité DOIT enregistrer au moins les attributs d'identité des Utilisateurs suivants :
+
+- Nom de naissance ;
+
+- Prénoms de naissance ;
+
+- Sexe ;
+
+- Date de naissance ;
+
+- Ville de naissance (code géographique INSEE) ;
+
+- Pays de naissance (code géographique INSEE).
+
+Ces données pourront être utilisées pour un rapprochement avec les Répertoires sectoriels nationaux comme le RPPS. D'autres Données d'identité, par exemple le nom d'usage, ou le nom d'exercice, peuvent également être enregistrées.
+
+Répertoire d'identité local
+
+Un Répertoire d'identité local constitue une brique essentielle pour la gestion des Moyens d'Identification électronique puis pour le contrôle d'accès à des Services numériques en santé, notamment au sein d'un établissement. Dans cette optique, il est attendu que ce Répertoire soit :
+
+- complet : l'ensemble des professionnels auxquels un Moyen d'Identification électronique peut être remis pour l'accès aux Services concernés ;
+
+- à jour : le Répertoire d'identité local doit être maintenu à jour en continu afin de refléter les mouvements (entrées, sorties, changements d'affectation) des professionnels avec la plus grande réactivité possible, et de mettre à jour en conséquence les habilitations d'accès aux Services concernés ;
+
+- exact : les attributs d'identité associés aux professionnels répertoriés dans le Répertoire d'identité local doivent être exacts, donc avoir été vérifiés en amont, afin que les Moyens d'Identification électronique diffusent des informations fiables ;
+
+- relié au Répertoire sectoriel de référence : lorsqu'un professionnel du secteur de la santé est enregistré dans le Répertoire sectoriel de référence (RPPS), l'identifiant du Répertoire sectoriel doit être utilisé ou associé à l'identifiant utilisé localement.
+
+EXI RIE-PS 06
+
+Le Fournisseur d'identité DOIT mettre en place un Répertoire d'identité dans les conditions suivantes :
+
+- le Répertoire d'identité doit concerner l'ensemble des professionnels auxquels un Moyen d'Identification électronique peut être fourni par le Fournisseur d'identité ;
+
+- l'identité d'un professionnel doit être associée à son identifiant dans le Répertoire sectoriel de référence (RPPS) dès que le professionnel y est enregistré. Les Données d'identité doivent être synchronisées avec le Répertoire sectoriel régulièrement, au moins tous les 3 ans ;
+
+- si le Répertoire d'identité est mis en œuvre au sein d'une organisation disposant d'un Service numérique de gestion des ressources humaines, les mouvements de personnels doivent être synchronisés avec ce Service.
+
+Il est ainsi attendu que chaque Fournisseur d'identité organise des revues ou contrôles périodiques de cohérence entre les données présentes dans son Répertoire d'identité, par exemple son Active Directory, la base de données des personnels issue de son SIRH et le Répertoire sectoriel de référence.
+
+Le déploiement d'une solution d'IAM (Identity Access Management) peut être envisagé, par exemple au sein d'un établissement, afin d'automatiser la gestion des identités et des accès des professionnels au sein du système d'information.
+
+Schéma d'Identification électronique
+
+Processus d'enrôlement et de vérification d'identité
+
+Le processus d'enrôlement doit garantir l'exactitude des Données d'identité par une vérification d'identité fiable, via un face-à-face ou un autre Moyen d'Identification électronique de confiance.
+
+EXI RIE-PS 07
+
+Le Fournisseur d'identité DOIT implémenter un processus d'enrôlement des Utilisateurs répondant aux exigences suivantes :
+
+- l'enrôlement de l'utilisateur doit se baser sur une vérification de l'identité du professionnel concerné, par l'une des méthodes suivantes :
+
+- par une Identification électronique via Pro Santé Connect ou un Moyen d'Identification électronique certifié au niveau de garantie substantiel ou élevé du règlement eIDAS ;
+
+- par une vérification d'identité en face-à-face physique (ou à distance par un Service en ligne certifié équivalent au face-à-face physique) avec présentation d'un document d'identité à haut niveau de confiance (ex : passeport ou carte d'identité) ;
+
+- lorsqu'une adresse électronique ou un numéro de téléphone mobile sont enregistrés, pour le mécanisme d'authentification ou pour la récupération des Moyens d'Identification électronique, une vérification de ces coordonnées doit être réalisée par l'envoi d'un code ou d'un lien d'activation ;
+
+- l'enrôlement doit intégrer la vérification de l'existence de la personne dans le Répertoire sectoriel de référence.
+
+Processus de gestion du Moyen d'Identification électronique
+
+Les processus de gestion du Moyen d'Identification électronique doivent couvrir le cycle de vie complet de celui-ci et garantir que l'identité électronique établie à l'enrôlement est protégée dans le temps :
+
+EXI RIE-PS 08
+
+Le Fournisseur d'identité DOIT implémenter des processus de gestion des Moyens d'Identification électronique respectant les exigences suivantes :
+
+- la délivrance d'un Moyen d'Identification électronique doit permettre de garantir qu'il est exclusivement remis en la possession de l'Utilisateur attendu ;
+
+- un renouvellement régulier de l'enrôlement d'un Moyen d'Identification électronique doit être prévu, a minima tous les 3 ans, et maintenir à l'état de l'art la vérification de l'identité et la robustesse de l'authentification ;
+
+- l'Utilisateur et le Fournisseur d'identité doivent pouvoir à tout moment révoquer ce Moyen, afin d'empêcher son éventuelle utilisation frauduleuse (par exemple après la compromission de ce Moyen) ;
+
+- les informations obtenues par la vérification d'identité initiale ne peuvent être modifiées qu'après une nouvelle vérification au moins aussi fiable ;
+
+- des notifications explicites sont envoyées à l'Utilisateur au moment de la délivrance, du renouvellement et de toute modification du Moyen d'Identification électronique.
+
+La délivrance du Moyen d'Identification électronique peut par exemple être réalisée par l'une des méthodes ci-dessous :
+
+- en main propre, avec une vérification d'une pièce d'identité en face à face ;
+
+- en ligne, avec un mécanisme garantissant que seul le professionnel enregistré peut activer le MIE (par exemple avec l'application mobile de Pro Santé Connect, un autre Moyen d'Identification électronique de niveau eIDAS substantiel ou élevé).
+
+L'identité du demandeur d'une révocation doit être vérifiée afin d'éviter des demandes abusives, pour tenter un renouvellement frauduleux ou pour nuire à un professionnel. Elle peut par exemple devoir être réalisée auprès d'un opérateur d'enregistrement, d'un opérateur de sécurité physique ou bien en ligne après vérification d'informations confidentielles du porteur.
+
+Moyens d'Identification électronique
+
+La sécurité du dispositif et du mécanisme d'authentification garantit qu'une Identification électronique effectuée sur un Service numérique est bien réalisée par l'Utilisateur légitime de ce Moyen d'Identification électronique.
+
+EXI RIE-PS 09
+
+Le Fournisseur d'identité DOIT respecter les exigences suivantes :
+
+- le Moyen d'Identification électronique utilise au moins deux facteurs d'authentification de différentes catégories ;
+
+- le Moyen d'Identification électronique est conçu de sorte qu'on puisse présumer qu'il est utilisé uniquement sous le contrôle de la personne à laquelle il appartient ou en sa possession ;
+
+- le mécanisme d'authentification met en œuvre des mesures de sécurité protégeant l'authenticité et la confidentialité des données échangées.
+
+Les deux facteurs d'authentification doivent appartenir à l'une des catégories suivantes :
+
+- connaissance : par exemple d'un mot de passe ou un code PIN ;
+
+- possession : par exemple d'un badge, d'une carte, d'une clé USB ou d'un terminal fixe ou mobile ;
+
+- biométrie : par exemple une empreinte digitale stockée et vérifiée sur un matériel en possession du professionnel.
+
+La sécurité du mécanisme d'authentification doit empêcher un fraudeur opportuniste ou non outillé, ou bien une attaque classique par phishing par exemple, de parvenir à usurper une identité. Ainsi, de façon générale, il est fortement recommandé :
+
+- que l'authentification repose sur un Moyen d'Identification électronique matériel (carte à puce, clé FIDO, application TOTP sur téléphone, etc.) ou sur des éléments biométriques ;
+
+- que l'authentification soit dynamique, c'est-à-dire qu'elle implique des échanges de données différentes à chaque authentification (empêchant le rejeu), par exemple reposant sur des mécanismes cryptographiques, des OTP (One Time Password ou code à usage unique), etc. ;
+
+- que des notifications de connexion soient communiquées à l'utilisateur (envoyées par courriel ou rendues disponibles sur son compte par exemple).
+
+Certains cas d'usage peuvent présenter des contraintes spécifiques (session nomade : changement fréquent de poste de travail) pour lesquelles l'authentification systématique à deux facteurs est difficilement réalisable ou acceptable en pratique.
+
+EXI RIE-PS 10
+
+Le Fournisseur de Service qui autorise une authentification par un seul des deux facteurs DOIT :
+
+- identifier formellement les cas d'usage concernés ;
+
+- identifier les risques induits par cette autorisation et garantir que ces risques sont acceptables dans le contexte des cas d'usage ;
+
+- exiger qu'une authentification nominale avec les deux facteurs d'authentification ait été réalisée précédemment et dans un délai maximal jugé compatible avec les contraintes du cas d'usage ;
+
+- imposer que le facteur d'authentification employé soit l'un des deux facteurs du Moyen d'Identification électronique utilisé précédemment.
+
+Par exemple, un utilisateur ouvre initialement une session utilisant un badge sans contact et en saisissant un mot de passe. Tant que la session est ouverte et qu'une durée maximale d'authentification par un seul facteur n'a pas été dépassée, il peut s'authentifier sur différents Services en utilisant seulement son badge sans contact. A l'expiration de la durée autorisée, il doit de nouveau saisir le mot de passe.
+
+D'une manière générale, la durée maximale d'authentification par un seul facteur ne devrait pas dépasser 4 heures.
+
+Exigences transverses
+
+Gestion des accès et des habilitations
+
+La mise en place d'une fonctionnalité de Single Sign On (SSO) permet d'améliorer l'expérience utilisateur et d'augmenter le niveau de sécurité de l'Identification électronique. Son déploiement est imposé seulement aux organisations de taille importante.
+
+EXI RIE-PS 11
+
+Un Fournisseur d'identité DOIT mettre en œuvre une fonctionnalité de SSO (Single Sign-On) lorsqu'il fournit des Moyens d'Identification électronique sur plus d'un Service numérique en santé à plus 5.000 professionnels.
+
+Pour favoriser l'interopérabilité des systèmes mis en œuvre, la compatibilité d'une fonctionnalité SSO avec le protocole OpenID Connect est indispensable.
+
+EXI RIE-PS 12
+
+Un Fournisseur d'identité DOIT rendre compatible la fonctionnalité de SSO avec le protocole OpenID Connect lorsqu'elle est mise en œuvre.
+
+Le déploiement d'une solution d'IAM (Identity Access Management) peut être envisagé afin d'automatiser la gestion des identités et des accès des professionnels, en particulier au sein du système d'information d'une organisation de taille importante. Ces solutions intègrent généralement des fonctionnalités de SSO.
+
+Gestion des sessions
+
+La gestion de la durée de vie des sessions est un point clé de la sécurité et de l'expérience utilisateur des Services numériques en santé. Il faut distinguer le Fournisseur d'identité et le Fournisseur de Service, car chacun gère sa propre session avec ses propres règles.
+
+Dans tous les cas, la durée de vie d'une session, pour laquelle l'Utilisateur s'est authentifié, doit être strictement contrôlée. A défaut, le risque d'usurpation de la session par un tiers devient plus important.
+
+Le Fournisseur d'identité est responsable de l'authentification primaire de l'utilisateur. Il doit assurer un bon équilibre entre sécurité et expérience utilisateur, donc maîtriser les risques liés à la persistance de la session, avec éventuellement plusieurs Services utilisateurs.
+
+EXI RIE-PS 13
+
+Le Fournisseur d'identité DOIT définir, en prenant en compte le contexte de ses Utilisateurs et des Services raccordés, les mécanismes et la périodicité des demandes de réauthentification des Utilisateurs.
+
+D'une manière générale, la durée de session d'un Fournisseur d'identité ne devrait pas excéder 4 heures et la durée maximale d'inactivité avant déconnexion ne devrait pas excéder 30 minutes. Selon le contexte des Utilisateurs et des Services raccordés, Le Fournisseur d'identité doit également définir une politique de gestion des sessions en cas de changement de Moyen d'Identification électronique, d'adresse IP ou de navigateur.
+
+Le Fournisseur de Service gère la session applicative de l'utilisateur sur son Service, indépendante de celle du Fournisseur d'identité. Il doit protéger les ressources applicatives, tout en synchronisant, tant que possible, la durée de vie de sa session applicative avec celle du Fournisseur d'identité.
+
+Afin d'éviter qu'une session applicative reste ouverte alors que l'utilisateur est déconnecté du Fournisseur d'identité, la durée de vie d'une session applicative ne doit pas dépasser celle de la session du Fournisseur d'identité. Lorsque le Fournisseur de Service estime que la durée de vie de la session du Fournisseur d'identité induit un risque important sur son Service, il peut prévoir une durée de vie et une demande de réauthentification de l'utilisateur dans un délai plus restrictif.
+
+EXI RIE-PS 14
+
+Le Fournisseur de Service DOIT définir, selon les risques et les contraintes propres au Service, le délai d'inactivité entrainant la fermeture de la session applicative de l'Utilisateur sur le Service, en s'assurant que la durée de vie d'une session applicative n'excède pas celle de la session du Fournisseur d'identité utilisé.
+
+Un Utilisateur est souvent amené à s'authentifier sur plusieurs Services numériques, que ce soit successivement, en parallèle ou par des appels entre Services numériques. La mise en place de solution d'authentification unique (SSO) ou de propagation de sessions authentifiées évite à l'Utilisateur de réaliser de multiples Identifications électroniques en vue de l'interopérabilité entre les Services. Ces mécanismes doivent toutefois être évalués et contrôlés afin d'éviter l'apparition de failles de sécurité.
+
+EXI RIE-PS 15
+
+Le Fournisseur de Service DOIT s'assurer que la propagation d'une identité numérique d'un Utilisateur, entre ses Services ou avec des Services d'un autre Fournisseur de Service, s'effectue au sein d'un même Schéma d'Identification électronique.
+
+Ce mécanisme de propagation d'identité au sein d'un même Schéma d'Identification électronique est par exemple le cas de l'espace de confiance pour la mise en œuvre des API Pro Santé Connectées.
+
+Continuité d'activité
+
+Des incidents majeurs, comme une coupure réseau persistante ou une défaillance matérielle ou logicielle, peuvent rendre indisponibles l'ensemble des Moyens d'Identification électronique nominaux d'un Service.
+
+Selon la criticité et les engagements de disponibilité du Service, le Fournisseur de Service doit prévoir des Moyens d'Identification électronique de secours afin d'assurer que les utilisateurs dont les fonctions le nécessitent peuvent continuer à accéder au Service.
+
+En cas d'incident majeur rendant impossible l'utilisation des Moyens d'Identification électronique nominaux sur un Service, il peut être nécessaire d'utiliser des Moyens d'Identification électronique de secours, non conformes à l'ensemble des exigences du présent référentiel. Leur utilisation ne peut être envisagée que pour une durée transitoire, sous le contrôle du Fournisseur de Service.
+
+Dans la mesure du possible, un même dispositif d'authentification pourrait être utilisé dans différentes conditions. Par exemple, un badge ou une clé de sécurité compatible, prévu pour être utilisé avec Pro Santé Connect, peut alternativement être utilisé pour une authentification sur un Service local avec ses 2 facteurs d'authentification, même en cas d'indisponibilité de Pro Santé Connect. L'Identification sur certains Services distants sera impossible mais l'Identification locale restera ainsi conforme au référentiel.
+
+Les cas d'oubli, perte, vol, dysfonctionnement de MIE ne rentrent pas dans le périmètre des incidents majeurs.
+
+Les cas cités ci-dessus, doivent être gérés dans un processus dédié dans le cadre d'un Schéma d'Identification Electronique.
+
+EXI RIE-PS 16
+
+Lorsque le Fournisseur de Service prévoit un Moyen d'identification électronique de secours pour garantir ses engagements de disponibilité du service, il DOIT limiter et contrôler strictement son activation et son utilisation.
+
+Le Fournisseur de Service peut, par exemple :
+
+- préconiser l'activation des MIE de secours par un administrateur du Service et/ou une bascule automatique vers le MIE nominal dès qu'il est disponible ;
+
+- préconiser une durée maximale d'autorisation des MIE de secours inférieure ou égale à 24h ;
+
+- limiter les accès concernés au strict nécessaire ;
+
+- imposer une Identification électronique avec au moins un facteur d'authentification ;
+
+- conserver des traces de l'activation des MIE de secours et de l'ensemble des accès effectués avec ce mode.
+
+L'accès à un Service par un MIE de secours peut induire des risques importants du fait de la diminution du niveau de sécurité, notamment si l'ensemble des exigences du référentiel ne sont pas respectées.
+
+La responsabilité du Fournisseur de Service pourrait être engagée en cas d'atteinte à la sécurité des Services ou des données du fait de l'utilisation d'un MIE de secours trop peu sécurisé ou dont l'utilisation n'aurait pas été assez encadrée ou limitée dans le temps, en lien avec la cause d'indisponibilité du MIE prévu en mode de fonctionnement nominal conforme au référentiel.
+
+Attestation de conformité des schémas d'identification électronique
+
+L'attestation de conformité
+
+L'établissement et la signature de l'attestation de conformité est une démarche visant à évaluer formellement le niveau de conformité des Schémas d'Identification électronique mis en œuvre par un Fournisseur d'identité, par rapport aux exigences du présent référentiel. En cas de non-conformité, des réserves sont acceptables temporairement mais doivent être documentées et faire l'objet d'un plan d'action.
+
+Les risques induits par ces éventuelles réserves vis-à-vis des exigences de ce référentiel sont acceptés par le Fournisseur d'identité qui en assume la responsabilité. Celui-ci pourra notamment mettre en œuvre toutes les mesures qu'il juge nécessaires afin de mitiger ces risques le temps de mettre en œuvre le plan d'action visant à lever l'ensemble des réserves qu'il aura identifiées.
+
+La démarche de préparation de l'attestation de conformité consiste notamment à :
+
+- préparer un support documentaire, a minima sous format d'une présentation synthétique et intelligible des Schémas d'Identification électronique mis en œuvre et des Services et utilisateurs concernés ;
+
+- tenir une commission de conformité au référentiel, avec le responsable légal de la personne morale constituant le Fournisseur d'identité (par exemple le directeur de l'établissement) ou son représentant, avec les acteurs pertinents : responsable de la sécurité des systèmes d'information (RSSI), délégué à la protection de données (DPO), direction des Services numériques ou des systèmes d'information, direction des ressources humaines, direction médicale, éditeur des Services numériques, représentants des patients, etc. ;
+
+- faire signer par le responsable légal ou son représentant l'attestation de conformité, avec la mention “la conformité au référentiel d'Identification électronique est attestée pour [nombre] mois, [avec les (éventuelles) réserves suivantes : [réserves]].” ;
+
+La durée sera à l'appréciation du responsable qui pourra utilement prononcer une conformité pour une période courte si certaines réserves nécessitent de refaire un point à brève échéance. Un rappel calendaire sera utilement programmé peu avant l'expiration pour organiser une nouvelle commission. Dans tous les cas, la durée de l'attestation de conformité ne peut excéder 3 ans, délai au bout duquel la procédure devra être obligatoirement être renouvelée ;
+
+- ce document est conservé et tenu à disposition des Fournisseurs de Services raccordés, ainsi que de tout organisme auditeur (CNIL, ANSSI, ANS etc.).
+
+Nécessité de production de l'attestation de conformité
+
+Le référentiel d'Identification électronique impose la réalisation de l'attestation de conformité pour les Schémas d'Identification électronique mis en œuvre pour les Fournisseurs d'identité, autre que ceux habilités comme Fournisseurs d'identité de Pro Santé Connect par l'ANS.
+
+En effet, la procédure d'habilitation d'un Fournisseur d'identité de Pro Santé Connect repose sur la vérification par l'ANS des preuves de conformité du Fournisseur d'identité et de la solution d'IAM utilisée au référentiel d'exigences dédiées du référentiel Pro Santé Connect, qui intègrent, voire dépassent les exigences de sécurité du présent référentiel.
+
+Un délai est fixé pour la réalisation de la première attestation de conformité afin de lancer si nécessaire un plan de mise en conformité de l'Identification électronique sur les Services numériques.
+
+EXI RIE-PS 17
+
+Le Fournisseur d'identité DOIT produire une attestation de conformité des Schémas d'Identification électronique sur lesquels reposent les Moyens d'Identification électronique qu'il fournit, au plus tard le 30/06/2027, excepté dans les cas suivants :
+
+- le Schéma d'Identification électronique est basé sur Pro Santé Connect ;
+
+- le Schéma d'Identification électronique est opéré par un Fournisseur d'identité de Pro Santé Connect habilité par l'ANS.
+
+En cas de réserve sur le respect d'une ou plusieurs exigences du référentiel, l'attestation de conformité doit lister, à minima, pour chaque Schéma d'Identification électronique concerné : le numéro de l'exigence, la description des réserves ainsi que le plan d'action et le délai prévu pour les lever, accompagnés par l'acceptation formelle des risques induits.
+
+Les réserves ne peuvent induire des faiblesses avec un impact significatif sur la sécurité du Schéma d'Identification électronique. Par exemple, les réserves pouvant entrainer un impact significatif sont :
+
+- la mise en œuvre comme unique facteur d'authentification d'un mot de passe faible, c'est-à-dire avec un niveau d'entropie inférieur à 50 bits (exemple : lorsqu'un mot de passe de 6 caractères est accepté) ;
+
+- la mise en œuvre comme unique facteur d'authentification d'un mot de passe sans mise en œuvre de mesures de restriction d'accès après plusieurs échecs d'authentification (exemple : temporisation d'accès, mécanismes de type captcha, blocage du compte, etc.) ;
+
+- la mise en œuvre d'un mot de passe comme facteur unique d'authentification sur un Service exposé sur internet ;
+
+- la mise en place d'un eSSO (mécanisme d'injection), s'il est démontré que le logiciel concerné ne permet pas la délégation d'authentification via le protocole OIDC ;
+
+- l'absence de déconnexion automatique de l'utilisateur au bout d'un délai d'inactivité sur le Service ;
+
+- l'impossibilité de révoquer et/ou renouveler un Moyen d'Identification électronique ;
+
+- la possibilité pour l'utilisateur d'activer un Moyen d'Identification électronique de secours de sa propre initiative et sans la validation d'un administrateur.
+
+Levée des réserves
+
+Afin de laisser le temps nécessaire aux Fournisseurs de Service ou Fournisseur d'identité pour satisfaire l'ensemble des exigences de cette nouvelle version du référentiel, des réserves seront tolérées jusqu'au 31 décembre 2028.
+
+EXI RIE-PS 18
+
+Le Fournisseur d'identité DOIT lever, au plus tard au 31/12/2028, l'ensemble des réserves de l'attestation de conformité des Schémas d'Identification électronique mis en œuvre en regard des exigences du présent référentiel.
+
+Renouvellement de l'attestation
+
+L'attestation de conformité doit être revue périodiquement afin de s'assurer qu'elle est toujours à jour et que les évolutions du Service, de son contexte ou de la menace cyber, ne remettent pas en cause la sécurité du ou des Schémas d'Identification électronique.
+
+EXI RIE-PS 19
+
+Le Fournisseur d'identité DOIT renouveler l'attestation de conformité du Schéma d'Identification électronique :
+
+- au moins une fois tous les 3 ans ;
+
+- au moins tous les ans en cas de présence de réserves dans la dernière attestation réalisée.
+
+Glossaire
+
+ANS
+
+Agence du Numérique en Santé
+
+ANSSI
+
+Agence Nationale de Sécurité des Systèmes d'Information
+
+CPS
+
+Carte de Professionnel de Santé
+
+eSSO
+
+Enterprise Single Sign-On
+
+FI
+
+Fournisseur d'identité
+
+FS
+
+Fournisseur de Service
+
+FIDO
+
+Fast Identity Online
+
+IAM
+
+Identity Access Management
+
+MIE
+
+Moyen d'Identification électronique
+
+OIDC
+
+Open ID Connect
+
+PGSSI-S
+
+Politique Générale de Sécurité des Systèmes d'Information de Santé
+
+PSC
+
+Pro Santé Connect
+
+SIRH
+
+Système d'Information des Ressources Humaines
+
+RPPS
+
+Répertoire Partagé des Professionnels intervenant dans le système de Santé
+
+SI
+
+Système d'Information
+
+SSO
+
+Single Sign-On
+
+TOTP
+
+Time-based One Time Password ([RFC 6238])
+
+UE
+
+Union Européenne
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+SOMMAIRE
+
+1. Introduction
+
+1.1. Objet du référentiel
+
+1.2. Périmètre d'application du référentiel
+
+1.3. Définitions et concepts généraux
+
+1.4. Processus d'identification électronique
+
+1.5. Documentation et liens utiles
+
+1.5.1. Réglementation
+
+1.5.2. Autres documents
+
+2. Identité électronique des personnes morales acteurs de santé
+
+2.1. Identifiants
+
+2.2. Attributs d'identité
+
+3. Moyens d'identification électronique
+
+3.1. Sélection du Moyen d'identification électronique
+
+3.1.1. Analyse de risque
+
+3.1.2. Moyens d'identification électronique exigés
+
+3.1.3. Exigences relatives aux certificats électroniques
+
+3.2. Certificat de Personne morale de l'IGC Santé
+
+3.2.1. Généralités
+
+3.2.2. Identifiant et Données d'identité
+
+3.2.3. Certificats requis
+
+3.3. Certificat de Personne morale hors IGC Santé
+
+3.3.1. Généralités
+
+3.3.2. Gestion de l'identification électronique
+
+3.3.3. Identifiant et Données d'identité
+
+3.3.4. Certificats requis
+
+3.4. Autres Moyens
+
+3.4.1. Généralités
+
+3.4.2. Gestion de l'identification électronique
+
+3.4.3. Identifiant et Données d'identité
+
+3.4.4. Moyens d'identification
+
+4. Identification électronique via un proxy
+
+4.1. Présentation du contexte
+
+4.2. Modalités générales d'identification électronique via un proxy
+
+4.3. Identification électronique via un composant proxy indépendant « on premises »
+
+4.4. Identification électronique via un proxy indépendant en mode SaaS
+
+4.5. Identification électronique via un proxy Pro Santé Connecté en mode SaaS
+
+5. Glossaire
+
+Introduction
+
+Objet du référentiel
+
+Pris en application des dispositions des articles L. 1470-2 et L. 1470-5 du code de la santé publique (voir [ART_L1470]), le présent document définit le niveau minimum de garanties attendu s'agissant des modalités d'identification électronique des Personnes morales utilisant des Services numériques en santé. Le référentiel est décomposé en trois volets, dédiés respectivement :
+
+- aux acteurs des secteurs sanitaire, médico-social et social [Personnes physiques] (voir [IE-ASPP]) ;
+
+- aux acteurs des secteurs sanitaire, médico-social et social [Personnes morales] (le présent document) ;
+
+- aux usagers (voir [IE-Usagers]).
+
+L'objet du présent volet est de définir les modalités d'identification électronique des Personnes morales dans les secteurs sanitaire, médico-social et social ainsi que les différents Identifiants et Moyens d'identification électronique utilisables pour ces Personnes morales en fonction du cadre d'usage.
+
+Ce volet se limite à l'étape d'identification et d'authentification des Personnes morales accédant à des Services numériques de santé.
+
+L'étape d'habilitation, ou de contrôle d'accès, ne relève pas du présent référentiel. C'est à cette étape que les autorisations sont accordées au professionnel de santé, social ou médico-social. Lors de l'identification électronique, l'utilisateur peut toutefois fournir au Fournisseur de Service, outre les traits d'identité, des éléments de contexte tels que l'identité de la Personne physique ou du processus qui déclenche l'opération. Ces éléments peuvent servir à automatiser les contrôles d'accès et/ou à renforcer la traçabilité.
+
+Périmètre d'application du référentiel
+
+En application de l'article L. 1470-1 du code de la santé publique (voir [ART_L1470]), le présent référentiel s'applique aux outils, systèmes d'information et Services numériques, qu'ils soient mis en œuvre par voie électronique par des organismes publics ou privés, à distance ou non, dès lors que ces outils concourent à des activités de prévention, de diagnostic, de soin, de prise en charge, de suivi, ou d'interventions nécessaires à la coordination de plusieurs de ces activités et qu'ils traitent des Données de santé à caractère personnel au sens du RGPD (cf. considérant 35 du RGPD).
+
+Cette définition s'entend au sens large et couvre ainsi tous les traitements de données au sens de l'article 4 du RGPD (« toute opération ou tout ensemble d'opérations effectuées ou non à l'aide de procédés automatisés et appliquées à des données ou des ensembles de données à caractère personnel, telles que la collecte, l'enregistrement, l'organisation, la structuration, la conservation, l'adaptation ou la modification, l'extraction, la consultation, l'utilisation, la communication par transmission, la diffusion ou toute autre forme de mise à disposition, le rapprochement ou l'interconnexion, la limitation, l'effacement ou la destruction »).
+
+Au sein de ce périmètre, le présent volet s'applique à l'identification électronique des acteurs, Personnes morales, en charge d'activités relevant des secteurs sanitaires, médico-social et social. Ceci correspond donc à l'identification d'une application ou d'un serveur, agissant sous la responsabilité d'une de ces Personnes morales, et ouvrant une connexion à un Service numérique en santé objet de ce référentiel. Cette connexion peut être à l'initiative d'une Personne physique ou déclenchée sans intervention humaine.
+
+Le Fournisseur d'un Service numérique en santé peut décider de n'autoriser l'accès à son Service, ou à certaines fonctions de son Service, qu'après identification de la Personne morale ou de la Personne physique interagissant avec l'application qui ouvre la connexion. Cette identification supplémentaire permet de renforcer l'imputabilité et la traçabilité des actions. Elle nécessite des mécanismes supplémentaires qui sont décrits dans une partie dédiée du référentiel.
+
+La sécurisation de l'URL d'un site web, sous la responsabilité d'une Personne morale et exposé via des navigateurs, est exclue du périmètre de ce référentiel.
+
+Définitions et concepts généraux
+
+Autorité de Certification
+
+Une autorité de certification (AC) est une entreprise ou une entité autorisée par les navigateurs à émettre des certificats TLS/SSL et d'autres formes de certificats.
+
+Données d'identité
+
+Dans le cadre de ce référentiel, les Données d'identité d'une Personne morale sont définies comme l'ensemble des attributs d'identité permettant d'identifier une Personne morale de manière unique : dénomination, secteur d'activité, date de création, adresse.
+
+Données sectorielles
+
+Dans le cadre de ce référentiel, les Données sectorielles d'une Personne morale sont définies comme :
+
+- Le ou les Identifiants attribués à cette Personne dans les Répertoires sectoriels, par exemple dans le FINESS ;
+
+- Les attributs sectoriels associés aux Données d'identité, par exemple le secteur d'activité.
+
+Fournisseur de Service (FS)
+
+Un Fournisseur de Service est une Personne morale qui fournit un Service numérique en santé dans un environnement de production à des Utilisateurs.
+
+Fournisseur d'identité (FI)
+
+Un Fournisseur d'identité est une entité qui crée et gère les identités électroniques de Personnes morales à qui elle délivre un Moyen d'identification électronique associé à leur identité. Un Fournisseur d'identité est ainsi responsable d'un ou de plusieurs schémas d'identification électronique.
+
+Fédérateur de Fournisseurs d'identité
+
+Un Fédérateur de Fournisseurs d'identité est un Service d'intermédiation entre des Fournisseurs d'identité et des Fournisseurs de Service. Il permet à un Fournisseur de Service de disposer d'une solution unique d'identification électronique de ses utilisateurs, tout en laissant à ceux-ci le choix du Fournisseur d'identité utilisé (dans la limite du respect d'exigences minimales de sécurité).
+
+Identifiant
+
+Un Identifiant est un attribut unique d'un Utilisateur dans un Répertoire d'identité, permettant de différencier deux Personnes y compris dans le cas où leurs traits d'identité sont similaires ou très proches.
+
+Identification électronique
+
+Le terme Identification électronique désigne le processus utilisé par un Utilisateur pour s'identifier (indiquer qui il est) et s'authentifier (vérification qu'il est bien celui qu'il prétend être) auprès d'un Service.
+
+Moyens d'identification électronique
+
+Un Moyen d'identification électronique (MIE) est un dispositif matériel et/ou immatériel contenant un Identifiant utilisé pour s'authentifier sur un Service. Dans le règlement eIDAS, un Moyen d'identification électronique est associé à un niveau de garantie faible, substantiel ou élevé selon le niveau de sécurité qu'il offre.
+
+Personne morale
+
+Dans le cadre de ce référentiel, une Personne morale désigne une entité dotée d'une personnalité juridique rentrant dans le champ de ce référentiel. Il s'agit par exemple d'entités en charge d'activités relevant des secteurs sanitaire, médico-social et social, ou de Fournisseurs de Services numérique à destination de ces dernières.
+
+Répertoires d'identité
+
+Un Répertoire d'identité est une base de données ou un système d'enregistrement qui contient les Données d'identité des Personnes morales reconnues dans le cadre d'un schéma d'identification électronique. Un Répertoire d'identité sectoriel intègre des Données sectorielles associées aux Données d'identité.
+
+Schéma d'identification électronique
+
+Un Schéma d'identification électronique est un ensemble de règles, processus et technologies utilisé pour émettre des Moyens d'identification électronique permettant de vérifier l'identité d'une Personne morale. Il comprend par exemple les Fournisseurs d'identités, les Moyens d'identification électronique, les procédures d'enregistrement, d'enrôlement, de révocation, d'authentification et de vérification (par exemple pour des Données sectorielles).
+
+Service numérique en santé
+
+Les Services numériques en santé sont les systèmes d'information ou les Services ou outils numériques mis en œuvre par des personnes physiques ou morales de droit public ou de droit privé, y compris les organismes d'assurance maladie, proposés par voie électronique, qui concourent à des activités de prévention, de diagnostic, de soin ou de suivi médical ou médico-social, ou à des interventions nécessaires à la coordination de plusieurs de ces activités (article L. 1470-1 du CSP).
+
+Service partagé
+
+Un Service partagé désigne un Service numérique en santé qui dépasse le cadre d'une seule Personne morale ou qui est mis en œuvre à l'échelle d'un territoire ou au niveau national.
+
+Utilisateur
+
+Le terme Utilisateur désigne toute Personne physique entrant dans le champ du volet Personne physique du référentiel d'identification électronique. Il s'agit donc des professionnels, Personnes physiques (par opposition aux Personnes morales), en charge d'activités relevant des secteurs sanitaire, médico-social et social ainsi que de l'ensemble des Personnes exerçant sous leur autorité.
+
+Processus d'identification électronique
+
+Les processus liés à l'identification électronique par certificat peuvent être schématisés ainsi :
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Après s'être enregistrée et avoir obtenu un certificat x509 auprès d'un Fournisseur d'identité, la Personne morale initie une connexion vers le Service numérique d'un Fournisseur de Service. Elle utilise son certificat pour s'identifier et s'authentifier.
+
+Le Service contrôle la validité du certificat en vérifiant notamment son statut de révocation auprès du Fournisseur d'identité émetteur.
+
+Le Service peut obtenir des attributs supplémentaires d'identité de la Personne morale connectée (tels que le type de structure, ses coordonnées, …) en interrogeant le répertoire sectoriel de référence sur la base de l'Identifiant présent dans le certificat.
+
+Une fois l'identification électronique vérifiée, le Fournisseur de Service octroie à la Personne morale les accès correspondant à ses habilitations selon ses propres règles. Des éléments de contexte de cette connexion (tels que la Personne physique ou le système initiant celle-ci) peuvent être transmis en complément de cette identification électronique pour préciser les habilitations à octroyer (cf. §0).
+
+Documentation et liens utiles
+
+Réglementation
+
+Renvoi
+
+Document
+
+[ART_L1470]
+
+Articles L. 1470-1 à 1470-5 du code de la santé publique (issus de l'ordonnance n° 2021-581 du 12 mai 2021 relative à l'identification électronique des utilisateurs de Services numériques en santé et des bénéficiaires de l'assurance maladie)
+
+https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043496464
+
+[eIDAS]
+
+Règlement (UE) n° 910/2014 du Parlement européen et du Conseil du 23/07/2014 (« règlement eIDAS »)
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32014R0910&from=FR
+
+Règlement (UE) 2024/1183 du Parlement européen et du Conseil du 11 avril 2024 modifiant le règlement (UE) n° 910/2014 en ce qui concerne l'établissement du cadre européen relatif à une identité numérique
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202401183
+
+Texte consolidé du règlement eIDAS
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:02014R0910-20241018
+
+[RGPD]
+
+Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27/04/2016 (« règlement général sur la protection des données »)
+
+https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32016R0679
+
+[RGS]
+
+Référentiel Général de Sécurité - Version 2.0
+
+https://www.ssi.gouv.fr/administration/reglementation/confiance-numerique/le-referentiel-general-de-securite-rgs/liste-des-documents-constitutifs-du-rgs-v-2-0/
+
+[ORDO_RGS]
+
+Ordonnance n° 2005-1516 du 8 décembre 2005 relative aux échanges électroniques entre les usagers et les autorités administratives et entre les autorités administratives.
+
+https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000636232/
+
+[Arrêté FINESS]
+
+Arrêté du 23 septembre 2022 relatif à la mise en œuvre du « Répertoire national des établissements sanitaires, médico-sociaux et sociaux »
+
+https: //www.legifrance.gouv.fr/jorf/id/JORFTEXT000046349894
+
+Autres documents
+
+Renvoi
+
+Document
+
+[API_PSC]
+
+Volet Transport synchrone pour API REST Pro Santé Connectée
+
+https://esante.gouv.fr/services/referentiels/ci-sis/espace-publication/couche-transport
+
+[CI-SIS]
+
+Cadre d'Interopérabilité des SI de Santé
+
+https://esante.gouv.fr/interoperabilite/ci-sis
+
+[DMP]
+
+Référentiel de sécurité et d'interopérabilité relatif à l'accès des professionnels au dossier médical partagé (DMP)
+
+https://esante.gouv.fr/produits-services/referentiel-dmp
+
+[EBIOS RM]
+
+EBIOS Risk Manager
+
+https://www.ssi.gouv.fr/administration/management-du-risque/la-methode-ebios-risk-manager/#
+
+[EN319411]
+
+ETSI EN 319411 : Electronic Signatures and Infrastructures (ESI) - Policy and security requirements for Trust Service Providers issuing certificates - Part 1 General requirements
+
+https://www.etsi.org/standards
+
+[IGC]
+
+Politiques de certification et gabarits des certificats de l'IGC Santé
+
+http://igc-sante.esante.gouv.fr/PC/#pcr
+
+[IE-ASPP]
+
+Référentiel d'identification électronique - Acteurs des secteurs sanitaire, médico-social et social [Personnes physiques]
+
+https://esante.gouv.fr
+
+[IE-Usagers]
+
+Référentiel d'identification électronique - Usagers
+
+https://esante.gouv.fr
+
+[MOS-NOS]
+
+CI-SIS - Modèle des Objets de Santé
+
+https://esante.gouv.fr/interoperabilite/mos-nos
+
+[PSC]
+
+Pro Santé Connect - Référentiel Communauté PSC et Communauté PSC - Extension Espace de Confiance
+
+https://industriels.esante.gouv.fr/produits-et-services/pro-sante-connect/referentiel-psc
+
+[RECO_API]
+
+API : les recommandations de la CNIL sur le partage de données
+
+https://www.cnil.fr/fr/api-les-recommandations-de-la-cnil-sur-le-partage-de-donnees
+
+[RECO_AUTH]
+
+Recommandations relatives à l'authentification multifacteur et aux mots de passe
+
+https://cyber.gouv.fr/publications/recommandations-relatives-lauthentification-multifacteur-et-aux-mots-de-passe
+
+[RECO_OIDC]
+
+Recommandations pour la sécurisation de la mise en œuvre du protocole OpenID Connect
+
+https://cyber.gouv.fr/publications/recommandations-pour-la-securisation-de-la-mise-en-oeuvre-du-protocole-openid-connect
+
+[RFC 5280]
+
+Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile
+
+https://tools.ietf.org/html/rfc5280
+
+Identité électronique des personnes morales acteurs de santé
+
+Identifiants
+
+Lors d'une demande d'identification électronique d'un acteur Personne morale intervenant dans le secteur du sanitaire, social et médico-social, l'usage de l'Identifiant national de cet acteur est obligatoire. Cet Identifiant permet d'obtenir des données supplémentaires concernant la Personne morale identifiée dans les répertoires d'identité nationaux régaliens ou sectoriels.
+
+EXI RIE-PM 01
+
+Le Fournisseur d'identité DOIT utiliser l'un des Identifiants nationaux suivants (2) :
+
+- le numéro FINESS juridique (FINESS EJ) ou géographique (FINESS ET)
+
+- le numéro SIREN ou SIRET.
+
+(2) L'identifiant RPPS-rang peut exceptionnellement être utilisé pour les cabinets individuels de radiologie organisés en SCM.
+
+Article
+La valeur de l'Identifiant sectoriel de référence est préfixée par un chiffre indiquant le type d'Identifiant utilisé (cf. [MOS-NOS]), avec :
+
+- « 1 » pour un Identifiant FINESS juridique ou géographique ;
+- « 2 » pour un Identifiant SIREN ;
+- « 3 » pour un Identifiant SIRET ;
+- « 4 » pour un Identifiant RPPS-rang.
+
+Un Fournisseur de Service doit explicitement indiquer quels sont les types d'Identifiants qu'il accepte. Il peut être amené, selon ses contraintes et son appréciation des risques, à imposer certains types d'Identifiants. Par exemple le FINESS géographique ou le numéro SIRET peuvent être préférés du fait de la meilleure traçabilité des accès qu'ils procurent et parce qu'ils permettent de retrouver la structure juridique à laquelle l'établissement est rattaché, mais à l'inverse ils peuvent être considérés comme générant trop de complexité de gestion pour les besoins du Service.
+
+Attributs d'identité
+
+Les attributs d'identité d'un acteur de santé Personne morale sont, entre autres :
+
+- la raison sociale ;
+- l'adresse postale ;
+- la catégorie juridique ;
+- le secteur d'activité.
+
+L'identité communiquée au Fournisseur de Service peut aussi intégrer d'autres informations relatives au contexte de la connexion auprès du Fournisseur de Service, par exemple :
+
+- le nom d'une entité interne de la Personne morale ;
+- le nom du Service applicatif (Service médical, Service de facturation…) ;
+- le nom de la machine ou le nom de domaine (FQDN) qui ouvre la connexion.
+
+Un certificat émis par l'IGC Santé peut intégrer le nom d'un Service applicatif dans l'attribut CommonName (CN) du sujet du certificat. Cette valeur n'est cependant pas vérifiée par l'IGC Santé, elle est uniquement sous la responsabilité de la Personne morale demandant le certificat.
+
+EXI RIE-PM 02
+
+Le Fournisseur de Service NE DOIT PAS imposer la présence d'un nom applicatif particulier ou d'un nom de machine spécifique dans les attributs du certificat utilisé pour l'identification électronique d'une Personne morale.
+
+Cette pratique conduirait en effet une entité à multiplier le nombre de certificats client avec l'augmentation du nombre de Services auxquels ses applications se connectent. Par exception, certains Services numériques en santé de portée nationale, sous la responsabilité de la DNS ou de l'ANS, peuvent exiger la présence d'informations spécifiques du fait de leur contexte de déploiement (par exemple les API Pro Santé Connectées ou le téléservice INSi).
+Pour favoriser l'évolutivité des Moyens d'identification électronique présentés par une application cliente, un Service numérique en santé devrait en règle générale n'extraire de l'identité présentée que l'Identifiant du client, et compléter si nécessaire son contrôle d'accès sur des données supplémentaires acquises par ailleurs.
+
+Moyens d'identification électronique
+Sélection du Moyen d'identification électronique
+Analyse de risque
+
+Le Fournisseur d'un Service numérique de santé est responsable du choix des Moyens d'identification électronique, parmi ceux listés par le présent référentiel, qu'il autorise sur son Service et des mesures de sécurité encadrant le processus d'identification et d'authentification.
+Ces choix doivent être pris au regard d'une analyse de risque concernant le Service proposé, et prenant explicitement en compte la protection des Données de santé à caractère personnel qui y sont traitées. Ceci comprend en particulier la garantie de confidentialité des données (que ce soit un vol massif de données par un attaquant externe, ou la consultation plus ou moins étendue de données par un professionnel, un usager ou un autre type d'intervenant) ainsi que d'intégrité de ces données (modification non autorisée ou accidentelle des données). L'analyse de risque doit couvrir l'ensemble des accès potentiels aux données, qu'ils soient fonctionnels (utilisateurs du Service) ou techniques (personnels en charge de la construction et de la maintenance du système d'information et applications de maintenance). Il est fortement recommandé de mener cette analyse de risque selon une méthodologie formalisée et éprouvée, telle que la méthode EBIOS RM (voir [EBIOS RM]) proposée par l'ANSSI.
+Pour rappel, les autorités administratives (cf. [ORDO_RGS]) doivent appliquer le Référentiel Général de Sécurité ([RGS]).
+
+Moyens d'identification électronique exigés
+
+Le présent référentiel fixe des contraintes qui, dans le cadre de la PGSSI-S, garantissent un niveau de sécurité homogène et considéré comme minimal pour répondre aux exigences règlementaires en vigueur. Le Fournisseur du Service numérique de santé est libre d'implémenter des mesures de sécurité additionnelles qu'il jugerait nécessaires au regard de son analyse de risque.
+Ce volet du référentiel s'applique à l'identification électronique de l'ensemble des acteurs Personnes morales intervenant en santé qui utilisent des Services numériques en santé, y compris les sous-traitants et prestataires impliqués.
+
+EXI RIE-PM 03
+
+Le Fournisseur de Service DOIT limiter les Moyens d'identification électronique des Personnes morales, selon le caractère partagé ou non du Service, aux Moyens suivants
+- pour un Service partagé : un certificat électronique x509 de Personne morale émis par l'IGC Santé
+- pour un Service qui n'est pas un Service partagé :
+- de préférence, un Moyen d'identification électronique autorisé pour les Services partagés
+- à défaut
+- un certificat électronique x509 respectant des contraintes minimales
+- un autre Moyen adapté au contexte
+
+Ces Moyens sont décrits dans la suite du document :
+
+- au §0 les certificats électroniques x509 de Personne morale émis par l'IGC Santé ;
+- au §0 les certificats électroniques x509 respectant des contraintes minimales ;
+- au §0 les autres Moyens.
+
+Le cas d'usage d'un Service non partagé correspond à l'identification électronique d'une application (ou d'un serveur) se connectant à un Service numérique de santé placés tous deux sous la responsabilité de la même Personne morale.
+Par exception, un Service numérique d'un établissement membre d'un GHT, ouvert uniquement à des applications ou serveurs sous la responsabilité d'autres établissements du même GHT, n'est pas considéré comme un Service partagé.
+
+Exigences relatives aux certificats électroniques
+
+Conformément à l'état de l'art, seuls les certificats x509 électroniques valides (au sens de la [RFC 5280]) doivent être acceptés lors de l'ouverture d'une connexion.
+
+EXI RIE-PM 04
+
+Le Fournisseur de Service DOIT vérifier la validité du certificat utilisé pour l'identification électronique d'une Personne morale, et en particulier son statut de révocation en recourant aux listes de révocation (CRL) ou aux Services en ligne (OCSP).
+
+En cas de suspicion de compromission du certificat de l'un de ses clients, le Fournisseur du Service numérique doit en informer l'Autorité de Certification émettrice afin que celle-ci étudie la situation et procède le cas échéant à la révocation du certificat. Les procédures applicables sont décrites dans la Politique de Certification du certificat concerné.
+
+EXI RIE-PM 05
+
+Le Fournisseur d'identité DOIT limiter l'utilisation du certificat qu'il distribue à l'identification électronique sur un Service numérique.
+
+Cette limitation peut se faire par des mesures techniques (positionnement des extensions d'utilisation du certificat) et par des mesures contractuelles (conditions d'utilisation du certificat).
+Ainsi, par exemple, un certificat de cachet utilisé pour l'identification électronique (signatures de jetons d'authentification) ne doit pas être utilisé par ailleurs pour créer des cachets électroniques de documents.
+
+Certificat de Personne morale de l'IGC Santé
+Généralités
+
+Les certificats de Personne morale font partie de l'offre de certificats logiciels x509 de l'IGC Santé (voir [IGC]), agissant ici en tant que Fournisseur d'identité. Les certificats d'authentification permettent d'initier une connexion TLS avec authentification mutuelle sur un Service distant, et des certificats de cachet permettent de signer des jetons d'authentification (SAML2, JWT, OAuth2…). Le niveau de sécurité de l'identification et de l'authentification avec ces certificats est garanti par les processus de délivrance et de gestion des certificats de l'IGC Santé.
+Les certificats de Personne morale (nommée également « organisation ») émis par l'IGC Santé portent un Identifiant de la structure permettant d'obtenir les Données d'identité de cette structure dans un répertoire national de référence. Cet Identifiant est contenu dans le champ OU (« Organizational Unit ») du certificat.
+Lorsqu'un Service numérique exige un certificat de l'IGC Santé, la Personne morale qui souhaite y accéder doit demander ce certificat auprès de cette IGC. Le certificat est valable trois ans. Pour continuer à s'identifier électroniquement, la Personne morale doit le renouveler avant son expiration.
+
+Identifiant et Données d'identité
+
+Le certificat porte, dans le sujet du certificat, certains attributs d'identité de la structure pour laquelle il a été émis, dont :
+
+- un Identifiant issu d'un répertoire sectoriel de référence ou d'un répertoire d'identité national régalien (voir §0) ;
+- la raison sociale de la structure ;
+- pour les certificats d'authentification serveur uniquement : le nom FQDN (nom de domaine pleinement qualifié) du serveur pour lequel le certificat est émis.
+
+L'exactitude et l'authenticité de l'ensemble de ces données ont été vérifiées lors de l'enregistrement de la demande de certificat.
+L'Identifiant national permet de retrouver les Données d'identité de la structure dans un répertoire sectoriel de référence. Cette recherche aux couches d'exposition des répertoires de référence est à la charge du Service numérique cible de l'identification électronique ou du Fournisseur d'identité auquel a été déléguée cette identification électronique.
+Le répertoire sectoriel de référence intègre les Données d'identité de la structure concernée, dont son secteur d'activité et son adresse postale.
+
+Certificats requis
+
+Il est recommandé d'utiliser, pour favoriser l'interopérabilité et la généricité, un certificat d'authentification permettant d'initier une authentification mutuelle TLS. Des certificats de cachet peuvent aussi être utilisés pour signer des jetons d'authentification, pour des cas d'usage plus spécifiques. Il est alors recommandé de recourir à des protocoles et formats interopérables, tels que des jetons VIHF ou le protocole OpenID Connect.
+
+EXI RIE-PM 06
+
+Un Fournisseur de Service DOIT, lorsqu'il utilise l'IGC Santé comme Fournisseur d'identité, utiliser un certificat de Personne morale respectant les exigences suivantes :
+- un certificat d'authentification doit être émis pour une « Organisation » (offre « ORG-CL-AUTH_CLI ») ou un « Serveur » (offre « ORG-CL-SSL_SERV ») ;
+- un certificat de cachet doit être émis pour « Organisation » (offre « ORG-CL-SIGN ») ;
+- le certificat doit être émis par une Autorité de Certification de niveau « Elémentaire » ou supérieur.
+
+Certificat de Personne morale hors IGC Santé
+Généralités
+
+Comme pour les Services partagés, des certificats d'authentification ou de cachet peuvent être utilisés pour l'identification électronique de Personnes morales sur des Services numériques non partagés. Le niveau de sécurité de l'identification et de l'authentification ainsi réalisées dépend en partie des processus de délivrance et de gestion des certificats utilisés. Ce chapitre fixe des exigences minimales concernant ces certificats afin qu'ils puissent être acceptés dans les cas identifiés au §0.
+Ces exigences concernent :
+
+- l'organisation mise en place pour gérer l'identification électronique ;
+- le choix de l'Identifiant des Personnes morales ;
+- les attributs d'identité associés aux Personnes morales ;
+- les caractéristiques techniques du certificat.
+
+Lorsque ce type de certificat est autorisé, le Fournisseur du Service numérique est responsable de la vérification de conformité de l'ensemble de ces exigences avant d'autoriser la connexion d'un client au Service.
+
+Gestion de l'identification électronique
+
+EXI RIE-PM 07
+
+Le Fournisseur d'identité émettant des certificats d'identification électronique DOIT définir et rendre disponible :
+- la nature et les critères de sélection des Personnes morales qui peuvent demander un certificat ;
+- la méthode de construction de l'Identifiant de chaque Personne morale ;
+- les attributs d'identité associés à une Personne morale ;
+- les processus de délivrance et de gestion des certificats ;
+- les caractéristiques des certificats ;
+- les modalités de conservation et de protection des Données d'identité.
+
+Des exigences favorisant l'interopérabilité et garantissant un niveau minimal de sécurité sont définies ci-après dans le présent référentiel.
+Le Fournisseur des certificats représente le Fournisseur d'identité selon le schéma d'organisation décrit au §0.
+
+EXI RIE-PM 08
+
+Le Fournisseur de Service DOIT choisir et identifier explicitement le ou les Fournisseurs d'identité émettant des certificats qui conviennent à son cas d'usage et qui respectent les exigences qu'il a fixées conformément à ce référentiel.
+
+Le Fournisseur de Service peut endosser lui-même le rôle de Fournisseur d'identité. Le recours à des certificats autosignés n'est pas autorisé du fait des risques trop importants liés à leur utilisation.
+Les certificats peuvent ainsi être émis par une Autorité de Certification du marché ou par exemple par une IGC interne du Fournisseur du Service
+Il est recommandé que ces dispositions soient rassemblées dans un document de définition des modalités d'accès au Service et de description des certificats autorisés. La protection des Données à caractère personnel, s'il y en a, doit être traitée par le Fournisseur du Service et par le Fournisseur des certificats.
+
+Identifiant et Données d'identité
+Identifiant
+
+EXI RIE-PM 09
+
+Le Fournisseur d'identité émettant des certificats d'identification électronique DOIT utiliser comme Identifiant des Personnes morales :
+- soit, s'il existe, le numéro FINESS juridique (EJ) ou géographique (ET)
+- soit le numéro SIREN ou SIRET
+- soit, à défaut, un Identifiant privé à l'état de l'art (absence de collisions, autorité d'affectation définie, etc.), établi sous sa responsabilité
+
+Dans ce cas, il n'est pas imposé de structuration ni de codage spécifique des Identifiants. Néanmoins, il est fortement recommandé d'utiliser, chaque fois que c'est possible, une structuration et un codage conformes au Modèle des Objets de Santé [MOS-NOS] défini par le Cadre d'Interopérabilité des SI de Santé [CI-SIS].
+
+EXI RIE-PM 10
+
+Le Fournisseur d'identité qui émet les certificats DOIT y inclure l'Identifiant des Personnes morales.
+
+Données d'identité
+
+Le Fournisseur du Service numérique est libre de choisir des attributs d'identité qui seront associés aux Personnes morales. Ces attributs devront être adaptés au cadre d'utilisation prévu par le Service.
+Les attributs suivants sont proposés à titre d'exemple :
+
+- identifiant unique pour chaque Personne morale du périmètre ;
+- raison sociale de l'organisation ;
+- adresse postale ;
+- secteur d'activité.
+
+Certificats requis
+
+EXI RIE-PM 11
+
+Le Fournisseur d'identité émettant des certificats d'identification électronique DOIT respecter les exigences suivantes :
+- le gabarit des certificats doit être conforme à la RFC 5280 ;
+- les algorithmes cryptographiques choisis pour la clé publique et la clé privée du certificat, ainsi que pour la signature du certificat, doivent respecter les exigences de robustesse à l'état de l'art
+- la clé privée doit toujours être conservée et transportée de manière chiffrée ;
+- l'utilisation de la clé privée doit être protégée contre toute utilisation par des tiers
+
+A titre de référence, la conformité aux standards suivants apporte des garanties minimales compatibles avec ces exigences :
+ETSI 319 411-1 niveau LCP ou supérieur (voir [EN319411]).
+
+Autres Moyens
+Généralités
+
+Dans le cadre de l'identification électronique d'une Personne morale, l'authentification d'un serveur ou d'une application distante peut être réalisée par d'autres méthodes que celles recourant à un certificat, telles que des clés d'API ou des secrets utilisés dans le cadre des protocoles OAuth2 et OpenID Connect.
+Ces Moyens d'authentification n'apportent pas en général le même niveau de sécurité qu'une authentification employant des certificats x509 et les mécanismes cryptographiques associés. Comme rappelé au §0, le choix de ce type de Moyen d'identification électronique doit relever d'une analyse de risque établissant que celui-ci est effectivement adapté au contexte du Service numérique en santé.
+Le Fournisseur du Service numérique en santé doit encadrer la gestion et l'utilisation de ces Moyens d'identification électronique. À cette fin, le présent chapitre fixe des exigences minimales concernant :
+
+- l'organisation mise en place pour gérer l'identification électronique ;
+- le choix de l'Identifiant des Personnes morales ;
+- les attributs d'identité associés aux Personnes morales ;
+- les caractéristiques techniques du Moyen d'authentification.
+
+Lorsque ce type de Moyen d'identification électronique est autorisé, le Fournisseur du Service numérique est responsable de la vérification de conformité de l'ensemble de ces exigences avant d'autoriser la connexion d'un client au Service.
+
+Gestion de l'identification électronique
+
+EXI RIE-PM 12
+
+Le Fournisseur d'identité émettant un Moyen d'identification électronique autre qu'un certificat DOIT définir et rendre disponible :
+- la nature et les critères de sélection des Personnes morales qui peuvent demander un Moyen d'identification électronique
+- la méthode de construction de l'Identifiant de chaque Personne morale
+- les attributs d'identité associés à une Personne morale
+- les processus de délivrance et de gestion des Moyens d'identification électronique
+- les caractéristiques techniques des Moyens d'identification électronique
+- les modalités de conservation et de protection des Données d'identité
+
+Il est recommandé que ces dispositions soient rassemblées dans un document de définition des modalités d'accès au Service et de description des Moyens d'authentification ou d'identification électronique autorisés. La protection des Données à caractère personnel, s'il y en a, doit être traitée par le Fournisseur du Service, et le cas échéant, par le Fournisseur des Moyens d'authentification.
+
+Identifiant et Données d'identité
+Identifiant
+
+Le Fournisseur du Service numérique doit associer à chaque Personne morale autorisée à se connecter à son Service un Identifiant unique. Pour renforcer la sécurité du mécanisme d'authentification, il peut être préférable d'utiliser un Identifiant privé choisi aléatoirement pour chaque Personne morale (par exemple comme Identifiant associé à une clé d'API).
+Dans ce cas, le Fournisseur du Service numérique conserve en interne un autre Identifiant significatif de cette même Personne morale, typiquement son numéro FINESS ou SIREN/SIRET.
+
+Données d'identité
+
+Le Fournisseur du Service numérique est libre de choisir des attributs d'identité qui seront associés aux Personnes morales. Ces attributs devront être adaptés au cadre d'utilisation prévu par le Service.
+Les attributs suivants sont proposés à titre d'exemple :
+
+- identifiant privé pour chaque Personne morale du périmètre ;
+- identifiant FINESS / SIREN / SIRET pour chaque Personne morale du périmètre ;
+- raison sociale de l'organisation ;
+- adresse postale ;
+- secteur d'activité.
+
+Moyens d'identification
+
+Les mesures de sécurité encadrant les Moyens d'authentification doivent être définies en fonction du niveau de sécurité fixé en objectifs et des bonnes pratiques associées à ce Moyen.
+Ces mesures peuvent concerner en particulier :
+
+- la méthode de génération d'un secret, d'un aléa ;
+- la taille d'un secret ou d'un mot de passe ;
+- la sécurité du stockage d'un secret ;
+- les mesures de renouvellement d'un secret ;
+- les opérations à réaliser en cas de compromission d'un secret.
+
+Les Moyens d'authentification peuvent être des clés d'API ou bien des secrets utilisés dans le cadre des protocoles OAuth2 et OpenID Connect.
+Des guides et recommandations sont notamment publiés par l'ANSSI et la CNIL :
+
+- [RECO_AUTH] : Recommandation relatives à l'authentification multi facteurs et aux mots de passe (ANSSI), en partie applicable à l'authentification entre serveurs ;
+- [RECO_OIDC] : Recommandations pour la sécurisation de la mise en œuvre du protocole OpenID Connect (ANSSI), comprenant une partie relative à la gestion des secrets d'authentification.
+- [RECO_API] : Recommandation technique relative à l'utilisation des interfaces de programmation applicatives (API) pour le partage sécurisé de Données à caractère personnel (CNIL), intégrant des mesures de sécurité concernant les mécanismes d'authentification et les systèmes d'information impliqués.
+
+Identification électronique via un proxy
+Présentation du contexte
+
+L'identification électronique d'une Personne morale permet à un Service numérique en santé d'identifier et d'authentifier une application (ou un serveur) et la Personne morale responsable de celle-ci. Dans de nombreuses situations, le Service numérique en santé a besoin de connaître précisément l'utilisateur de cette application appelante, par exemple pour avoir une traçabilité nationale et/ou pouvoir exercer un contrôle d'accès. Ce peut être le cas pour :
+
+- des professionnels des secteurs sanitaire, social ou médico-social qui utilisent une application interne à leur structure. Cette application sollicite un Service numérique en santé déployé au niveau national ;
+- des professionnels de santé, social ou médico-social utilisant, directement ou via leur établissement, des Services proposés par des tiers, agissant généralement comme sous-traitants. Ces Services tiers, typiquement accessibles en mode « Software as a Service » (SaaS), sont mutualisées avec d'autres Personnes morales ou physiques également clientes du sous-traitant. Ce sont par exemple :
+- certains systèmes qui ont été mutualisés par des GHT ;
+- des solutions de e-parcours proposées par les GRADeS ;
+- des citoyens utilisant un Service en ligne, ce Service devant accéder à leurs données dans l'espace numérique patient (« Mon espace santé ») ;
+- des structures de santé interrogeant un Service numérique en sante via un proxy, par exemple le Service INSi.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+L'application appelante peut alors être considérée comme étant un proxy d'appel du Service numérique en santé par un utilisateur distant. Cette composante proxy peut être intégrée à l'application appelante comme sur le schéma ci-dessus ou externalisé (cf. §0) et éventuellement mutualisés (cf. §0). Le proxy peut alors se trouver sous la responsabilité de la structure de soins ou d'un tiers de confiance.
+
+Modalités générales d'identification électronique via un proxy
+
+Afin d'éviter d'exiger une identification électronique nominale de l'utilisateur directement sur le Service numérique en santé, l'identification électronique via un proxy consiste à passer l'identification de l'utilisateur en contexte de l'identification de la Personne morale :
+
+- l'application appelante réalise l'identification électronique de son utilisateur conformément au référentiel en vigueur (volets [IE-ASPP], [IE-Usagers] et le présent document) ;
+- le Service numérique en santé réalise l'identification électronique de l'application appelante (en tant que Personne morale), en conformité avec le présent document ;
+- l'application appelante transmet l'identité de son utilisateur au Service numérique en santé.
+
+EXI RIE-PM 13
+
+L'identification électronique d'un utilisateur sollicitant un Service numérique via une application appelante jouant le rôle de proxy doit respecter les règles suivantes :
+- l'application appelante s'authentifie auprès du Service numérique en santé à l'aide d'un Moyen d'identification électronique conforme au présent référentiel, et s'identifie en tant que Personne morale ;
+- l'identification de l'utilisateur (Personne physique ou morale) pour lequel est effectuée cette connexion est traitée selon l'une des modalités suivantes :
+- 1. L'application appelante communique au Service numérique en santé l'Identifiant de son utilisateur et une preuve de l'identification électronique de celui-ci, en utilisant des mécanismes techniques adéquats (signature électronique de l'utilisateur, transmission de jeton OpenID/SAML/VIHF/OAuth, etc.). Cette méthode fournit la meilleure garantie de sécurité mais est en pratique limitée par les développements nécessaires et les contraintes d'interopérabilité entre les Services ;
+- 2. L'application appelante communique uniquement au Service numérique en santé l'Identifiant de son utilisateur. Cette méthode correspond au cas général attendu ;
+- 3. Uniquement dans le cas où l'application appelante n'est pas sollicitée par une Personne physique (elle se déclenche de façon programmée par exemple), elle n'a pas à communiquer d'Identifiant d'utilisateur au Service numérique en santé
+
+Dans les deux premiers cas, le Service numérique en santé est capable de mettre en place un contrôle d'accès tenant compte de l'identité de l'utilisateur de l'application appelante. Sinon, la Personne morale responsable de l'application appelante devient seule responsable du respect des exigences de traçabilité et de contrôle d'accès aux données obtenues.
+
+EXI RIE-PM 14
+
+Dans tous les cas d'identification électronique via un proxy, l'application appelante conserve en interne les éléments de preuve de l'identification électronique de son utilisateur (s'il existe).
+
+L'application appelante sera ainsi en mesure de communiquer les preuves nécessaires sur demande du Service numérique en santé, en cas de litige par exemple.
+Il revient au Fournisseur d'un Service numérique en santé de décider, au regard de son analyse de risque, d'autoriser ou non l'identification électronique via un proxy et, le cas échéant, de :
+
+- définir les modalités autorisées pour identifier les utilisateurs pour lesquels sont effectuées les connexions ;
+- restreindre si nécessaire les Moyens d'identification électronique autorisés pour l'identification électronique des utilisateurs du Service appelant (par exemple imposer un dispositif d'authentification à deux facteurs). Le Fournisseur du Service numérique partagé peut, dans ce cas, demander au Fournisseur du Service appelant de lui communiquer son engagement de sécurisation de l'identification électronique.
+
+Le niveau de confiance accordé à l'appelant fait partie de l'évaluation du risque, ce qui peut amener à restreindre l'accès ou différencier les exigences pour certains types d'entités (aux GRADeS par exemple, etc.).
+Les utilisateurs finaux (ceux de l'application appelante) doivent être clairement informés des accès potentiellement réalisés en leur nom par son composant proxy.
+
+EXI RIE-PM 15
+
+Lorsqu'une application appelante identifie son utilisateur auprès d'un Service numérique en santé, des dispositions contractuelles doivent intégrer explicitement :
+- l'autorisation donnée par l'utilisateur à cette application pour que celle-ci se connecte à des Services numériques en santé pour son compte, en précisant les Services concernés, les situations et conditions dans lesquelles ceci peut se faire ;
+- l'obligation faite à cette application de respecter les référentiels de sécurité relatifs à l'identification électronique, aussi bien dans l'identification électronique de l'utilisateur sur l'application, qu'à l'identification électronique de l'application auprès des Services numériques en santé ;
+- l'obligation faite à cette application de communiquer à l'utilisateur le récapitulatif des accès effectués pour son compte auprès des Services numériques en santé, en précisant les modalités de restitution.
+
+Ce contrat peut prendre la forme de CGU signées par l'usager ou le professionnel recourant à un Service tiers.
+
+Identification électronique via un composant proxy indépendant « on premises »
+
+Pour faciliter la mise en œuvre de l'appel au Service numérique en santé, le composant proxy peut être implémenté dans un composant indépendant de l'application appelante. Le proxy décharge ainsi l'application de certaines contraintes techniques mais doit alors respecter un ensemble d'exigences relatives à l'identification électronique.
+Ce type d'architecture inclut les composantes suivantes :
+
+- une application métier de type DPI ou LPS qui se connecte à un proxy ;
+- un composant proxy tel qu'une PFI (plateforme d'intermédiation), un proxy AIR, qui se connecte à un Service numérique ;
+- un Service numérique en santé cible, tel que le DMP, INSi.
+
+Le présent paragraphe porte sur le déploiement du proxy dans le SI de l'établissement de santé qui héberge l'application métier, architecture désignée par le terme proxy « local » ou « on premises ». Dans le cas de deux établissements appartenant au même GHT, un proxy déployé dans le SI d'un établissement peut être considéré comme local à une application métier hébergée dans le SI d'un second établissement si la connexion est établie à travers un canal sécurisé propre aux deux établissements (extension du réseau sur les deux établissements, liaison sécurisée, VPN, …). Dans le cas contraire, il faut considérer le proxy comme étant déployé en mode SaaS (cf. §0).
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Le proxy représenté ci-dessus peut être par exemple une PFI pour alimenter le DMP et envoyer des messages par MS Santé, un proxy AIR DMP pour consulter le DMP ou bien un proxy INSi.
+Les exigences décrites dans le paragraphe précédent continuent de s'appliquer :
+
+- l'utilisateur s'authentifie sur l'application en respectant le référentiel d'identification électronique pour les acteurs de santé Personne physique ;
+- le Service numérique en santé vérifie la validité du certificat SSL serveur du proxy et s'identifie sur le proxy conformément au présent référentiel, et le proxy communique l'identification de l'utilisateur de l'application selon les modalités prévues dans le cas général ;
+- l'information des utilisateurs relative à leur identification sur le Service numérique cible en santé doit être implémentée sur l'application.
+
+Le proxy local s'authentifie au nom de l'établissement de santé responsable de l'application métier.
+
+EXI RIE-PM 16
+
+Un proxy d'appel d'un Service numérique en santé doit s'authentifier au nom de la Personne morale responsable de l'application métier cliente.
+
+La mise en œuvre d'un proxy doit garantir la sécurité et la traçabilité des données échangées entre l'application et le Service numérique via le proxy.
+
+EXI RIE-PM 17
+
+Un proxy d'appel d'un Service numérique en santé doit garantir l'intégrité, la confidentialité et l'authenticité des données échangées avec l'application cliente :
+- le proxy s'authentifie par certificat auprès de l'application cliente ;
+- le proxy échange des données avec l'application dans un canal https ;
+- le proxy authentifie l'application par un Moyen adapté au contexte (par certificat, clé d'API, …).
+
+EXI RIE-PM 18
+
+Un proxy d'appel d'un Service numérique en santé doit générer et conserver des traces des échanges réalisés avec l'application cliente et avec le Service numérique contacté, pour garantir conjointement avec l'application, la traçabilité et l'imputabilité des actions de l'utilisateur de l'application.
+
+Le proxy doit protéger les données qu'il conserve localement dans le cadre de ses échanges.
+
+EXI RIE-PM 19
+
+Lorsqu'un proxy d'appel d'un Service numérique en santé conserve localement des données provenant de l'application cliente, par exemple en cas de connexion asynchrone au Service numérique de santé, il doit garantir l'intégrité et la confidentialité de ces données pendant toute la durée de leur conservation.
+
+Une application métier qui se connecte avec le Service cible DMP doit également respecter le référentiel d'accès au DMP [DMP].
+
+Identification électronique via un proxy indépendant en mode SaaS
+
+Le présent paragraphe porte sur le recours à un proxy déployé par un opérateur en mode SaaS (Software as a Service), donc dans un SI externe par rapport au SI de l'application métier. Cette architecture est désignée par le terme proxy « en mode SaaS ».
+Cette architecture comporte deux spécificités :
+
+- le proxy n'est pas installé dans le même SI que l'application métier, et sous la responsabilité d'un opérateur tiers. Le proxy doit alors être considéré lui-même comme un Service numérique en santé partagé. Les exigences des chapitres précédents du présent référentiel s'appliquent, et, en particulier, une authentification par certificat de l'application métier auprès du proxy est requise.
+- le proxy, bien que mis en œuvre par un tiers, doit s'authentifier sur le Service numérique en ligne en utilisant un certificat appartenant à la structure responsable de l'application métier cliente. Ceci amène ce proxy à conserver un ensemble de clés privées d'authentification et à les utiliser, au cas par cas auprès du Service numérique en ligne selon l'origine des messages reçus.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Les exigences énumérées au paragraphe précédent concernant un proxy local s'appliquent toujours pour un proxy en mode SaaS. Le contexte du proxy, déployé ici comme un Service numérique en santé partagé, impose à l'application métier cliente de s'authentifier auprès du proxy en mode SaaS via un certificat IGC Santé. Le proxy s'authentifie auprès du Service numérique en santé avec un certificat émis pour la Personne morale cliente et non pour l'entité qui l'opère.
+En sus de ces exigences, le proxy en mode SaaS doit garantir la sécurité des clés privées qu'il utilise au nom de ses clients pour l'authentification des applications métier auprès des Services numériques en santé appelés. Des mesures organisationnelles et techniques appropriées doivent être mises en place. Afin d'éviter les copies et les échanges non sécurisés de clés privées, il est imposé au proxy en mode SaaS de générer les biclés utilisées pour l'authentification de ses clients. Les certificats correspondants sont demandés à l'IGC Santé par les opérateurs du proxy en délégation des structures de santé.
+
+EXI RIE-PM 20
+
+Un proxy en mode SaaS d'appel d'un Service numérique en santé, doit générer et protéger sur son infrastructure les bi-clés utilisées pour l'authentification des applications métier clientes. Le proxy partage la clé publique nécessaire à la demande de certificat, mais ne doit jamais exporter la clé privée correspondante.
+
+Une application métier qui souhaite s'interfacer avec le Service DMP via un proxy AIR, tel que décrit dans le référentiel DMP (cf. [DMP]) en mode SaaS doit demander l'accord du Fournisseur du Service DMP.
+
+Identification électronique via un proxy Pro Santé Connecté en mode SaaS
+
+Le présent paragraphe porte sur le recours à un proxy assurant l'identification électronique de l'utilisateur d'une application métier par Pro Santé Connect (PSC) et transmettant cette identification au Service numérique en santé. Ce type d'architecture est décrit dans le référentiel PSC (cf. [PSC]) dans l'extension Espace de Confiance et dans le volet transport (cf. [API_PSC]), puisque le proxy est alors intégré à l'espace de confiance Pro Santé Connect. Le référentiel PSC utilise les termes suivants :
+
+- l'application métier cliente est le Logiciel Utilisateur, développé par un Editeur de Logiciel Utilisateur ;
+- l'application métier cliente est déployée par un Opérateur de Service Utilisateur ;
+- le proxy est qualifié de « proxy Pro Santé Connecté » ou « proxy e-santé », développé par un Editeur de Logiciel Proxy e-Santé ;
+- le proxy est déployé par un « Opérateur de Service Proxy e-santé » ;
+- le Service numérique présente une API Pro Santé Connectée.
+
+Le proxy peut être mutualisé pour plusieurs éditeurs de logiciels Utilisateurs, ces logiciels étant déployés chez des professionnels ou établissements de santé.
+
+Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+
+Le proxy Pro Santé Connecté peut, par exemple, servir d'intermédiaire entre un logiciel LPS et un service tel que le DMP ou le téléservice INSi.
+Ce type d'architecture est soumis à des exigences spécifiques :
+
+- l'application métier authentifie le professionnel de santé par un Moyen d'identification électronique conforme au référentiel ;
+- le proxy authentifie :
+- le professionnel de santé par Pro Santé Connect ;
+- l'opérateur de l'application métier ;
+- le Service numérique en santé authentifie :
+- le professionnel de santé qui le contacte en utilisant le jeton Pro Santé Connect obtenu par le proxy e-santé ;
+- l'opérateur du proxy e-santé et l'opérateur du logiciel Utilisateur utilisée par ce professionnel de santé.
+- l'application métier (LPS) délègue l'authentification via PSC au proxy e-Santé qui récupère ainsi la preuve d'authentification du PS : l'access token PSC.
+
+Les exigences énumérées précédemment concernant un proxy local s'appliquent toujours pour un proxy « Pro Santé Connecté ». Le contexte spécifique l'autorise à identifier électroniquement l'application métier avec un seul facteur d'authentification.
+
+EXI RIE-PM 21
+
+Un proxy Pro Santé Connecté d'appel d'un Service numérique en santé doit :
+- réaliser une identification électronique du professionnel de santé utilisateur de l'application métier cliente via Pro Santé Connect ;
+- authentifier l'opérateur du logiciel utilisateur ;
+- s'authentifier auprès du Service numérique en santé contacté par un certificat Identifiant à la fois :
+- l'opérateur du proxy ;
+- l'opérateur du logiciel Utilisateur ;
+- communiquer au Service numérique en santé contacté l'identité du professionnel de santé utilisateur de l'application métier cliente via un jeton Pro Santé Connect
+
+Les différents acteurs impliqués (éditeur et opérateur du logiciel Utilisateur, éditeur et opérateur du proxy e-santé) doivent se conformer à l'extension Espace de Confiance du référentiel Pro Santé Connect (cf. [PSC]) et au volet transport des API Pro Santé Connectées (cf. [API_PSC]).
+
+Glossaire
+
+AC
+
+Autorité de Certification
+
+ADELI
+
+Automatisation DEs Listes
+
+AIR
+
+Authentification Indirecte Renforcée
+
+ANS
+
+Agence du Numérique en Santé
+
+AC
+
+Autorité de Certification
+
+CI-SIS
+
+Cadre d'Interopérabilité des Systèmes d'Information de Santé
+
+CPS
+
+Carte de Professionnel de Santé
+
+CRL
+
+Certificate Revocation List : Liste de certificats révoqués par un AC
+
+DMP
+
+Dossier Médical Partagé
+
+FINESS
+
+FIchier National des Etablissements Sanitaires et Sociaux
+
+FQDN
+
+Fully Qualified Domain Name
+
+GHT
+
+Groupement hospitalier de territoire
+
+GRADeS
+
+Groupements d'appui au développement de la e-santé
+
+IGC
+
+Infrastructure de Gestion de Clés
+
+LPS
+
+Logiciel de Professionnels de Santé
+
+MOS
+
+Modèle des Objets de Santé
+
+OCSP
+
+Online Certificate Status Protocol
+
+PGSSI-S
+
+Politique Générale de Sécurité des Systèmes d'Information de Santé
+
+PSC
+
+Pro Santé Connect
+
+RGS
+
+Référentiel Général de Sécurité
+
+RNIPP
+
+Répertoire National d'Identification des Personnes Physiques
+
+RPPS
+
+Répertoire Partagé des Professionnels intervenant dans le système de Santé
+
+SaaS
+
+Software as a Service
+
+SCM
+
+Société Civile de Moyens
+
+SIREN
+
+Système d'Identification du Répertoire des ENtreprises
+
+SIRENE
+
+Système Informatique pour le Répertoire des ENtreprises et des Etablissements
+
+SIRET
+
+Système Informatique pour le Répertoire des Entreprises sur le Territoire
+
+SIS
+
+Système d'Information de Santé
+
+SNGI
+
+Système National de Gestion des Identifiants
+
+SIGNATAIRES
+Fait le 15 décembre 2026.
+
+Pour la ministre et par délégation :
+
+Le sous-directeur résilience et confiance numérique à la direction générale de la recherche, de l'innovation et du numérique en santé,
+
+X. VITRY
