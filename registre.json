@@ -1,8 +1,160 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-30"
+    "derniereMaj": "2026-12-31"
   },
   "items": [
+    {
+      "id": "loi-2026-1299",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-29",
+      "type": "Loi",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Épargne salariale - déblocage exceptionnel",
+      "accroche": "Jusqu'à 7 500 € débloquables pendant un an pour financer un achat",
+      "titre": "LOI n° 2026-1299 du 29 décembre 2026 visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (1)",
+      "resume": "La loi ouvre un **déblocage exceptionnel** des sommes de **participation et d'intéressement** placées avant le 1er janvier 2027 sur un plan d'épargne salariale, pour financer l'**achat de biens ou de services**, dans la limite de **7 500 €**, et ajoute la **naissance ou l'adoption** aux cas de déblocage anticipé.",
+      "points": [
+        "Demande du salarié possible pendant **un an** à compter de la promulgation, en **une seule fois**, plafond global de **7 500 € net** de prélèvements sociaux, avec maintien des exonérations",
+        "Sont exclus les fonds solidaires et les **plans d'épargne retraite** (PERCO, PERECO)",
+        "Pour les sommes investies en **titres de l'entreprise** ou en fonds d'actionnariat, le déblocage suppose un **accord** ou une **décision unilatérale de l'employeur**",
+        "L'employeur doit **informer les bénéficiaires** de cette possibilité **dans les 2 mois** suivant la promulgation",
+        "Nouveaux cas de déblocage anticipé : **naissance ou adoption** (après la promulgation), maladie, handicap ou accident d'une particulière gravité d'un enfant à charge"
+      ],
+      "application": "Loi publiée au Journal officiel du 30 décembre 2026, déblocage exceptionnel ouvert jusqu'à fin décembre 2027, pour les employeurs disposant d'un dispositif de participation ou d'intéressement.",
+      "impact": "L'employeur doté d'un accord de participation ou d'intéressement doit informer ses salariés avant fin février 2027 et, si une partie des avoirs est investie en titres de l'entreprise, décider par accord ou décision unilatérale s'il autorise leur déblocage.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377029",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "decret-2026-1303",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-28",
+      "type": "Décret",
+      "theme": "Santé, sécurité et arrêts de travail",
+      "sujet": "AT/MP - procédure simplifiée",
+      "accroche": "Rente calculée sur la DSN et feuille d'accident simplifiée",
+      "titre": "Décret n° 2026-1303 du 28 décembre 2026 relatif à la simplification de la procédure de reconnaissance des accidents du travail et des maladies professionnelles",
+      "resume": "Le décret simplifie la reconnaissance des **AT/MP** : le salaire servant au calcul de la **rente** est tiré de la **DSN**, la **feuille d'accident du travail** est simplifiée et les maladies ne remplissant pas la seule **condition de délai de prise en charge** sont examinées par des **médecins-conseils** et non plus par le CRRMP.",
+      "points": [
+        "Calcul de la rente AT/MP à partir des **données de la DSN**",
+        "L'employeur doit, **sur demande de la caisse**, fournir une **attestation de salaire** lorsque la DSN ne suffit pas à déterminer le salaire de référence",
+        "La **feuille d'accident** est délivrée par l'employeur **dès qu'il a connaissance de l'accident** (par la caisse en cas de maladie professionnelle)",
+        "Dossiers de maladie professionnelle hors **seul délai de prise en charge** : avis rendu par des **médecins-conseils** de l'assurance maladie"
+      ],
+      "application": "Entrée en vigueur le lendemain de la publication, sauf la nouvelle procédure de reconnaissance des maladies professionnelles, applicable aux dossiers dont l'instruction débute à compter du **1er janvier 2027**.",
+      "impact": "Le service paie doit veiller à la fiabilité des salaires déclarés en DSN et pouvoir produire une attestation de salaire à la demande de la caisse, et la feuille d'accident doit être remise au salarié sans délai.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377195",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "decret-2026-1304",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-28",
+      "type": "Décret",
+      "theme": "Santé, sécurité et arrêts de travail",
+      "sujet": "Maladies professionnelles - binôme de médecins-conseils",
+      "accroche": "Nouvelle voie d'examen pour les dossiers hors délai de prise en charge",
+      "titre": "Décret n° 2026-1304 du 28 décembre 2026 modifiant la procédure complémentaire de reconnaissance des maladies professionnelles",
+      "resume": "Le décret organise la nouvelle procédure : les déclarations de maladie professionnelle qui ne remplissent pas la seule **condition de délai de prise en charge** d'un tableau sont examinées par un **binôme de médecins-conseils**, et non plus par le **CRRMP**.",
+      "points": [
+        "Avis rendu **conjointement par deux médecins-conseils** de la même région, un troisième intervenant **en cas de désaccord**",
+        "Les médecins-conseils peuvent **entendre la victime et l'employeur** s'ils l'estiment nécessaire",
+        "Le **CRRMP** reste compétent pour les autres dossiers de la procédure complémentaire",
+        "Le rapport annuel sur la procédure est désormais établi par la **CNAM**"
+      ],
+      "application": "Applicable aux dossiers de reconnaissance de maladie professionnelle dont le délai d'instruction par la caisse débute à compter du **1er janvier 2027**.",
+      "impact": "Pour les dossiers concernés, l'employeur doit s'attendre à un examen plus rapide par les médecins-conseils et préparer ses observations, avec la possibilité d'être entendu.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055377212",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "arrete-2026-12-22-m22",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-22",
+      "type": "Arrêté",
+      "theme": "Financement",
+      "sujet": "Instruction comptable M22",
+      "accroche": "Tome I actualisé pour l'exercice 2027",
+      "titre": "Arrêté du 22 décembre 2026 relatif à l'instruction budgétaire et comptable M. 22 applicable aux établissements et services publics sociaux et médico-sociaux",
+      "resume": "L'arrêté remplace le **tome I (cadre comptable)** de l'instruction budgétaire et comptable **M22** des ESSMS publics, mis à jour des dernières évolutions législatives et réglementaires.",
+      "points": [
+        "Nouveau **tome I** applicable **à compter de l'exercice 2027**",
+        "Abrogation de l'arrêté du **22 décembre 2025** sur la M22",
+        "Instruction consultable sur le site **collectivites-locales.gouv.fr**"
+      ],
+      "application": "Entrée en vigueur le **1er janvier 2027**, pour les établissements et services publics sociaux et médico-sociaux.",
+      "impact": "Les directions financières des ESSMS publics doivent intégrer le nouveau cadre comptable dès l'ouverture de l'exercice 2027, en lien avec le comptable public.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378650",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "arrete-2026-12-15-identification-electronique",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-15",
+      "type": "Arrêté",
+      "theme": "Numérique et données",
+      "sujet": "Identification électronique en santé",
+      "accroche": "Nouveau référentiel - Pro Santé Connect et appli carte Vitale",
+      "titre": "Arrêté du 15 décembre 2026 modifiant l'arrêté du 28 mars 2022 portant approbation du référentiel relatif à l'identification électronique des acteurs des secteurs sanitaire, médico-social et social, personnes physiques et morales, et à l'identification électronique des usagers des services numériques en santé",
+      "resume": "L'arrêté remplace le **référentiel d'identification électronique** applicable aux services numériques en santé, y compris ceux du **médico-social et du social**, pour les professionnels comme pour les **usagers**, avec des échéances de mise en conformité.",
+      "points": [
+        "Les services numériques doivent toujours permettre l'usage de **Pro Santé Connect** pour les professionnels",
+        "Usagers : **appli carte Vitale** à supporter **au plus tard le 31 décembre 2028**, moyens certifiés eIDAS substantiel ou élevé, ou moyens **de transition** tolérés jusqu'à cette date",
+        "Moyens d'identification locaux : **attestation de conformité** à établir **au plus tard le 30 juin 2027** pour les services en production, réserves à lever avant le **31 décembre 2028**"
+      ],
+      "application": "Applicable aux outils et services numériques qui traitent des données de santé dans les secteurs sanitaire, médico-social et social.",
+      "impact": "La structure qui exploite un logiciel ou un portail traitant des données de santé doit vérifier avec ses éditeurs la conformité des modes de connexion et prévoir l'attestation de conformité avant juin 2027.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378595",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "arrete-2026-12-17-bulletin-de-paie",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-17",
+      "type": "Arrêté",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Bulletin de paie - report",
+      "accroche": "Nouveau modèle obligatoire reporté au 1er janvier 2028",
+      "titre": "Arrêté du 17 décembre 2026 modifiant l'arrêté du 31 janvier 2023 modifiant l'arrêté du 25 février 2016 fixant les libellés, l'ordre et le regroupement des informations figurant sur le bulletin de paie mentionnées à l'article R. 3243-2 du code du travail",
+      "resume": "L'arrêté **reporte du 1er janvier 2027 au 1er janvier 2028** l'échéance prévue par l'arrêté du 31 janvier 2023 pour la nouvelle présentation du **bulletin de paie**, et précise la valeur de la mention **« Montant net social »**.",
+      "points": [
+        "Date du **1er janvier 2027** remplacée par le **1er janvier 2028**",
+        "La mention **« Montant net social »** correspond au montant prévu au **9° bis de l'article R. 3243-1** du code du travail"
+      ],
+      "application": "Concerne tous les employeurs de salariés, report applicable dès la publication au Journal officiel du 30 décembre 2026.",
+      "impact": "Le service paie dispose d'une année supplémentaire pour basculer sur le nouveau modèle de bulletin, la présentation actuelle restant utilisable en 2027.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055379396",
+      "ajoute": "2026-12-31"
+    },
+    {
+      "id": "cc-2026-918-dc",
+      "date": "2026-12-30",
+      "dateTexte": "2026-12-30",
+      "type": "Décision / avis",
+      "theme": "Financement",
+      "sujet": "LFSS 2027 - décision du Conseil constitutionnel",
+      "accroche": "L'essentiel validé, trois dispositions censurées",
+      "titre": "Décision n° 2026-918 DC du 30 décembre 2026 - Loi de financement de la sécurité sociale pour 2027",
+      "resume": "Le Conseil constitutionnel déclare la **LFSS 2027** conforme pour l'essentiel (**non-conformité partielle avec réserves**), ce qui ouvre la voie à sa **promulgation**.",
+      "points": [
+        "Censure de l'**article 34** (pénalité pour rendez-vous médical non honoré), de l'**article 54** et d'une partie de l'article 14 (cavaliers sociaux)",
+        "Validés : régime social des **indemnités de rupture** (art. 8), **réduction générale dégressive** et prime de partage de la valeur (art. 9)",
+        "Validées : mesures sur les **arrêts de travail** et la prévention de la désinsertion professionnelle (art. 28)",
+        "Validé : **report au 1er janvier 2028** de la participation employeur à la **complémentaire santé** dans la **fonction publique hospitalière** (art. 40)",
+        "Réserve d'interprétation sur le montant du **forfait journalier** (art. 53)"
+      ],
+      "application": "Les dispositions validées entreront en vigueur après la promulgation de la loi et sa publication au Journal officiel.",
+      "impact": "Les employeurs peuvent préparer la paie 2027 sur la base des mesures validées (exonérations, indemnités de rupture) et les établissements publics doivent intégrer le report de la participation à la complémentaire santé.",
+      "source": "Conseil constitutionnel",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026918DC.htm",
+      "ajoute": "2026-12-31"
+    },
     {
       "id": "decret-2026-1265",
       "date": "2026-12-29",
@@ -322,8 +474,9 @@
         },
         {
           "libelle": "Promulgation",
-          "detail": "Texte définitivement adopté le 17 décembre 2026, promulgation et publication au Journal officiel à venir",
-          "fait": false
+          "detail": "Loi n° 2026-1299 du 29 décembre 2026, publiée au Journal officiel du 30 décembre 2026",
+          "fait": true,
+          "date": "2026-12-30"
         }
       ],
       "source": "Sénat",
@@ -1557,7 +1710,7 @@
         {
           "fait": false,
           "libelle": "Promulgation",
-          "detail": "Texte définitivement adopté le 18 décembre 2026, Conseil constitutionnel saisi le 21 décembre 2026 (trois recours de députés et sénateurs), décision puis promulgation à venir"
+          "detail": "Texte définitivement adopté le 18 décembre 2026, Conseil constitutionnel saisi le 21 décembre 2026 - décision n° 2026-918 DC du 30 décembre 2026 (non-conformité partielle, articles 34 et 54 et une partie de l'article 14 censurés), promulgation à venir"
         }
       ],
       "source": "Sécurité sociale",
