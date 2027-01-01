@@ -5,7 +5,7 @@ Date de signature : 2026-12-22
 Publication au Journal officiel : 2026-12-30
 NOR : SFHA2634102A
 Lien Légifrance : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055378650
-Source : données ouvertes DILA, archive JORF_20261230-032301.tar.gz
+Source : données ouvertes DILA, archive JORF_20261231-234256.tar.gz
 
 NOTICE
 Publics concernés : établissements et services publics sociaux et médico-sociaux.
