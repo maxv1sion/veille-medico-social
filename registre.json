@@ -1,8 +1,118 @@
 {
   "meta": {
-    "derniereMaj": "2026-12-31"
+    "derniereMaj": "2027-01-01"
   },
   "items": [
+    {
+      "id": "loi-2026-1331",
+      "date": "2026-12-31",
+      "dateTexte": "2026-12-30",
+      "type": "Loi",
+      "theme": "Financement",
+      "sujet": "LFSS 2027 - la loi promulguée",
+      "accroche": "ONDAM en hausse de 2,2 % et nouvelles règles sociales pour les employeurs",
+      "titre": "LOI n° 2026-1331 du 30 décembre 2026 de financement de la sécurité sociale pour 2027 (1)",
+      "resume": "La **loi de financement de la sécurité sociale pour 2027** fixe l'**ONDAM** (hausse de **2,2 %**) et ses sous-objectifs médico-sociaux, et modifie plusieurs règles pour les employeurs : **indemnités de rupture**, **réduction générale dégressive**, **prime de partage de la valeur** et **arrêts de travail**.",
+      "points": [
+        "ONDAM 2027 : **18,9 Md€** pour les établissements et services pour **personnes âgées** et **16,3 Md€** pour les **personnes handicapées**",
+        "Indemnités de rupture (ruptures prenant effet à compter du **1er janvier 2027**) : exclusion d'assiette dans la limite d'**1 plafond annuel de la sécurité sociale**, assujettissement intégral au-delà de **10 plafonds**",
+        "Réduction générale dégressive réservée aux rémunérations annuelles inférieures à un montant fixé par décret (**3 SMIC** selon le décret n° 2026-1364), en intégrant l'épargne salariale et le partage de la valeur",
+        "Arrêt de travail de plus de **30 jours** avec risque de désinsertion professionnelle : **réunion de concertation** possible entre médecin traitant, médecin conseil et **médecin du travail** (à compter du **1er juillet 2027**), et ordonnance attendue dans les **4 mois** sur les arrêts maladie et l'indemnité complémentaire employeur",
+        "EHPAD et services autonomie à domicile : **intéressement financier** à la qualité et à l'efficience des soins (art. 70), encadrement des dépenses d'**intérim** dans les établissements publics (art. 69)"
+      ],
+      "application": "Loi publiée au Journal officiel du 31 décembre 2026, mesures de cotisations applicables aux périodes d'emploi courant à compter du 1er janvier 2027, articles 34 et 54 et une partie de l'article 14 censurés par le Conseil constitutionnel.",
+      "impact": "L'employeur doit paramétrer la paie 2027 (indemnités de rupture, réduction générale, prime de partage de la valeur) et suivre l'ordonnance à venir sur les arrêts de travail, qui pourra modifier l'indemnité complémentaire et les obligations pendant l'arrêt.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055399939",
+      "ajoute": "2027-01-01"
+    },
+    {
+      "id": "decret-2026-1335",
+      "date": "2026-12-31",
+      "dateTexte": "2026-12-29",
+      "type": "Décret",
+      "theme": "Dialogue social et salariés protégés",
+      "sujet": "Salariés protégés - procédure simplifiée",
+      "accroche": "Enquête contradictoire par écrit et visioconférence possible",
+      "titre": "Décret n° 2026-1335 du 29 décembre 2026 relatif à la simplification des procédures administratives applicables à la rupture ou au transfert du contrat de travail des salariés protégés",
+      "resume": "Le décret simplifie l'**enquête contradictoire** de l'inspecteur du travail : **contradictoire écrit** étendu à l'**employeur** pour plusieurs procédures et recours possible à la **visioconférence**.",
+      "points": [
+        "Licenciement économique, transfert, rupture conventionnelle individuelle ou collective : l'inspecteur met le salarié **et l'employeur** à même de présenter des **observations écrites**, et orales sur demande",
+        "Licenciement économique : seuil de la procédure écrite abaissé de **25 à 10 salariés protégés**",
+        "Auditions par **visioconférence** possibles avec l'**accord exprès** du salarié et de l'employeur",
+        "Demande d'autorisation transmise par **voie électronique** ou par lettre recommandée avec avis de réception en deux exemplaires"
+      ],
+      "application": "Entrée en vigueur le 1er janvier 2027, lendemain de la publication au Journal officiel du 31 décembre 2026.",
+      "impact": "L'employeur qui engage une rupture ou un transfert d'un salarié protégé doit préparer des observations écrites argumentées et peut proposer la visioconférence pour l'audition.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401107",
+      "ajoute": "2027-01-01"
+    },
+    {
+      "id": "arrete-2026-12-30-tarification-atmp-2027",
+      "date": "2026-12-31",
+      "dateTexte": "2026-12-30",
+      "type": "Arrêté",
+      "theme": "Santé, sécurité et arrêts de travail",
+      "sujet": "AT/MP - taux 2027",
+      "accroche": "Taux net moyen national fixé à 2,20 %",
+      "titre": "Arrêté du 30 décembre 2026 relatif à la tarification des risques d'accidents du travail et de maladies professionnelles pour l'année 2027",
+      "resume": "L'arrêté fixe les **taux nets collectifs AT/MP 2027** par activité et le **taux net moyen national** à **2,20 %**.",
+      "points": [
+        "**3,94 %** (taux national) pour l'aide à domicile (85.3AB), l'hébergement pour **personnes âgées** (85.3AC), pour **personnes handicapées** (85.3AD), la **protection de l'enfance** (85.3AE) et l'action sociale (85.3BA)",
+        "**1,71 %** pour les travailleurs handicapés des **ESAT** (85.3HB)",
+        "Alsace-Moselle : **5,25 %** pour l'aide à domicile et l'hébergement pour personnes âgées, **2,41 %** pour le handicap, l'enfance et l'action sociale",
+        "Coûts moyens d'incapacité temporaire et permanente fixés par comité technique national pour le calcul des taux individuels et mixtes"
+      ],
+      "application": "Cotisations dues au titre de l'année 2027.",
+      "impact": "L'employeur doit vérifier le taux AT/MP notifié pour 2027 sur son compte AT/MP et l'intégrer dans la paie de janvier.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055401988",
+      "ajoute": "2027-01-01"
+    },
+    {
+      "id": "decret-2026-1357",
+      "date": "2026-12-31",
+      "dateTexte": "2026-12-26",
+      "type": "Décret",
+      "theme": "RH et fonction publique",
+      "sujet": "Recrutement et handicap",
+      "accroche": "Certificat médical valable un an pour les aménagements d'épreuves",
+      "titre": "Décret n° 2026-1357 du 26 décembre 2026 relatif à la durée de validité du certificat médical produit par les personnes en situation de handicap lors de leur recrutement dans la fonction publique",
+      "resume": "La validité du **certificat médical** d'un **médecin agréé** produit par les candidats en situation de **handicap** demandant un **aménagement d'épreuves** passe de **6 mois à 1 an**.",
+      "points": [
+        "Concerne les **concours**, procédures de recrutement et examens relevant du **code général de la fonction publique**",
+        "Handicap susceptible d'une **évolution rapide** : durée de validité fixée entre **6 et 12 mois**",
+        "Non applicable aux concours, recrutements et examens **ouverts avant** l'entrée en vigueur"
+      ],
+      "application": "Entrée en vigueur le 1er janvier 2027, lendemain de la publication au Journal officiel du 31 décembre 2026.",
+      "impact": "Les établissements publics organisant des concours ou recrutements doivent accepter les certificats médicaux de moins d'un an pour les demandes d'aménagement d'épreuves.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402223",
+      "ajoute": "2027-01-01"
+    },
+    {
+      "id": "decret-2026-1364",
+      "date": "2026-12-31",
+      "dateTexte": "2026-12-30",
+      "type": "Décret",
+      "theme": "Rémunération et protection sociale",
+      "sujet": "Cotisations 2027",
+      "accroche": "Taux maladie abaissé en contrepartie de la hausse AT/MP",
+      "titre": "Décret n° 2026-1364 du 30 décembre 2026 relatif aux taux des cotisations d'assurance maladie et d'accidents du travail et de maladies professionnelles et aux modalités de calcul de la réduction générale dégressive unique de cotisations patronales",
+      "resume": "Le décret **abaisse la cotisation patronale d'assurance maladie** en contrepartie du relèvement de la cotisation **AT/MP** et fixe les paramètres 2027 de la **réduction générale dégressive unique**.",
+      "points": [
+        "Taux de la cotisation patronale maladie : **13 % ramené à 12,93 %**",
+        "Réduction générale : réservée aux revenus inférieurs à **3 fois le SMIC applicable au 1er janvier 2026**",
+        "Valeur maximale du coefficient : **0,3778** ou **0,3818** selon le taux de la contribution FNAL",
+        "Applicable aux cotisations des périodes d'emploi à compter du **1er janvier 2027**, sans préjuger des évolutions annoncées en début d'année"
+      ],
+      "application": "Cotisations et contributions dues au titre des périodes d'emploi courant à compter du 1er janvier 2027, pour tous les employeurs du régime général.",
+      "impact": "L'employeur doit mettre à jour les taux et les paramètres de la réduction générale dans son logiciel de paie dès janvier 2027 et rester attentif à de possibles ajustements en cours d'année.",
+      "source": "Journal officiel (données DILA)",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055402421",
+      "ajoute": "2027-01-01"
+    },
     {
       "id": "loi-2026-1299",
       "date": "2026-12-30",
@@ -1708,9 +1818,10 @@
           "libelle": "Examen et adoption"
         },
         {
-          "fait": false,
+          "fait": true,
           "libelle": "Promulgation",
-          "detail": "Texte définitivement adopté le 18 décembre 2026, Conseil constitutionnel saisi le 21 décembre 2026 - décision n° 2026-918 DC du 30 décembre 2026 (non-conformité partielle, articles 34 et 54 et une partie de l'article 14 censurés), promulgation à venir"
+          "detail": "Loi n° 2026-1331 du 30 décembre 2026, publiée au Journal officiel du 31 décembre 2026, après la décision n° 2026-918 DC du 30 décembre 2026 (non-conformité partielle)",
+          "date": "2026-12-31"
         }
       ],
       "source": "Sécurité sociale",
